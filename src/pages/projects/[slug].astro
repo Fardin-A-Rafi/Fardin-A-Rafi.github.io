@@ -22,17 +22,6 @@ export function getStaticPaths() {
     'park-royal'
   ]);
 
-  const homepageVisibleProjectSlugs = new Set([
-    'senpai',
-    'amlan',
-    'nexcart',
-    '5-in-1-personal-care-propack',
-    'markit',
-    'wegro-x-sheba',
-    'team-kiloflight',
-    'melbu-design-innovation-challenge'
-  ]);
-
   const allProjects = [
     ...projects.filter(
       (item) =>
@@ -42,15 +31,7 @@ export function getStaticPaths() {
     amlanProject
   ];
 
-  const visible = import.meta.env.DEV
-    ? allProjects
-    : allProjects.filter(
-        (project) =>
-          project.status === 'published' ||
-          homepageVisibleProjectSlugs.has(project.slug)
-      );
-
-  return visible.map((project) => ({
+  return allProjects.map((project) => ({
     params: { slug: project.slug },
     props: { project }
   }));
