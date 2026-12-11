@@ -1,0 +1,146 @@
+[
+  {
+    "slug": "abu-dhabi",
+    "title": "Abu Dhabi",
+    "location": "Abu Dhabi",
+    "cover": "/images/adventures/abu-dhabi.webp",
+    "alt": "Travel photograph from Abu Dhabi",
+    "status": "published"
+  },
+  {
+    "slug": "bandarban",
+    "title": "Bandarban",
+    "location": "Bandarban",
+    "cover": "/images/adventures/bandarban.webp",
+    "alt": "Travel photograph from Bandarban",
+    "status": "published"
+  },
+  {
+    "slug": "berlin",
+    "title": "Berlin",
+    "location": "Berlin",
+    "cover": "/images/adventures/berlin.webp",
+    "alt": "Travel photograph from Berlin",
+    "status": "published"
+  },
+  {
+    "slug": "dubai",
+    "title": "Dubai",
+    "location": "Dubai",
+    "cover": "/images/adventures/dubai.webp",
+    "alt": "Travel photograph from Dubai",
+    "status": "published"
+  },
+  {
+    "slug": "florence",
+    "title": "Florence",
+    "location": "Florence",
+    "cover": "/images/adventures/florence.webp",
+    "alt": "Travel photograph from Florence",
+    "status": "published"
+  },
+  {
+    "slug": "jordan",
+    "title": "Jordan",
+    "location": "Jordan",
+    "cover": "/images/adventures/jordan.webp",
+    "alt": "Travel photograph from Jordan",
+    "status": "published"
+  },
+  {
+    "slug": "kolkata",
+    "title": "Kolkata",
+    "location": "Kolkata",
+    "cover": "/images/adventures/kolkata.webp",
+    "alt": "Travel photograph from Kolkata",
+    "status": "published"
+  },
+  {
+    "slug": "london",
+    "title": "London",
+    "location": "London",
+    "cover": "/images/adventures/london.webp",
+    "alt": "Travel photograph from London",
+    "status": "published"
+  },
+  {
+    "slug": "manali",
+    "title": "Manali",
+    "location": "Manali",
+    "cover": "/images/adventures/manali.webp",
+    "alt": "Travel photograph from Manali",
+    "status": "published"
+  },
+  {
+    "slug": "marayanton",
+    "title": "Marayanton",
+    "location": "Marayanton",
+    "cover": "/images/adventures/marayanton.webp",
+    "alt": "Travel photograph from Marayanton",
+    "status": "published"
+  },
+  {
+    "slug": "munich",
+    "title": "Munich",
+    "location": "Munich",
+    "cover": "/images/adventures/munich.webp",
+    "alt": "Travel photograph from Munich",
+    "status": "published"
+  },
+  {
+    "slug": "naples",
+    "title": "Naples",
+    "location": "Naples",
+    "cover": "/images/adventures/naples.webp",
+    "alt": "Travel photograph from Naples",
+    "status": "published"
+  },
+  {
+    "slug": "poland",
+    "title": "Poland",
+    "location": "Poland",
+    "cover": "/images/adventures/poland.webp",
+    "alt": "Travel photograph from Poland",
+    "status": "published"
+  },
+  {
+    "slug": "prague",
+    "title": "Prague",
+    "location": "Prague",
+    "cover": "/images/adventures/prague.webp",
+    "alt": "Travel photograph from Prague",
+    "status": "published"
+  },
+  {
+    "slug": "qatar",
+    "title": "Qatar",
+    "location": "Qatar",
+    "cover": "/images/adventures/qatar.webp",
+    "alt": "Travel photograph from Qatar",
+    "status": "published"
+  },
+  {
+    "slug": "rajasthan",
+    "title": "Rajasthan",
+    "location": "Rajasthan",
+    "cover": "/images/adventures/rajasthan.webp",
+    "alt": "Travel photograph from Rajasthan",
+    "status": "published"
+  },
+  {
+    "slug": "rome",
+    "title": "Rome",
+    "location": "Rome",
+    "cover": "/images/adventures/rome.webp",
+    "alt": "Travel photograph from Rome",
+    "status": "published"
+  },
+  {
+    "slug": "stockholm",
+    "title": "Stockholm",
+    "location": "Stockholm",
+    "cover": "/images/adventures/stockholm.webp",
+    "alt": "Travel photograph from Stockholm",
+    "status": "published"
+  }
+]

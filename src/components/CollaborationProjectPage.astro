@@ -1,0 +1,65 @@
+---
+const { project } = Astro.props;
+const contributions = project.contributions || [];
+const gallery = project.gallery || [];
+const hasText = (value) => typeof value === 'string' && value.trim().length > 0;
+---
+<section class="section-sm cp-page">
+  <div class="container cp-container">
+    <a class="text-link" href="/work/">← Back to work</a>
+
+    <figure class="cp-cover" style="margin-top:20px">
+      <button class="cp-image-button" type="button" data-lightbox data-src={project.cover} data-alt={project.coverAlt}>
+        <img src={project.cover} alt={project.coverAlt} fetchpriority="high" />
+      </button>
+      <figcaption>Team Absolute Zero — champion of the MELBU Summer School Pitch Contest 2022 in Leipzig, Germany.</figcaption>
+    </figure>
+
+    <header class="cp-heading">
+      <div class="cp-kicker">{project.category}<span>·</span>{project.year}<span>·</span>International collaboration</div>
+      <h1>{project.title}</h1>
+      <p>{project.description}</p>
+      <div class="cp-tags">{(project.tags || []).map((tag) => <span class="pill">{tag}</span>)}</div>
+    </header>
+
+    <section class="cp-meta" aria-label="Project details">
+      <div><span>Recognition</span><strong>Champion · Team Absolute Zero</strong></div>
+      <div><span>Location</span><strong>Leipzig, Germany</strong></div>
+      <div><span>Programme</span><strong>Erasmus+ · MELBU</strong></div>
+      <div><span>My focus</span><strong>Research & business pitching</strong></div>
+    </section>
+
+    <section class="cp-section cp-intro">
+      <div><div class="cp-kicker">The experience</div><h2>Turning market observations into an innovation pitch.</h2></div>
+      <div class="cp-copy"><p>{project.overview}</p><p>{project.challenge}</p></div>
+    </section>
+
+    <section class="cp-section cp-research">
+      <div class="cp-section-heading"><div><div class="cp-kicker">Research in practice</div><h2>Start with the market, not assumptions.</h2></div><p>Field research and survey work helped the team explore a real product category before shaping its innovation direction.</p></div>
+      <div class="cp-research-copy"><p>{project.research}</p></div>
+      {gallery[0] ? <figure class="cp-inline-image">
+        <button class="cp-image-button" type="button" data-lightbox data-src={gallery[0].src} data-alt={gallery[0].alt} data-caption={gallery[0].caption}><img src={gallery[0].src} alt={gallery[0].alt} loading="lazy" /></button>
+        <figcaption>{gallery[0].caption}</figcaption>
+      </figure> : null}
+    </section>
+
+    <section class="cp-section">
+      <div class="cp-section-heading"><div><div class="cp-kicker">My contribution</div><h2>From insights to a business proposition.</h2></div><p>The work combined research, collaborative concept development and the ability to explain an idea clearly.</p></div>
+      <div class="cp-contribution-grid">{contributions.map((item, index) => <article class="cp-card"><span>0{index + 1}</span><h3>{item.title}</h3><p>{item.text}</p></article>)}</div>
+      <div class="cp-pitch-block"><div class="cp-kicker">The final pitch</div><h3>Making the case for the idea.</h3><p>{project.pitch}</p></div>
+    </section>
+
+    {gallery[1] ? <section class="cp-award-section">
+      <figure class="cp-award-image"><button class="cp-image-button" type="button" data-lightbox data-src={gallery[1].src} data-alt={gallery[1].alt} data-caption={gallery[1].caption}><img src={gallery[1].src} alt={gallery[1].alt} loading="lazy" /></button><figcaption>{gallery[1].caption}</figcaption></figure>
+      <div class="cp-award-copy"><div class="cp-kicker">Recognition</div><h2>Champion — Team Absolute Zero.</h2><p>{project.outcome}</p></div>
+    </section> : null}
+
+    <section class="cp-reflection"><div class="cp-kicker">What I took forward</div><h2>Innovation is stronger when research meets business thinking.</h2><p>The experience strengthened my ability to work across cultures, investigate market needs, collaborate on an innovation concept and present it as a business opportunity.</p><small>{project.evidenceNote}</small></section>
+
+    <section class="cp-footer"><div><div class="cp-kicker">MELBU · Erasmus+</div><h2>An international collaboration built around research, innovation and entrepreneurship.</h2></div><a class="btn btn-primary" href="/work/">Explore more work ↗</a></section>
+  </div>
+</section>
+
+<style>
+.cp-container{max-width:1080px}.cp-page{padding-top:30px}.cp-cover,.cp-inline-image,.cp-award-image{margin:0;overflow:hidden;border:1px solid var(--line);border-radius:18px;background:#f2f4f5}.cp-image-button{display:block;width:100%;padding:0;border:0;background:#f2f4f5;cursor:zoom-in}.cp-cover img{display:block;width:100%;height:auto;max-height:540px;object-fit:cover}.cp-cover figcaption,.cp-inline-image figcaption,.cp-award-image figcaption{padding:11px 15px 13px;background:#f7f8f9;color:#52616a;font-size:.8rem;line-height:1.55}.cp-heading{padding:28px 0 24px;border-bottom:1px solid var(--line)}.cp-kicker{color:var(--teal-dark);font-size:.72rem;font-weight:850;letter-spacing:.12em;text-transform:uppercase}:root[data-theme="dark"] .cp-kicker{color:var(--teal)}.cp-kicker span{padding:0 8px;opacity:.6}.cp-heading h1{max-width:950px;margin:9px 0 10px;font-size:clamp(2.3rem,4.6vw,3.8rem);line-height:1.05}.cp-heading>p{max-width:850px;margin:0;font-size:1rem;line-height:1.7}.cp-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:15px}.cp-meta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:22px 0 4px;overflow:hidden;border:1px solid var(--line);border-radius:15px;background:var(--surface)}.cp-meta>div{display:flex;flex-direction:column;gap:5px;padding:15px 17px;border-right:1px solid var(--line)}.cp-meta>div:last-child{border-right:0}.cp-meta span{color:var(--muted);font-size:.72rem}.cp-meta strong{font-size:.86rem;line-height:1.45}.cp-section{padding:38px 0;border-bottom:1px solid var(--line)}.cp-intro{display:grid;grid-template-columns:.9fr 1.1fr;gap:36px;align-items:start}.cp-intro h2,.cp-section-heading h2{max-width:680px;margin:7px 0 0;font-size:clamp(1.55rem,2.8vw,2.25rem);line-height:1.16}.cp-copy p,.cp-research-copy p{margin:0 0 12px;font-size:.96rem;line-height:1.75}.cp-section-heading{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:17px}.cp-section-heading>p{max-width:410px;margin:0;font-size:.88rem;line-height:1.65}.cp-research-copy{max-width:850px;margin-bottom:20px}.cp-inline-image img{display:block;width:100%;height:auto;max-height:500px;object-fit:cover}.cp-contribution-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.cp-card{padding:19px;border:1px solid var(--line);border-radius:15px;background:var(--surface)}.cp-card>span{display:block;margin-bottom:11px;color:var(--teal-dark);font:850 .76rem Manrope,sans-serif}:root[data-theme="dark"] .cp-card>span{color:var(--teal)}.cp-card h3{margin:0 0 8px;font-size:1.05rem}.cp-card p{margin:0;font-size:.87rem;line-height:1.68}.cp-pitch-block{margin-top:18px;padding:22px 23px;border:1px solid var(--line);border-radius:15px;background:var(--surface)}.cp-pitch-block h3{margin:7px 0 7px;font-size:1.25rem}.cp-pitch-block p{max-width:850px;margin:0;font-size:.9rem;line-height:1.7}.cp-award-section{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center;padding:38px 0;border-bottom:1px solid var(--line)}.cp-award-image img{display:block;width:100%;height:auto;object-fit:cover}.cp-award-copy h2{margin:8px 0 10px;font-size:clamp(1.7rem,3vw,2.5rem);line-height:1.13}.cp-award-copy p{margin:0;font-size:.93rem;line-height:1.75}.cp-reflection{margin-top:28px;padding:24px 26px;border:1px solid var(--line);border-radius:17px;background:var(--surface)}.cp-reflection h2{margin:7px 0 9px;font-size:clamp(1.45rem,2.5vw,2rem)}.cp-reflection>p{max-width:850px;margin:0;font-size:.92rem;line-height:1.7}.cp-reflection small{display:block;margin-top:13px;color:var(--muted);font-size:.75rem;line-height:1.55}.cp-footer{display:flex;justify-content:space-between;align-items:center;gap:22px;padding:32px 0 8px}.cp-footer h2{max-width:680px;margin:7px 0 0;font-size:clamp(1.25rem,2.2vw,1.8rem);line-height:1.2}@media(max-width:850px){.cp-meta{grid-template-columns:repeat(2,minmax(0,1fr))}.cp-meta>div:nth-child(2){border-right:0}.cp-meta>div:nth-child(-n+2){border-bottom:1px solid var(--line)}.cp-intro,.cp-award-section{grid-template-columns:1fr;gap:17px}.cp-contribution-grid{grid-template-columns:1fr 1fr}}@media(max-width:640px){.cp-page{padding-top:22px}.cp-heading{padding:22px 0 19px}.cp-heading h1{font-size:2.15rem}.cp-heading>p{font-size:.92rem}.cp-meta>div{padding:12px}.cp-meta strong{font-size:.8rem}.cp-section{padding:29px 0}.cp-section-heading{display:block}.cp-section-heading>p{margin-top:9px}.cp-contribution-grid{grid-template-columns:1fr}.cp-reflection{padding:19px}.cp-footer{display:block}.cp-footer .btn{margin-top:17px}}
+</style>

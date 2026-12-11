@@ -1,0 +1,43 @@
+{
+  "slug": "people-development-training",
+  "title": "Experience in People Development & Training",
+  "category": "Brand & Product Launches",
+  "categories": ["Brand & Product Launches"],
+  "description": "14+ practical training sessions for 600+ people across 7+ cities in Bangladesh and Dubai, supporting multiple product launches and field teams.",
+  "cover": "/images/training/01-training-session-wide.webp",
+  "featured": false,
+  "status": "published",
+  "role": "Training design & delivery",
+  "year": "",
+  "tags": ["People development", "Product awareness", "Field operations", "Sales & marketing", "Digital literacy", "App onboarding"],
+  "overview": "Training experience across multiple product launches and field operations, focused on helping people translate brand and product knowledge into confident action.",
+  "projectContext": "Brand & product launch capability building",
+  "myContributionIntro": "My work covered the design and delivery of practical learning experiences, including:",
+  "myContribution": [
+    "Pre-training surveys to understand participants’ existing knowledge, confidence and practical challenges",
+    "Audience-specific training content rather than one generic presentation for every group",
+    "Interactive sessions using one-to-one role-play, group discussion and real-life case scenarios",
+    "Practical app onboarding and digital-literacy exercises",
+    "On-the-spot activation and practice of product, consumer-contact and field workflows"
+  ],
+  "outcome": "An internal HR feedback survey reported a 23% improvement in participants’ self-reported confidence and job satisfaction following the training. This is a survey-reported change, not an independently measured productivity result.",
+  "trainingDomains": [
+    "Brand guidelines & communication",
+    "Field operations",
+    "Sales & marketing",
+    "Product awareness",
+    "Consumer contact",
+    "App onboarding",
+    "Digital literacy",
+    "People development"
+  ],
+  "gallery": [
+    {"src": "/images/training/01-training-session-wide.webp", "alt": "Fardin delivering a training session to a large group of participants", "caption": "Facilitating a large-group training session"},
+    {"src": "/images/training/02-audience-session.webp", "alt": "Fardin presenting to an audience during a training session", "caption": "Presenting practical content to field teams"},
+    {"src": "/images/training/03-group-training.webp", "alt": "Fardin engaging with participants during a group training session", "caption": "Engaging directly with participants"},
+    {"src": "/images/training/04-workshop-presentation.webp", "alt": "Fardin leading a workshop with projected training material", "caption": "Workshop-based learning and discussion"},
+    {"src": "/images/training/05-app-and-process-training.webp", "alt": "Fardin explaining a digital process during a training workshop", "caption": "Explaining digital workflows in a practical setting"},
+    {"src": "/images/training/06-interactive-training.webp", "alt": "Fardin conducting an interactive training session with participants", "caption": "Interactive learning with real-world examples"},
+    {"src": "/images/training/07-large-group-session.webp", "alt": "Fardin standing among participants during a large training session", "caption": "Training and capability building at scale"}
+  ]
+}

@@ -1,0 +1,254 @@
+[
+  {
+    "slug": "explainable-ai-composites",
+    "title": "A diverse and explainable machine learning framework for multi-property prediction in nanoparticle-enhanced carbon fiber/epoxy composites",
+    "shortTitle": "Explainable AI for advanced composites",
+    "type": "Journal article",
+    "journal": "Composites Part B: Engineering",
+    "publisher": "Elsevier",
+    "onlineDate": "12 December 2025",
+    "issueDate": "1 March 2026",
+    "volume": "312",
+    "articleNumber": "113310",
+    "doi": "10.1016/j.compositesb.2025.113310",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1359836825012260",
+    "authors": [
+      "Akash Baral",
+      "Mostofa Aadeeb Chowdhury",
+      "Fardin Alam Rafi",
+      "Md Abdullah Al Khosru",
+      "Sajjad Hossain",
+      "Sanjana Chowdhury",
+      "Md Ashraful Islam"
+    ],
+    "authorPosition": "Third author",
+    "summary": "An interpretable machine-learning framework for predicting tensile modulus, flexural modulus and interlaminar shear strength in nanoparticle-modified carbon fibre/epoxy composites.",
+    "datasetCount": "952",
+    "sourceCount": "74",
+    "modelCount": "6",
+    "targets": [
+      "Tensile modulus",
+      "Flexural modulus",
+      "Interlaminar shear strength (ILSS)"
+    ],
+    "models": [
+      "Random Forest",
+      "K-Nearest Neighbors",
+      "Gradient Boosting",
+      "XGBoost",
+      "AdaBoost",
+      "LightGBM"
+    ],
+    "metrics": [
+      {
+        "property": "Tensile modulus",
+        "model": "Random Forest",
+        "r2": "0.983"
+      },
+      {
+        "property": "Flexural modulus",
+        "model": "K-Nearest Neighbors",
+        "r2": "0.994"
+      },
+      {
+        "property": "Interlaminar shear strength",
+        "model": "K-Nearest Neighbors",
+        "r2": "0.939"
+      }
+    ],
+    "methods": [
+      "Three property-specific datasets compiled from experimental literature",
+      "Systematic comparison of six regression algorithms",
+      "Model interpretation using SHAP and partial dependence plots (PDPs)"
+    ],
+    "status": "published",
+    "paperFirstPageImage": "/images/research/publications/elsevier-composites-first-page.webp",
+    "journalQuartile": "Q1",
+    "journalRankingYear": "2025",
+    "journalRankingSystem": "SCImago",
+    "journalRankingUrl": "https://www.scimagojr.com/journalsearch.php?clean=0&q=28635&tip=sid"
+  },
+  {
+    "slug": "lattice-basketball",
+    "title": "Wilson’s Airless Gen1: What Does a Lattice Design Change in Gameplay?",
+    "shortTitle": "Wilson’s Airless Gen1: What changes on court?",
+    "type": "Product design research / undergraduate thesis",
+    "year": "2024",
+    "institution": "Khulna University of Engineering & Technology (KUET)",
+    "degree": "Bachelor of Science in Mechanical Engineering",
+    "author": "Fardin Alam Rafi",
+    "supervisor": "Dr. Mihir Ranjan Halder, Professor",
+    "department": "Department of Mechanical Engineering",
+    "tool": "ANSYS Fluent",
+    "summary": "A product-design case study of Wilson’s 3D-printed Airless Gen1, connected to a KUET CFD thesis comparing airflow, drag and lift around traditional and hexagonal-hole lattice basketballs under rotating and non-rotating conditions.",
+    "diameter": "244 mm",
+    "holeRadius": "3 mm",
+    "speedRange": "20–140 km/h",
+    "rotation": "300 rpm",
+    "meshNodes": "13,848,884",
+    "validationDeviation": "6.94%",
+    "thesisPdf": "/documents/fardin-alam-rafi-basketball-thesis-2024.pdf",
+    "researchQuestion": "How does a hexagonal-hole lattice structure change the aerodynamic behaviour of a basketball compared with a traditional design, particularly when the ball is rotating?",
+    "objectives": [
+      "Investigate how rotation (spin) influences the aerodynamic behaviour of both ball designs.",
+      "Compare drag and lift forces across a range of airspeeds.",
+      "Analyse pressure and velocity distributions around the balls to understand how the hexagonal holes alter airflow patterns."
+    ],
+    "method": [
+      "Created CAD geometry for a traditional basketball and a 24.4 cm lattice-structured basketball with 3 mm-radius hexagonal holes.",
+      "Built a computational fluid domain and used a hybrid mesh for the complex lattice geometry.",
+      "Validated the CFD setup against published experimental drag data for a smooth sphere; the thesis reports an average deviation of 6.94%.",
+      "Ran steady, pressure-based ANSYS Fluent simulations using a realizable k–ε turbulence model with enhanced wall treatment.",
+      "Compared non-rotating and 300 rpm rotating cases over inlet airspeeds of 20–140 km/h."
+    ],
+    "findings": [
+      {
+        "title": "Higher drag",
+        "text": "The lattice-structured basketball experienced higher drag than the traditional basketball across the simulated airspeeds in both rotating and non-rotating cases."
+      },
+      {
+        "title": "Different non-rotating lift profile",
+        "text": "The lattice design showed smaller positive lift at lower speeds and stronger positive lift at higher speeds in the non-rotating simulations."
+      },
+      {
+        "title": "A modified Magnus response",
+        "text": "At 300 rpm, both designs showed negative lift. The lattice ball showed a smaller negative lift than the traditional ball in the simulated rotating cases."
+      }
+    ],
+    "limitations": "These are computational findings from the study conditions, not measured player-performance outcomes. The thesis recommends further wind-tunnel validation, a wider range of spin conditions and feedback from players.",
+    "gallery": [
+      {
+        "src": "/images/research/basketball/01-wake-streamlines.webp",
+        "alt": "ANSYS Fluent streamline visualisation around a hexagonal-hole lattice basketball, with a recirculating wake downstream",
+        "caption": "Streamline visualisation around the lattice ball, showing the downstream wake and recirculation zones."
+      },
+      {
+        "src": "/images/research/basketball/02-flow-vectors.webp",
+        "alt": "ANSYS Fluent flow-vector field around the hexagonal-hole lattice basketball",
+        "caption": "Flow-vector view around the lattice geometry, illustrating the disturbed flow near the ball surface."
+      },
+      {
+        "src": "/images/research/basketball/03-contour-result-a.webp",
+        "alt": "ANSYS Fluent contour result around the hexagonal-hole lattice basketball, original legend not visible in supplied export",
+        "caption": "Contour result A. The variable label is not visible in the supplied export, so the field is left intentionally unnamed."
+      },
+      {
+        "src": "/images/research/basketball/04-contour-result-b.webp",
+        "alt": "ANSYS Fluent contour result with a downstream wake around the hexagonal-hole lattice basketball, original legend partly cropped",
+        "caption": "Contour result B, highlighting the downstream wake. The original legend is partly cropped in the supplied export."
+      }
+    ],
+    "status": "published",
+    "productName": "Wilson Airless Gen1",
+    "productBrand": "Wilson Sporting Goods",
+    "productPrototypeYear": "2023",
+    "productGen1Year": "2024",
+    "productImage": "/images/research/basketball/wilson-airless-gen1-product.webp",
+    "productImageCredit": "Product image shown by Design Milk · Wilson Airless Gen1",
+    "productUrl": "https://www.wilson.com/en-us/products/airless-gen1-basketball-wz1016103idv",
+    "wilsonStoryUrl": "https://www.wilson.com/en-us/explore/basketball/airless-prototype",
+    "productOverview": "Wilson introduced its 3D Airless Prototype in 2023 and released the limited Airless Gen1 in 2024. Instead of an inflatable bladder, the ball uses a computer-designed, 3D-printed polymer lattice with hexagonal openings, eight panel-like lobes and familiar seam channels.",
+    "productPartners": [
+      {
+        "name": "General Lattice",
+        "role": "Computational design"
+      },
+      {
+        "name": "EOS",
+        "role": "Additive-manufacturing technical oversight"
+      },
+      {
+        "name": "DyeMansion",
+        "role": "Colour and surface finishing"
+      },
+      {
+        "name": "SNL Creative",
+        "role": "Primary manufacturing hub for the first launch"
+      }
+    ],
+    "designDifferences": [
+      {
+        "label": "Construction",
+        "traditional": "Conventional cover, carcass and internal air bladder.",
+        "airless": "3D-printed polymer lattice; no inflatable bladder."
+      },
+      {
+        "label": "Surface",
+        "traditional": "Panel seams and textured cover.",
+        "airless": "Eight panel-like lobes, familiar seam channels and open hexagonal cells."
+      },
+      {
+        "label": "Inflation",
+        "traditional": "Requires inflation and pressure checks.",
+        "airless": "Does not need to be inflated; the lattice structure supplies the ball’s resilience."
+      },
+      {
+        "label": "Bounce target",
+        "traditional": "Bounce depends on ball construction and maintained inflation pressure.",
+        "airless": "Wilson says Gen1 nearly matches regulation-ball weight, size and rebound, with a refined lattice for more consistent bounce."
+      }
+    ],
+    "gameplayEvidence": [
+      {
+        "title": "Grip and ball control",
+        "text": "In reporting on the early prototype, Houston Rockets player KJ Martin described the first iteration as a little slippery when cradling and dribbling. He said a later iteration was easier to control and that he could palm it. The same reporting says Wilson had vetted the prototype with NBA, WNBA, G League and NCAA Division I teams. Wilson also described the small openings as potential grip points while retaining familiar seam channels.",
+        "type": "Early player feedback"
+      },
+      {
+        "title": "Bounce and handling",
+        "text": "Wilson says the Airless Gen1 nearly meets regulation basketball specifications for weight, size and rebound, and that the updated lattice was refined for more consistent performance. These are manufacturer-reported specifications, not an independent, published match-performance study.",
+        "type": "Manufacturer-reported performance"
+      },
+      {
+        "title": "Flight, shots and passes",
+        "text": "Your CFD thesis investigates drag, lift and spin rather than measuring player shooting accuracy, dribbling control or passing precision. Its aerodynamic results indicate potential differences in ball flight, but gameplay effects such as shot percentage or pass accuracy were not directly tested.",
+        "type": "What this thesis investigates"
+      },
+      {
+        "title": "Competition context",
+        "text": "The prototype was unveiled during the 2023 NBA Slam Dunk Contest and was trialled with basketball teams. Wilson’s launch communication stated that the regular NBA game ball would not change at that time; the Airless ball was presented as a product innovation, not as the replacement official game ball.",
+        "type": "Product-launch context"
+      }
+    ],
+    "gameplayCaveat": "The available public evidence supports an early prototype reveal, manufacturer performance claims and limited player feedback. It does not establish that Airless Gen1 has been adopted for regular professional matches or that its shooting, passing and dribbling performance is equivalent in every real-game situation.",
+    "researchLens": "This case study connects product design with engineering validation: Wilson’s design removes the air bladder through a 3D-printed lattice, while your thesis investigates how a hexagonal-hole basketball geometry changes aerodynamic forces compared with a traditional ball.",
+    "traditionalTitle": "Original thesis title",
+    "traditionalThesisTitle": "Numerical Analysis of Flow Over Lattice Structured Basketball with Hexagonal Holes",
+    "sources": [
+      {
+        "label": "Wilson · Airless Basketball",
+        "url": "https://www.wilson.com/en-us/explore/basketball/airless-prototype"
+      },
+      {
+        "label": "Wilson · Airless Gen1 product details",
+        "url": "https://www.wilson.com/en-us/products/airless-gen1-basketball-wz1016103idv"
+      },
+      {
+        "label": "Sports Business Journal · Prototype testing and KJ Martin feedback",
+        "url": "https://www.sportsbusinessjournal.com/Journal/Issues/2023/02/13/Technology/wilson-airless-basketball-nba-slam-dunk-contest/?issueId=AXJOCHC5WHPAE4VM2UCHUCK4YU"
+      },
+      {
+        "label": "EOS · Wilson Airless Gen1 launch and development partners",
+        "url": "https://www.eos.info/press-media/press-center/press-releases/2024/wilson-to-sell-3d-printed-basketball"
+      },
+      {
+        "label": "Design & Development Today · 2023 prototype reveal and NBA game-ball context",
+        "url": "https://www.designdevelopmenttoday.com/industries/manufacturing/news/22724148/wilson-debuts-3dprinted-airless-basketball-at-nba-allstar-weekend"
+      }
+    ]
+  },
+  {
+    "slug": "gen-z-new-workplace-senpai",
+    "title": "Gen Z in the New Workplace — senpAI study",
+    "type": "Research / course work",
+    "summary": "A research topic exploring Gen Z expectations and the role of mentorship in the workplace.",
+    "status": "draft"
+  },
+  {
+    "slug": "rd-innovation-interviews",
+    "title": "R&D Innovation Interviews",
+    "type": "Research project",
+    "summary": "A research project based on literature and interviews about research and development practices.",
+    "status": "draft"
+  }
+]

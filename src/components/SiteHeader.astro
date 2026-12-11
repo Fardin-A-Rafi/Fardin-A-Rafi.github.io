@@ -1,0 +1,35 @@
+---
+import site from '../data/site.json';
+const { active = '' } = Astro.props;
+const links = [
+  { href: '/', label: 'Home', key: 'home' },
+  { href: '/work/', label: 'Work', key: 'work' },
+  { href: '/research/', label: 'Research', key: 'research' },
+  { href: '/about/', label: 'About', key: 'about' },
+  { href: '/adventures/', label: 'Adventures', key: 'adventures' },
+  { href: '/contact/', label: 'Contact', key: 'contact' },
+];
+---
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/" aria-label="Fardin A Rafi home">{site.name}<span>.</span></a>
+    <nav class="nav" aria-label="Main navigation">
+      {links.map((link) => <a href={link.href} class:list={{ active: active === link.key }}>{link.label}</a>)}
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch theme">◐</button>
+      {site.cv && <a class="btn btn-primary desktop-cv" href={site.cv} target="_blank" rel="noreferrer">Download CV ↗</a>}
+      <button class="icon-btn menu-btn" type="button" data-menu-toggle aria-expanded="false" aria-label="Open menu">☰</button>
+    </div>
+  </div>
+  <nav class="container mobile-nav" data-mobile-nav aria-label="Mobile navigation">
+    {links.map((link) => <a href={link.href} class:list={{ active: active === link.key }}>{link.label}</a>)}
+    <a href="/experience/">Experience</a>
+    <a href="/research/">Research & Publications</a>
+    <a href="/education/">Education</a>
+    <a href="/achievements/">Achievements</a>
+    <a href="/case-studies/">Case Studies</a>
+    <a href="/journal/">Journal</a>
+    {site.cv && <a href={site.cv}>Download CV</a>}
+  </nav>
+</header>

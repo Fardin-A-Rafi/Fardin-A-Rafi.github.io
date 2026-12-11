@@ -1,0 +1,138 @@
+---
+const { project } = Astro.props;
+const steps = project.hajeArchitectureSteps || [];
+const featuresImage = '/images/projects/haje/haje-features.webp';
+const architectureImage = '/images/projects/haje/haje-system-architecture.webp';
+---
+<section class="section-sm haje-page">
+  <div class="container">
+    <a class="text-link" href="/work/">← Back to work</a>
+
+    <header class="haje-hero">
+      <div class="haje-hero-copy">
+        <div class="eyebrow">Product Design <span>·</span> Digital Products</div>
+        <h1>{project.title}</h1>
+        <p class="haje-lead">{project.description}</p>
+        <div class="tag-row">{(project.tags || []).map((tag) => <span class="pill">{tag}</span>)}</div>
+        <div class="haje-hero-facts">
+          <div><strong>OFF-GRID</strong><span>No internet or cellular data required for local group messaging</span></div>
+          <div><strong>LoRa MESH</strong><span>Peer-to-peer communication with multi-hop relay concept</span></div>
+          <div><strong>GLANCEABLE UI</strong><span>Direction and distance instead of complex map navigation</span></div>
+        </div>
+      </div>
+      <figure class="haje-product-visual">
+        <img src={project.cover} alt={project.coverAlt || 'HAJ-E wearable product render'} loading="eager" />
+        <figcaption>HAJ-E · Offline group-tracking wearable concept</figcaption>
+      </figure>
+    </header>
+
+    <section class="haje-overview section-block">
+      <div class="haje-section-intro"><div class="eyebrow">01 / Product overview</div><h2>Stay together when the network disappears.</h2><p>{project.overview}</p></div>
+      <aside class="haje-spec-card">
+        <span class="haje-card-label">PRODUCT CONCEPT</span><strong>Offline group navigation</strong>
+        <div class="haje-spec-row"><span>Communication</span><b>Sub-GHz LoRa</b></div>
+        <div class="haje-spec-row"><span>Positioning</span><b>GNSS + IMU</b></div>
+        <div class="haje-spec-row"><span>Pairing</span><b>NFC / BLE</b></div>
+        <div class="haje-spec-row"><span>Design target</span><b>~1 mile local radius*</b></div>
+        <small>*Intended target from the project brief; real range depends on environment and requires field testing.</small>
+      </aside>
+    </section>
+
+    <section class="section-block">
+      <div class="eyebrow">02 / The problem</div><h2>When connectivity fails, finding each other becomes the challenge.</h2>
+      <p class="haje-section-lead">{project.problem}</p>
+      <div class="haje-problem-grid">
+        <article><span>01</span><h3>Network failure & disorientation</h3><p>Cellular congestion, poor coverage or off-grid terrain can interrupt the usual call, message and map-based ways of finding group members.</p></article>
+        <article><span>02</span><h3>High cognitive load</h3><p>Switching between apps, reading maps and following directions can be difficult for elderly users or people unfamiliar with smartphones, especially under stress.</p></article>
+        <article><span>03</span><h3>Delayed emergency coordination</h3><p>When a group member becomes separated, the group needs a simple way to identify direction, estimate distance and alert others.</p></article>
+      </div>
+    </section>
+
+    <section class="section-block haje-design-section">
+      <div class="haje-design-copy">
+        <div class="eyebrow">03 / Product design</div><h2>Reduce navigation to one arrow and one distance.</h2>
+        <p>{project.solution}</p>
+        <ul class="haje-feature-points">
+          {(project.features || []).slice(0, 6).map((feature) => {
+            const splitAt = feature.indexOf(':');
+            const title = splitAt > -1 ? feature.slice(0, splitAt) : feature;
+            const body = splitAt > -1 ? feature.slice(splitAt + 1).trim() : '';
+            return <li><strong>{title}</strong>{body && <span>{body}</span>}</li>;
+          })}
+        </ul>
+      </div>
+      <figure class="haje-feature-visual"><img src={featuresImage} alt="HAJ-E product features infographic showing wearable details, directional display, group radar, SOS and device status" loading="lazy" /><figcaption>Wearable design and interface concept — direction and distance, group radar, SOS and device status</figcaption></figure>
+    </section>
+
+    <section class="section-block haje-demo-section">
+      <div class="haje-demo-copy">
+        <div class="eyebrow">04 / Prototype demonstration</div><h2>LoRa tracking prototype in action.</h2>
+        <p>The prototype video demonstrates user tracking with live distance and compass-heading feedback. It gives a practical view of the core interaction behind HAJ-E: locate a paired user and orient toward them without relying on an internet connection.</p>
+        <div class="haje-demo-note"><span class="haje-live-dot"></span><div><strong>Proof-of-concept video</strong><small>Recorded prototype · approximately 15 seconds</small></div></div>
+      </div>
+      <figure class="haje-video-frame">
+        <video controls playsinline preload="metadata" poster="/images/projects/haje/haje-prototype-poster.webp" aria-label="HAJ-E LoRa prototype demonstration showing user tracking, distance and compass heading">
+          <source src={project.demoVideo} type="video/mp4" />
+          Your browser does not support embedded MP4 video. <a href={project.demoVideo}>Open the prototype video</a>.
+        </video>
+        <figcaption>HAJ-E prototype — tracking screen with distance and heading updates</figcaption>
+      </figure>
+    </section>
+
+    <section class="section-block haje-architecture-section">
+      <div class="eyebrow">05 / System architecture</div><h2>A local network, from sensing to direction.</h2>
+      <p class="haje-section-lead">The architecture connects local positioning, low-power edge computation and LoRa peer-to-peer relaying. The watch calculates the navigation cue on-device, so the group does not need a cloud service or cellular connection to exchange local tracking information.</p>
+      <figure class="haje-architecture-visual"><img src={architectureImage} alt="HAJ-E technical architecture diagram covering GNSS and IMU sensing, Nordic nRF52840 edge computing, Semtech SX1262 LoRa transceiver, peer-to-peer mesh relaying and user interface" loading="lazy" /><figcaption>System architecture & off-grid LoRa mesh data flow</figcaption></figure>
+      <div class="haje-architecture-grid">
+        {steps.map((step, index) => <article><span>{String(index + 1).padStart(2, '0')}</span><h3>{step.title}</h3><p>{step.body}</p></article>)}
+      </div>
+      <div class="haje-packet-note"><strong>Compact message design</strong><code>Group ID · User ID · Latitude · Longitude · Battery / SOS · Authentication</code><span>Designed as a 24-byte encrypted location packet for low-bandwidth LoRa transmission.</span></div>
+    </section>
+
+    <section class="section-block haje-users-section">
+      <div><div class="eyebrow">06 / Target users</div><h2>Designed for people, not just connected devices.</h2><p>{project.targetUsers}</p></div>
+      <div class="haje-user-grid"><article><span>PRIMARY</span><h3>Pilgrims & travel groups</h3><p>Older adults, non-tech users, Hajj and Umrah groups, Mahakumbh visitors and the agencies coordinating them.</p></article><article><span>SECONDARY</span><h3>Off-grid teams</h3><p>Hikers, trekkers, disaster-response teams and industrial workers in tunnels or remote areas.</p></article></div>
+    </section>
+
+    <section class="section-block">
+      <div class="eyebrow">07 / Design intent & validation</div><h2>More accessible group safety, without a cellular dependency.</h2>
+      <p class="haje-section-lead">{project.outcome}</p>
+      <div class="haje-validation"><strong>What the current demo shows</strong><span>LoRa-based user tracking with distance and compass-heading feedback.</span><strong>What still needs validation</strong><span>Real-world range and multi-hop reliability in dense crowds, GNSS fallback accuracy, battery endurance, weather and impact resistance, and SOS performance under field conditions.</span></div>
+    </section>
+
+    <section class="section-block haje-contribution-section">
+      <div><div class="eyebrow">08 / My contribution</div><h2>Connecting the wearable experience with the system behind it.</h2><p>{project.myContributionIntro}</p></div>
+      <ul>{(project.myContribution || []).map((item) => <li>{item}</li>)}</ul>
+    </section>
+
+    <section class="haje-end-card"><div><div class="eyebrow">HAJ-E</div><h2>Offline connection for moments that matter.</h2><p>Product Design <span>·</span> Digital Products <span>·</span> Wearable Safety</p></div><a class="btn btn-outline" href="/contact/">Discuss this project ↗</a></section>
+  </div>
+</section>
+
+<style>
+.haje-page{overflow:hidden}.haje-page .eyebrow{font-size:.69rem}.haje-page .eyebrow span{padding:0 5px;color:var(--muted)}
+.haje-hero{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:34px;align-items:center;margin:24px 0 54px;padding:28px;border:1px solid var(--line);border-radius:24px;background:var(--surface)}
+.haje-hero h1{font-size:clamp(2.5rem,5vw,4.5rem);margin:13px 0 14px;max-width:650px}.haje-lead{font-size:1.08rem;line-height:1.7;max-width:580px}.haje-hero-facts{display:grid;gap:12px;margin-top:27px}.haje-hero-facts div{display:grid;grid-template-columns:125px minmax(0,1fr);gap:12px;align-items:start;padding-top:12px;border-top:1px solid var(--line)}.haje-hero-facts strong{font:800 .72rem Manrope,sans-serif;letter-spacing:.09em;color:var(--teal-dark)}:root[data-theme="dark"] .haje-hero-facts strong{color:var(--teal)}.haje-hero-facts span{font-size:.84rem;color:var(--muted)}
+.haje-product-visual{margin:0;min-width:0;background:#f5f7f7;border-radius:18px;overflow:hidden;border:1px solid var(--line)}.haje-product-visual img{width:100%;height:auto;max-height:590px;object-fit:contain}.haje-product-visual figcaption,.haje-feature-visual figcaption,.haje-video-frame figcaption,.haje-architecture-visual figcaption{padding:11px 15px;color:#65727d;background:rgba(244,247,248,.96);font-size:.76rem;line-height:1.5}
+.section-block{padding:42px 0;border-top:1px solid var(--line)}.section-block h2{font-size:clamp(1.85rem,3.2vw,2.75rem);max-width:810px;margin:9px 0 14px}.haje-overview{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:42px;align-items:center}.haje-section-intro p,.haje-section-lead{max-width:850px;font-size:1rem;line-height:1.8}.haje-spec-card{border:1px solid var(--line);border-radius:18px;background:var(--surface);padding:21px}.haje-card-label{display:block;color:var(--teal-dark);font-size:.65rem;font-weight:800;letter-spacing:.15em;margin-bottom:8px}:root[data-theme="dark"] .haje-card-label{color:var(--teal)}.haje-spec-card>strong{display:block;font:800 1.1rem Manrope,sans-serif;margin-bottom:15px}.haje-spec-row{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-top:1px solid var(--line);font-size:.81rem}.haje-spec-row span{color:var(--muted)}.haje-spec-row b{text-align:right}.haje-spec-card small{display:block;margin-top:11px;color:var(--muted);font-size:.72rem;line-height:1.55}
+.haje-problem-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:27px}.haje-problem-grid article,.haje-architecture-grid article,.haje-user-grid article{padding:21px;border:1px solid var(--line);background:var(--surface);border-radius:16px}.haje-problem-grid article>span,.haje-architecture-grid article>span{display:inline-flex;color:var(--teal-dark);font:800 .7rem Manrope,sans-serif;letter-spacing:.1em;margin-bottom:13px}:root[data-theme="dark"] .haje-problem-grid article>span,:root[data-theme="dark"] .haje-architecture-grid article>span{color:var(--teal)}.haje-problem-grid h3,.haje-architecture-grid h3,.haje-user-grid h3{font-size:1rem;margin-bottom:7px}.haje-problem-grid p,.haje-architecture-grid p,.haje-user-grid p{font-size:.86rem;line-height:1.7;margin:0}
+.haje-design-section{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:28px;align-items:start}.haje-design-copy>p{line-height:1.8}.haje-feature-points{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:13px}.haje-feature-points li{padding-left:17px;position:relative}.haje-feature-points li:before{content:"";position:absolute;left:0;top:.55em;width:6px;height:6px;background:var(--teal);border-radius:50%}.haje-feature-points strong{display:block;font:800 .92rem Manrope,sans-serif;margin-bottom:4px}.haje-feature-points span{display:block;color:var(--muted);font-size:.85rem;line-height:1.7}.haje-feature-visual,.haje-architecture-visual{margin:0;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#f4f6f7}.haje-feature-visual img,.haje-architecture-visual img{width:100%;height:auto;object-fit:contain}
+.haje-demo-section{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,.75fr);gap:42px;align-items:center}.haje-demo-copy p{max-width:600px;line-height:1.8}.haje-demo-note{display:flex;gap:12px;align-items:center;margin-top:23px;padding:14px 16px;background:var(--surface);border:1px solid var(--line);border-radius:14px;max-width:360px}.haje-live-dot{width:10px;height:10px;flex-shrink:0;border-radius:50%;background:#27c69e;box-shadow:0 0 0 5px rgba(39,198,158,.13)}.haje-demo-note strong,.haje-demo-note small{display:block}.haje-demo-note strong{font:800 .85rem Manrope,sans-serif}.haje-demo-note small{font-size:.73rem;color:var(--muted);margin-top:3px}.haje-video-frame{margin:0 auto;width:min(100%,350px);border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#090d10;box-shadow:var(--shadow)}.haje-video-frame video{display:block;width:100%;max-height:620px;aspect-ratio:576/922;object-fit:contain;background:#07090b}.haje-video-frame figcaption{background:var(--surface);color:var(--muted)}
+.haje-architecture-visual{margin-top:26px}.haje-architecture-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:24px}.haje-packet-note{display:grid;gap:7px;margin-top:18px;padding:18px;border-radius:14px;background:var(--ink);color:#eef6f6}.haje-packet-note strong{font:800 .85rem Manrope,sans-serif;color:#65dfc8}.haje-packet-note code{font-size:.77rem;line-height:1.6;overflow-wrap:anywhere;color:#fff}.haje-packet-note span{font-size:.78rem;color:#b7c7ce}
+.haje-users-section{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:center}.haje-user-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.haje-user-grid article>span{display:block;color:var(--teal-dark);font-size:.65rem;font-weight:800;letter-spacing:.13em;margin-bottom:12px}:root[data-theme="dark"] .haje-user-grid article>span{color:var(--teal)}.haje-validation{display:grid;grid-template-columns:190px minmax(0,1fr);gap:10px 18px;padding:20px;border:1px solid var(--line);border-radius:16px;background:var(--surface);max-width:920px}.haje-validation strong{font:800 .83rem Manrope,sans-serif}.haje-validation span{font-size:.85rem;color:var(--muted);line-height:1.65}.haje-contribution-section{display:grid;grid-template-columns:.8fr 1.2fr;gap:35px}.haje-contribution-section ul{margin:0;padding-left:1.25rem;display:grid;gap:10px;color:var(--ink-2);font-size:.91rem;line-height:1.7}.haje-contribution-section li::marker{color:var(--teal)}
+.haje-end-card{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-top:40px;padding:28px;border-radius:20px;background:var(--ink);color:#f5f8f9}.haje-end-card h2{font-size:clamp(1.6rem,3vw,2.5rem);margin:8px 0}.haje-end-card p{margin:0;color:#bccbd1;font-size:.82rem}.haje-end-card p span{color:var(--teal);padding:0 5px}.haje-end-card .eyebrow{color:var(--teal)}.haje-end-card .btn{color:#fff;border-color:rgba(255,255,255,.3);flex-shrink:0}
+@media(max-width:900px){.haje-hero{grid-template-columns:1fr}.haje-product-visual{order:-1}.haje-product-visual img{max-height:460px}.haje-overview{grid-template-columns:1fr}.haje-spec-card{max-width:none}.haje-design-section{grid-template-columns:1fr}.haje-demo-section{grid-template-columns:1fr 300px;gap:22px}.haje-architecture-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.haje-users-section{grid-template-columns:1fr}}
+@media(max-width:640px){.haje-hero{padding:16px;margin-top:18px;gap:20px}.haje-hero h1{font-size:2.5rem}.haje-hero-facts div{grid-template-columns:1fr;gap:3px}.haje-problem-grid{grid-template-columns:1fr}.haje-demo-section{grid-template-columns:1fr}.haje-video-frame{width:min(100%,330px)}.haje-architecture-grid{grid-template-columns:1fr}.haje-user-grid{grid-template-columns:1fr}.haje-validation{grid-template-columns:1fr;gap:5px}.haje-validation strong:not(:first-child){margin-top:13px}.haje-contribution-section{grid-template-columns:1fr}.haje-end-card{align-items:flex-start;flex-direction:column;padding:23px}.haje-end-card .btn{width:100%}.haje-feature-visual,.haje-architecture-visual{margin-inline:-2px}}
+
+/* Keep the two high-contrast HAJ-E callouts readable in both site themes. */
+.haje-page .haje-packet-note{background:linear-gradient(130deg,#102a35 0%,#123f3d 100%);color:#f1f8f8;border:1px solid rgba(110,226,207,.2)}
+.haje-page .haje-packet-note strong{color:#78e6d0}
+.haje-page .haje-packet-note code{color:#fff}
+.haje-page .haje-packet-note span{color:#c3d6d8}
+.haje-page .haje-end-card{background:linear-gradient(125deg,#102631 0%,#123f3d 100%);color:#f5fbfb;border:1px solid rgba(110,226,207,.18)}
+.haje-page .haje-end-card h2{color:#fff}
+.haje-page .haje-end-card p{color:#c3d6d8}
+.haje-page .haje-end-card p span{color:#78e6d0}
+.haje-page .haje-end-card .eyebrow{color:#78e6d0}
+.haje-page .haje-end-card .btn{color:#fff;border-color:rgba(255,255,255,.36)}
+</style>

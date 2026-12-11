@@ -1,0 +1,129 @@
+---
+const { project } = Astro.props;
+const base = '/images/projects/amlan/';
+const app = '/downloads/amlan-app-release.apk';
+const contribution = project.myContribution || [];
+---
+<section class="section-sm amlan-page">
+  <div class="container">
+    <a class="text-link" href="/work/">← Back to work</a>
+
+    <header class="am-hero">
+      <div class="am-hero-copy">
+        <div class="am-brand-lockup"><img src={`${base}amlan-logo.webp`} alt="AMLAN logo" /></div>
+        <div class="eyebrow">DIGITAL PRODUCT · ANDROID MVP</div>
+        <h1>Making recycling rewarding.<br/><em>Making rewards circular.</em></h1>
+        <p class="am-hero-lead">What if recycling felt as rewarding as shopping?</p>
+        <p class="am-hero-body">AMLAN turns everyday recycling into a rewarding circular loop — connecting people who recycle with local brands that want to grow through better habits.</p>
+        <div class="tag-row">{(project.tags || []).slice(0,5).map((tag) => <span class="pill">{tag}</span>)}</div>
+        <div class="am-hero-actions">
+          <a class="am-button am-button-primary" href={app} download>Download Android MVP <span>↓</span></a>
+          <a class="am-button am-button-ghost" href="#how-it-works">Explore the product <span>↘</span></a>
+        </div>
+        <div class="am-hero-note">A working Android prototype · Demo data and simulated verification are clearly identified below</div>
+      </div>
+      <figure class="am-hero-screen">
+        <div class="am-screen-shell am-screen-shell--hero"><img src={`${base}01-home-impact.webp`} alt="AMLAN app home dashboard showing demo points, impact indicators and recycling progress" /></div>
+        <figcaption><span>01 / THE RECYCLER DASHBOARD</span><b>See the value of every action.</b></figcaption>
+      </figure>
+      <div class="am-hero-orbit am-hero-orbit-one"></div><div class="am-hero-orbit am-hero-orbit-two"></div>
+    </header>
+
+    <section class="am-section am-intro-grid">
+      <div><div class="am-kicker">01 / THE BIG IDEA</div><h2>Make the sustainable choice the rewarding choice.</h2></div>
+      <div><p class="am-large-copy">Awareness tells people why recycling matters. AMLAN explores how to make the next action feel easier, more visible and worth repeating.</p><p>{project.overview}</p></div>
+    </section>
+
+    <section class="am-section am-problem">
+      <div class="am-section-head"><div><div class="am-kicker">02 / THE GAP</div><h2>Good intentions need a better loop.</h2></div><p>AMLAN is designed around the missing connection between an individual's recycling effort and a meaningful everyday reward.</p></div>
+      <div class="am-problem-grid">
+        <article><span>01</span><h3>Effort without feedback</h3><p>Sorting and carrying recyclables can feel disconnected from an immediate, visible benefit.</p></article>
+        <article><span>02</span><h3>Awareness without habit</h3><p>One-off campaigns do not necessarily create a repeatable routine or help people see their progress.</p></article>
+        <article><span>03</span><h3>Brands outside the loop</h3><p>Local businesses need practical ways to turn sustainability interest into customer engagement and visits.</p></article>
+      </div>
+    </section>
+
+
+
+    <section class="am-section am-feature-row">
+      <div class="am-feature-copy"><div class="am-kicker">04 / RECYCLE</div><h2>Start with a simple action.</h2><p>Users choose a registered collection point, scan its AMLAN QR code and record their sorted recyclables. Camera QR scanning is implemented in the MVP; the current photo review and collection approval are simulated.</p><ul><li>Camera-based QR check-in</li><li>Photo selection or capture for activity submission</li><li>Clear steps for a low-friction recycling journey</li></ul></div>
+      <figure class="am-phone-feature"><div class="am-screen-shell"><img src={`${base}02-recycling-journey.webp`} alt="AMLAN recycle screen with collection-point QR scanner and photo submission" loading="lazy"/></div><figcaption><span>THE RECYCLING FLOW</span><b>Scan in. Record the action.</b></figcaption></figure>
+    </section>
+
+    <section class="am-section am-feature-row am-feature-row-reverse">
+      <div class="am-feature-copy"><div class="am-kicker">05 / SEE YOUR IMPACT</div><h2>Make progress visible.</h2><p>The home dashboard brings points, recycling indicators and the next milestone into one personal snapshot. It is designed to connect an everyday action with a clear sense of progress.</p><div class="am-demo-callout"><strong>DEMO SNAPSHOT</strong><span>The displayed recycling, CO₂ and tree-equivalent values are illustrative demo data, not independently measured environmental outcomes.</span></div></div>
+      <figure class="am-phone-feature"><div class="am-screen-shell"><img src={`${base}01-home-impact.webp`} alt="AMLAN home dashboard with demo wallet, impact indicators and recycling progress" loading="lazy"/></div><figcaption><span>THE HOME DASHBOARD</span><b>One glance at your circular impact.</b></figcaption></figure>
+    </section>
+
+    <section class="am-section am-reward-section">
+      <div class="am-section-head"><div><div class="am-kicker">06 / REWARD ECONOMY</div><h2>Turn points into everyday value.</h2></div><p>The reward experience makes participation tangible and shows how local brands could connect offers to recycling behaviour.</p></div>
+      <div class="am-reward-grid">
+        <figure class="am-phone-feature"><div class="am-screen-shell"><img src={`${base}03-points-wallet.webp`} alt="AMLAN wallet screen showing available points and recent activity" loading="lazy"/></div><figcaption><span>THE WALLET</span><b>Track points and activity.</b></figcaption></figure>
+        <figure class="am-phone-feature"><div class="am-screen-shell"><img src={`${base}04-offers-marketplace.webp`} alt="AMLAN sample marketplace with offers from illustrative partner brands" loading="lazy"/></div><figcaption><span>THE REWARDS MARKETPLACE</span><b>Discover offers picked for you.</b></figcaption></figure>
+      </div>
+      <div class="am-reward-note"><strong>Illustrative marketplace</strong><span>Brand names, discounts and point thresholds in the prototype are sample offers. No live merchant partnership is represented.</span></div>
+    </section>
+
+    <section class="am-section am-feature-row">
+      <div class="am-feature-copy"><div class="am-kicker">07 / COMMUNITY</div><h2>Make sustainable habits visible.</h2><p>AMLAN's community area gives users a place to share short recycling stories and inspire others. The intention is to move beyond a private points balance and make positive behaviour social.</p><ul><li>Community story feed</li><li>Video-sharing interface</li><li>Showcase content clearly labelled as sample or AI-generated where applicable</li></ul></div>
+      <figure class="am-phone-feature"><div class="am-screen-shell"><img src={`${base}05-community-stories.webp`} alt="AMLAN community page with a sample recycling story and video-sharing interface" loading="lazy"/></div><figcaption><span>COMMUNITY ENGAGEMENT</span><b>Small actions. Shared momentum.</b></figcaption></figure>
+    </section>
+
+    <section class="am-section am-feature-row am-feature-row-reverse">
+      <div class="am-feature-copy"><div class="am-kicker">08 / BEHAVIOURAL DESIGN</div><h2>Understand what makes recycling easier — or harder.</h2><p>A short onboarding survey asks about existing recycling habits, common disposal methods and barriers. These questions help frame the service around real user behaviour rather than assuming that awareness alone is enough.</p><ul><li>Current recycling frequency</li><li>Usual waste-handling method</li><li>Barriers such as incentives and nearby collection access</li></ul></div>
+      <figure class="am-phone-feature"><div class="am-screen-shell"><img src={`${base}06-behaviour-survey.webp`} alt="AMLAN behavioural onboarding survey asking about recycling habits and barriers" loading="lazy"/></div><figcaption><span>BEHAVIOURAL ONBOARDING</span><b>Design around real barriers.</b></figcaption></figure>
+    </section>
+
+    <section class="am-section am-loop-section" id="how-it-works">
+      <div class="am-section-head"><div><div class="am-kicker">09 / THE TWO-SIDED MODEL</div><h2>Two sides. One circular loop.</h2></div><p>Consumers build sustainable habits. Local brands create useful rewards. Each side gives the other a reason to participate.</p></div>
+      <figure class="am-loop-visual"><img src={`${base}two-sides-one-loop.webp`} alt="AMLAN two-sided user and brand partner journey infographic" loading="lazy"/><figcaption>AMLAN's proposed value exchange: user participation meets local brand engagement.</figcaption></figure>
+      <div class="am-two-sides">
+        <article class="am-side am-side-user"><div class="am-side-icon">↻</div><div class="am-kicker">THE USER JOURNEY</div><h3>Recycle. Earn. Redeem.</h3><p>Make a recycling action, record it in the app, collect points and discover offers that make the next sustainable action feel worthwhile.</p></article>
+        <article class="am-side am-side-brand"><div class="am-side-icon">✳</div><div class="am-kicker">THE BRAND PARTNER JOURNEY</div><h3>Join. Incentivise. Grow.</h3><p>Local businesses can use reward offers to create new customer touchpoints, encourage visits and connect their brand with everyday sustainable habits.</p><small>Partner benefits and revenue-share concepts are proposals in the product model, not confirmed live partnerships.</small></article>
+      </div>
+    </section>
+
+    <section class="am-section am-tech-section">
+      <div class="am-section-head"><div><div class="am-kicker">10 / PRODUCT & TECHNOLOGY</div><h2>A working Android MVP, built around the reward loop.</h2></div><p>The MVP combines native Android interface development with camera, QR and media support to demonstrate the core consumer journey.</p></div>
+      <div class="am-tech-grid">
+        <article><span>01</span><h3>Kotlin + Jetpack Compose</h3><p>Android implementation and declarative UI for the app experience.</p></article>
+        <article><span>02</span><h3>CameraX + Google ML Kit</h3><p>Camera workflow and QR scanning for collection-point check-in.</p></article>
+        <article><span>03</span><h3>ZXing</h3><p>QR code generation support for collection-point identification.</p></article>
+        <article><span>04</span><h3>Coil</h3><p>Image loading for visual content inside the Android interface.</p></article>
+        <article><span>05</span><h3>Local demo data</h3><p>Illustrative points, activity and marketplace content for the current MVP.</p></article>
+      </div>
+    </section>
+
+    <section class="am-section am-boundaries">
+      <div class="am-kicker">11 / MVP STATUS & NEXT STEP</div><h2>Demonstrated now. Connected next.</h2>
+      <div class="am-boundary-grid"><article><span class="am-status am-status-live">IN THE MVP</span><h3>Working interactions</h3><p>Android UI, onboarding, CameraX QR scanning, recycling submission flow, points wallet, sample offers and community interface.</p></article><article><span class="am-status am-status-demo">SIMULATED / ILLUSTRATIVE</span><h3>Prototype data</h3><p>OTP verification, photo verification and collection approval, points, impact indicators and merchant offers use demo or locally stored data.</p></article><article><span class="am-status am-status-next">FUTURE DEVELOPMENT</span><h3>Real-world ecosystem</h3><p>Backend integration, verified waste collection, live merchant onboarding, real reward settlement and measured environmental reporting.</p></article></div>
+    </section>
+
+    <section class="am-section am-contribution">
+      <div><div class="am-kicker">12 / MY ROLE</div><h2>Designing the behaviour. Building the product.</h2><p>{project.myContributionIntro}</p><div class="am-role-chip">Product ideation · Behavioural design · User journeys · Incentive modelling · UI/UX · Android development</div></div>
+      <ul>{contribution.map((item) => <li>{item}</li>)}</ul>
+    </section>
+
+    <section class="am-download-panel">
+      <div class="am-download-logo"><img src={`${base}amlan-logo.webp`} alt="AMLAN"/></div>
+      <div class="am-download-copy"><div class="am-kicker">TRY THE ANDROID MVP</div><h2>See the circular loop in action.</h2><p>Download the AMLAN Android build and explore the current prototype. Some data and verification steps are simulated as described above.</p><small>Android APK · 35.4 MB</small></div>
+      <a class="am-button am-button-primary" href={app} download>Download AMLAN APK <span>↓</span></a>
+    </section>
+
+    <footer class="am-endline"><span>AMLAN</span><b>From one small action to a more circular everyday.</b><a href="/contact/">Discuss this product ↗</a></footer>
+  </div>
+</section>
+
+<style>
+.amlan-page{overflow:hidden;color:var(--ink)}.amlan-page .eyebrow,.am-kicker{font-size:.68rem;font-weight:900;letter-spacing:.16em;color:#079cc4}.amlan-page .pill{border-color:rgba(0,180,220,.22)}
+.am-hero{isolation:isolate;position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(300px,.72fr);gap:34px;align-items:center;margin:22px 0 60px;padding:clamp(24px,4vw,52px);border-radius:28px;background:radial-gradient(circle at 90% 15%,rgba(0,197,235,.26),transparent 32%),linear-gradient(125deg,#071b2a 0%,#0d3045 58%,#062437 100%);color:#f4fbfd;box-shadow:0 22px 70px rgba(0,45,65,.19)}
+.am-hero-copy{position:relative;z-index:2}.am-brand-lockup{width:104px;height:104px;display:grid;place-items:center;padding:8px;background:#fff;border-radius:22px;margin-bottom:25px;box-shadow:0 12px 30px rgba(0,0,0,.18)}.am-brand-lockup img{width:100%;height:100%;object-fit:contain}.am-hero .eyebrow{color:#65e4f5}.am-hero h1{max-width:760px;font-size:clamp(2.45rem,5vw,4.7rem);line-height:1.04;letter-spacing:-.055em;margin:14px 0 18px;color:#f7fbfc}.am-hero h1 em{font-style:normal;color:#27c5e8}.am-hero-lead{font-size:1.22rem;font-weight:800;margin:0 0 9px;color:#fff}.am-hero-body{max-width:640px;color:#c4dbe4;line-height:1.75}.am-hero .pill{color:#d6edf3;background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.14)}.am-hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}.am-button{display:inline-flex;align-items:center;justify-content:center;gap:17px;padding:14px 20px;border-radius:999px;font:800 .86rem Manrope,sans-serif;text-decoration:none;transition:transform .18s ease,box-shadow .18s ease}.am-button:hover{transform:translateY(-2px)}.am-button-primary{background:#14c3e9;color:#052635;box-shadow:0 9px 25px rgba(0,185,220,.22)}.am-button-ghost{border:1px solid rgba(220,247,255,.36);color:#f4fbfd;background:rgba(255,255,255,.06)}.am-hero-note{margin-top:17px;color:#9bb9c5;font-size:.73rem;line-height:1.5}.am-hero-screen{position:relative;z-index:2;margin:0 auto;max-width:320px;transform:rotate(2deg)}.am-screen-shell{width:100%;border:8px solid #101820;border-radius:32px;padding:4px;background:#fff;overflow:hidden;box-shadow:0 18px 44px rgba(0,0,0,.18)}.am-screen-shell img{display:block;width:100%;height:auto;border-radius:21px;object-fit:contain;background:#f4f5f7}.am-screen-shell--hero{border-color:#081018;padding:5px;border-radius:34px;box-shadow:0 24px 56px rgba(0,0,0,.32),0 0 0 1px rgba(82,221,245,.35)}.am-screen-shell--hero img{border-radius:25px}.am-hero-screen figcaption{display:grid;gap:4px;margin-top:15px;text-align:center;color:#eaf8fb}.am-hero-screen figcaption span,.am-phone-feature figcaption span{font-size:.62rem;letter-spacing:.13em;color:#13b9dc;font-weight:900}.am-hero-screen figcaption b{font-size:.88rem}.am-hero-orbit{position:absolute;border:1px solid rgba(50,207,236,.16);border-radius:50%;z-index:0;pointer-events:none}.am-hero-orbit-one{width:560px;height:560px;right:-120px;top:-220px}.am-hero-orbit-two{width:420px;height:420px;right:-45px;top:-150px}
+.am-section{padding:48px 0;border-top:1px solid var(--line)}.am-section h2{font-size:clamp(1.85rem,3.3vw,2.75rem);line-height:1.12;letter-spacing:-.04em;margin:10px 0 14px}.am-section p{line-height:1.78;color:var(--ink-2)}.am-intro-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:50px;align-items:start}.am-large-copy{font-size:1.18rem;font-weight:700;line-height:1.6!important;color:var(--ink)!important;margin-top:0}.am-section-head{display:flex;justify-content:space-between;align-items:end;gap:34px;margin-bottom:22px}.am-section-head h2{margin-bottom:0}.am-section-head>p{max-width:440px;margin:0;font-size:.9rem}.am-problem-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.am-problem-grid article{padding:22px;border:1px solid var(--line);border-radius:18px;background:var(--surface)}.am-problem-grid article>span{color:#0aa8cf;font:900 .74rem Manrope,sans-serif;letter-spacing:.13em}.am-problem-grid h3,.am-tech-grid h3,.am-boundary-grid h3{margin:13px 0 6px;font-size:1.05rem}.am-problem-grid p,.am-tech-grid p,.am-boundary-grid p{font-size:.86rem;margin:0}
+.am-loop-section{padding-bottom:42px}.am-loop-visual{width:min(100%,780px);margin:26px auto 24px;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#fff}.am-loop-visual img{display:block;width:100%;height:auto;max-height:310px;object-fit:contain}.am-loop-visual figcaption{padding:11px 15px;font-size:.74rem;line-height:1.55;color:#5f7079;background:#f6f9fb}.am-loop-visual figcaption{padding:12px 16px;font-size:.75rem;color:#687780;background:#f6f9fb}.am-two-sides{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.am-side{padding:24px;border-radius:18px;background:var(--surface);border:1px solid var(--line)}.am-side-user{border-top:3px solid #09b9df}.am-side-brand{border-top:3px solid #172e3d}.am-side-icon{display:grid;place-items:center;width:44px;height:44px;border-radius:14px;background:rgba(0,180,220,.1);font-size:1.4rem;color:#049ac0;margin-bottom:16px}.am-side h3{font-size:1.35rem;margin:7px 0}.am-side p{margin:0}.am-side small{display:block;margin-top:12px;color:var(--muted);line-height:1.55}
+.am-feature-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(245px,.62fr);gap:clamp(30px,6vw,86px);align-items:center}.am-feature-row-reverse{grid-template-columns:minmax(245px,.62fr) minmax(0,1fr)}.am-feature-row-reverse .am-feature-copy{grid-column:2;grid-row:1}.am-feature-row-reverse .am-phone-feature{grid-column:1;grid-row:1}.am-feature-copy{max-width:620px}.am-feature-copy h2{max-width:600px}.am-feature-copy ul{margin:17px 0 0;padding-left:1.2rem;display:grid;gap:7px;color:var(--ink-2);font-size:.9rem;line-height:1.65}.am-feature-copy li::marker{color:#0aaed3}.am-phone-feature{margin:0 auto;width:min(100%,330px)}.am-phone-feature .am-screen-shell{border-color:#111b22;box-shadow:0 18px 44px rgba(0,0,0,.13)}.am-phone-feature figcaption{display:grid;gap:4px;padding:13px 4px}.am-phone-feature figcaption b{font-size:.94rem}.am-demo-callout,.am-reward-note{display:grid;gap:5px;padding:15px 17px;border-radius:13px;background:rgba(0,174,213,.09);border:1px solid rgba(0,174,213,.25)}.am-demo-callout strong,.am-reward-note strong{color:#058daf;font-size:.72rem;font-weight:900;letter-spacing:.08em}.am-demo-callout span,.am-reward-note span{font-size:.8rem;line-height:1.6;color:var(--muted)}.am-reward-section{background:linear-gradient(180deg,transparent,rgba(0,174,213,.035),transparent)}.am-reward-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px;align-items:start}.am-reward-grid .am-phone-feature{width:min(100%,300px)}.am-reward-note{margin-top:18px}
+.am-tech-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}.am-tech-grid article{padding:18px 16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}.am-tech-grid article>span{display:inline-flex;color:#05a8cf;font:900 .7rem Manrope,sans-serif}.am-tech-grid h3{font-size:.94rem;line-height:1.35}.am-tech-grid p{font-size:.78rem;line-height:1.6}.am-boundary-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:24px}.am-boundary-grid article{border:1px solid var(--line);border-radius:16px;padding:21px;background:var(--surface)}.am-status{display:inline-flex;align-items:center;padding:7px 9px;border-radius:7px;font-size:.61rem;font-weight:900;letter-spacing:.08em}.am-status-live{background:rgba(30,174,125,.12);color:#158b68}.am-status-demo{background:rgba(220,157,38,.13);color:#a46b08}.am-status-next{background:rgba(0,160,210,.1);color:#0789ae}.am-contribution{display:grid;grid-template-columns:.92fr 1.08fr;gap:48px}.am-contribution>div>p{max-width:560px}.am-contribution ul{margin:0;padding-left:1.25rem;display:grid;gap:12px;color:var(--ink-2);font-size:.9rem;line-height:1.7}.am-contribution li::marker{color:#04acd1}.am-role-chip{display:inline-flex;margin-top:10px;padding:10px 13px;border-radius:10px;background:rgba(0,174,213,.09);color:#058daf;font-size:.75rem;font-weight:800;line-height:1.5}
+.am-download-panel{display:grid;grid-template-columns:106px minmax(0,1fr) auto;gap:24px;align-items:center;margin-top:30px;padding:27px;border-radius:23px;background:linear-gradient(110deg,#071b2a,#0b3c52 65%,#087d9f);color:#f4fbfd}.am-download-logo{width:100px;height:100px;padding:10px;border-radius:18px;background:#fff;display:grid;place-items:center}.am-download-logo img{width:100%;height:100%;object-fit:contain}.am-download-copy .am-kicker{color:#55ddf4}.am-download-copy h2{font-size:1.6rem;margin:6px 0}.am-download-copy p{max-width:650px;color:#c3e1e9;margin:0 0 7px;font-size:.84rem;line-height:1.65}.am-download-copy small{color:#8ebdcb;font-size:.73rem}.am-endline{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:25px 0 5px;color:var(--muted);font-size:.8rem}.am-endline span{color:#079ec6;font-weight:900;letter-spacing:.13em}.am-endline b{color:var(--ink);font-size:.85rem}.am-endline a{font-weight:800;color:#079ec6;white-space:nowrap}
+@media(max-width:940px){.am-hero{grid-template-columns:1fr .72fr}.am-hero h1{font-size:clamp(2.2rem,4.5vw,3.6rem)}.am-hero-screen{max-width:280px}.am-tech-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.am-intro-grid{gap:28px}}
+@media(max-width:720px){.am-hero{grid-template-columns:1fr;padding:25px;gap:28px}.am-hero-screen{width:min(100%,270px);grid-row:1;max-width:270px}.am-hero-copy{grid-row:2}.am-hero h1{font-size:clamp(2.5rem,11vw,3.6rem)}.am-hero-orbit{right:-260px}.am-intro-grid,.am-feature-row,.am-feature-row-reverse,.am-contribution{grid-template-columns:1fr;gap:24px}.am-feature-row-reverse .am-feature-copy,.am-feature-row-reverse .am-phone-feature{grid-column:auto;grid-row:auto}.am-feature-row-reverse .am-phone-feature{grid-row:2}.am-section{padding:36px 0}.am-section-head{display:block}.am-section-head>p{margin-top:12px}.am-problem-grid,.am-two-sides,.am-boundary-grid{grid-template-columns:1fr}.am-reward-grid{gap:14px}.am-reward-grid .am-phone-feature{width:100%}.am-screen-shell{border-width:6px;border-radius:26px}.am-download-panel{grid-template-columns:76px minmax(0,1fr);padding:20px;gap:16px}.am-download-logo{width:72px;height:72px;border-radius:14px}.am-download-panel .am-button{grid-column:1/-1;width:100%}.am-endline{align-items:flex-start;flex-direction:column}}
+@media(max-width:420px){.am-reward-grid{grid-template-columns:1fr}.am-reward-grid .am-phone-feature{width:min(100%,290px)}.am-hero-actions{display:grid}.am-button{width:100%}.am-brand-lockup{width:86px;height:86px}.am-tech-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>

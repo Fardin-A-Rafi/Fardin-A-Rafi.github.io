@@ -1,0 +1,369 @@
+---
+import BaseLayout from '../components/BaseLayout.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+import site from '../data/site.json';
+import projects from '../content/projects/projects.json';
+import amlanProject from '../content/projects/amlan.json';
+
+const hiddenProjectSlugs = new Set(['task', 'park-royal']);
+const allProjects = [
+  ...projects.filter((project) => project.slug !== 'amlan' && !hiddenProjectSlugs.has(project.slug)),
+  amlanProject,
+];
+const findProject = (slug) => allProjects.find((project) => project.slug === slug);
+const cardProject = (slug) => {
+  const project = findProject(slug);
+  return project ? { ...project, status: 'published' } : null;
+};
+
+const senpai = findProject('senpai');
+const amlan = findProject('amlan');
+const selectedProductAndBusiness = [
+  'nexcart',
+  '5-in-1-personal-care-propack',
+  'markit',
+  'wegro-x-sheba',
+].map(cardProject).filter(Boolean);
+const collaborations = [
+  'team-kiloflight',
+  'melbu-design-innovation-challenge',
+].map(cardProject).filter(Boolean);
+const focus = [
+  { icon: '◇', title: 'Product Design', text: 'Physical products, user needs and design development.', href: '/work/?category=Product%20Design' },
+  { icon: '⌘', title: 'Business Solutions', text: 'Structured thinking around business problems and services.', href: '/work/?category=Business%20Solution%20Design' },
+  { icon: '▣', title: 'Digital Products', text: 'Digital concepts, interfaces and product experiences.', href: '/work/?category=Digital%20Products' },
+  { icon: '✳', title: 'Brand & Launches', text: 'Brand work, packaging and product commercialization.', href: '/work/?category=Brand%20%26%20Product%20Launches' },
+];
+---
+<BaseLayout title="Fardin A. Rafi — Technology, AI, Design & Innovation" active="home">
+  <section class="hero hero--stacked" aria-label="Introduction">
+    <figure class="hero-panorama reveal">
+      <img
+        src="/images/hero/fardin-hero-panorama.webp"
+        alt="Fardin A. Rafi in front of a Stockholm waterfront sunset, with KTH, MELBU and KUET logos"
+        width="1536"
+        height="384"
+        fetchpriority="high"
+      />
+    </figure>
+
+    <div class="hero-cover-copy container reveal">
+      <div class="hero-kicker"><span class="hero-kicker-dot"></span>{site.roleLine}</div>
+      <div class="hero-context">PORTFOLIO <span>/</span> STOCKHOLM, SWEDEN</div>
+
+      <div class="hero-copy-grid">
+        <div class="hero-main-copy">
+          <h1 class="hero-headline">
+            <span class="hero-headline-primary">I turn ideas into</span>
+            <span class="hero-headline-accent">products and solutions</span>
+            <span class="hero-headline-primary">that create business value.</span>
+          </h1>
+        </div>
+
+        <div class="hero-copy-aside">
+          <p class="hero-intro">I’m Fardin A. Rafi — an engineer exploring how technology and AI can turn thoughtful design and innovation into practical business solutions.</p>
+          <div class="hero-specialisms" aria-label="Areas of focus">
+            <span>Technology</span>
+            <span>AI</span>
+            <span>Design</span>
+            <span>Innovation</span>
+            <span>Business Solutions</span>
+          </div>
+          <div class="hero-actions hero-actions--featured">
+            <a class="btn btn-primary hero-cta hero-cta--work" href="/work/">Explore My Work <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-ghost hero-cta hero-cta--github" href={site.github} target="_blank" rel="noopener noreferrer" aria-label="Visit Fardin A. Rafi on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-ghost hero-cta hero-cta--about" href="/about/">About Me <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-meta">
+            <span class="hero-location">⌖ Based in {site.location}</span>
+            <span class="hero-availability"><i aria-hidden="true"></i>{site.availabilityNote}</span>
+          </div>
+        </div>
+      </div>
+      <a class="hero-scroll hero-scroll--stacked" href="#selected-work"><span class="hero-scroll-line"></span>SCROLL TO EXPLORE</a>
+    </div>
+  </section>
+
+  <section class="section-sm" aria-label="Areas of focus">
+    <div class="container stats-strip capability-strip">
+      <div class="stat"><strong>Technology</strong><span>Tools and connected systems</span></div>
+      <div class="stat"><strong>AI</strong><span>Intelligent applications</span></div>
+      <div class="stat"><strong>Design</strong><span>Human-centred products</span></div>
+      <div class="stat"><strong>Innovation</strong><span>Ideas into possibilities</span></div>
+      <div class="stat"><strong>Business Solutions</strong><span>Practical value creation</span></div>
+    </div>
+  </section>
+
+  <section class="section home-flagship-section" id="selected-work" aria-labelledby="flagship-heading">
+    <div class="container">
+      <div class="section-heading home-section-heading">
+        <div><div class="eyebrow">Flagship digital products</div><h2 id="flagship-heading">Ideas turned into working products.</h2></div>
+        <p>Two independently developed products that bring together product thinking, user experience and hands-on implementation.</p>
+      </div>
+
+      <div class="home-spotlight-grid">
+        <article class="home-spotlight home-spotlight-senpai">
+          <a class="home-spotlight-visual" href="/projects/senpai/" aria-label="Explore senpAI case study">
+            <img src={senpai?.cover || '/images/projects/senpai/senpai-cover.webp'} alt="senpAI — Turn AI Into Ability, an AI-powered workplace intelligence and personalised learning platform" loading="lazy" />
+            <span class="home-spotlight-index">01 / FEATURED PRODUCT</span>
+          </a>
+          <div class="home-spotlight-copy">
+            <div class="home-spotlight-meta"><span>AI · Digital Product</span><span>2026</span></div>
+            <h3>senpAI</h3>
+            <p>Turn AI Into Ability. An AI-powered workplace intelligence and personalised learning platform that transforms everyday AI-assisted work into opportunities for professional growth.</p>
+            <div class="home-spotlight-tags"><span>Product strategy</span><span>Full-stack development</span><span>AI integration</span></div>
+            <div class="home-spotlight-actions">
+              <a class="btn btn-primary" href="/projects/senpai/">Explore case study ↗</a>
+              <a class="home-quiet-link" href="https://senpai-mvp.vercel.app/demo" target="_blank" rel="noreferrer">Try interactive demo ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="home-spotlight home-spotlight-amlan">
+          <a class="home-spotlight-visual" href="/projects/amlan/" aria-label="Explore AMLAN case study">
+            <img src={amlan?.cover || '/images/projects/amlan/amlan-cover.webp'} alt="AMLAN — a circular recycling and rewards platform connecting everyday recyclers with local brands" loading="lazy" />
+            <span class="home-spotlight-index">02 / FEATURED PRODUCT</span>
+          </a>
+          <div class="home-spotlight-copy">
+            <div class="home-spotlight-meta"><span>Digital Product · Android MVP</span><span>2026</span></div>
+            <h3>AMLAN</h3>
+            <p>Making recycling rewarding. A two-sided circular platform that connects everyday recycling actions with points, community participation and local-brand rewards.</p>
+            <div class="home-spotlight-tags"><span>Behavioural design</span><span>UI/UX</span><span>Kotlin · Jetpack Compose</span></div>
+            <div class="home-spotlight-actions">
+              <a class="btn btn-primary" href="/projects/amlan/">Explore case study ↗</a>
+              <a class="home-quiet-link" href="/downloads/amlan-app-release.apk" download>Android MVP ↓</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section home-selected-section" aria-labelledby="selected-projects-heading">
+    <div class="container">
+      <div class="section-heading home-section-heading">
+        <div><div class="eyebrow">Selected product & business work</div><h2 id="selected-projects-heading">Designing products. Solving operational problems.</h2></div>
+        <a class="text-link" href="/work/">View all work ↗</a>
+      </div>
+      <div class="grid project-grid home-selected-grid">
+        {selectedProductAndBusiness.map((project) => <ProjectCard project={project} />)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section home-research-section" aria-labelledby="research-heading">
+    <div class="container">
+      <div class="section-heading home-section-heading">
+        <div><div class="eyebrow">Research & publications</div><h2 id="research-heading">Engineering questions. Evidence-led exploration.</h2></div>
+        <a class="text-link" href="/research/">Explore research ↗</a>
+      </div>
+      <div class="home-research-grid">
+        <a class="home-research-card" href="/research/lattice-basketball/">
+          <div class="home-research-visual home-research-visual-basketball">
+            <img src="/images/research/basketball/wilson-airless-gen1-product.webp" alt="Wilson Airless Gen1 3D-printed lattice basketball product" loading="lazy" />
+            <span>PRODUCT RESEARCH · CFD / ANSYS FLUENT</span>
+          </div>
+          <div class="home-research-copy">
+            <div class="home-research-meta">2024 · KUET thesis connection</div>
+            <h3>Wilson’s Airless Gen1: What Does a Lattice Design Change in Gameplay?</h3>
+            <p>A product-design exploration connected to my numerical study of airflow, drag and lift around a hexagonal-hole lattice basketball.</p>
+            <span class="text-link">Explore basketball research ↗</span>
+          </div>
+        </a>
+        <a class="home-research-card" href="/research/explainable-ai-composites/">
+          <div class="home-research-visual home-research-visual-elsevier">
+            <img src="/images/research/publications/elsevier-composites-first-page.webp" alt="First page of the Elsevier Composites Part B: Engineering research article" loading="lazy" />
+            <span>ELSEVIER · PEER-REVIEWED JOURNAL ARTICLE</span>
+          </div>
+          <div class="home-research-copy">
+            <div class="home-research-meta">Composites Part B: Engineering · Elsevier</div>
+            <h3>Explainable machine learning for nanoparticle-enhanced composites</h3>
+            <p>A research contribution to a multi-property prediction framework for carbon fibre/epoxy composites using interpretable machine-learning methods.</p>
+            <span class="text-link">Read the research overview ↗</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section home-collaboration-section" aria-labelledby="collaboration-heading">
+    <div class="container">
+      <div class="section-heading home-section-heading">
+        <div><div class="eyebrow">Projects & collaborations</div><h2 id="collaboration-heading">Building with teams. Learning across borders.</h2></div>
+        <a class="text-link" href="/work/?category=Projects%20%26%20Collaborations">Explore collaborations ↗</a>
+      </div>
+      <div class="grid two-col home-collaboration-grid">
+        {collaborations.map((project) => <ProjectCard project={project} />)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section-sm home-focus-section">
+    <div class="container">
+      <div class="section-heading"><div><div class="eyebrow">Areas of focus</div><h2>Different ways to create value.</h2></div><p>Explore work across physical products, business challenges, digital experiences and commercialization.</p></div>
+      <div class="grid four-col">{focus.map((item) => <a class="focus-card" href={item.href}><div class="focus-icon">{item.icon}</div><h3>{item.title}</h3><p>{item.text}</p><span class="text-link" style="margin-top:16px">Explore ↗</span></a>)}</div>
+    </div>
+  </section>
+
+  <section class="section home-about-section">
+    <div class="container dark-panel" style="padding:clamp(28px,5vw,58px);border-radius:24px">
+      <div class="eyebrow">The person behind the work</div>
+      <div class="split" style="margin-top:18px">
+        <div><h2>A curious mind with a practical approach.</h2><p>My background combines engineering with integrated product development and innovation management. I enjoy connecting technical thinking, user needs and business perspectives.</p><a class="btn btn-primary" href="/about/">More about me ↗</a></div>
+        <div class="grid two-col"><div class="focus-card"><div class="focus-icon">⌂</div><h3>KUET</h3><p>Engineering</p></div><div class="focus-card"><div class="focus-icon">✳</div><h3>KTH</h3><p>Integrated Product Development & Innovation Management</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-sm adventures-home-feature" aria-label="Explore adventures">
+    <div class="container adventures-home-grid">
+      <div class="adventures-home-copy">
+        <div class="eyebrow">Keep exploring</div>
+        <h2>Beyond the project pages.</h2>
+        <p>Research, experiences and notes from an ongoing learning journey.</p>
+        <div class="tag-row">
+          <a class="btn btn-outline" href="/research/">Research ↗</a>
+          <a class="btn btn-outline" href="/journal/">Journal ↗</a>
+        </div>
+      </div>
+      <a class="adventures-home-card" href="/adventures/" aria-label="Explore Adventures — 13+ countries and 45+ cities">
+        <img src="/images/adventures/banner.webp" alt="A paragliding adventure against a mountain landscape" width="1920" height="1080" loading="lazy" />
+        <span class="adventures-home-shade" aria-hidden="true"></span>
+        <span class="adventures-home-card-copy">
+          <span class="adventures-home-kicker">PERSONAL TRAVEL JOURNAL</span>
+          <strong>Adventures</strong>
+          <span class="adventures-home-stats">13+ countries <i>·</i> 45+ cities <i>·</i> many more to go</span>
+          <span class="adventures-home-link">Explore the journey ↗</span>
+        </span>
+      </a>
+    </div>
+  </section>
+
+  <section class="section-sm"><div class="container dark-panel home-contact-panel" style="padding:38px;border-radius:22px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap"><div><div class="eyebrow">Let’s connect</div><h2 style="margin:8px 0">Have something in mind?</h2><p style="margin:0">Open to meaningful collaborations and opportunities.</p></div><a class="btn btn-primary" href="/contact/">Get in touch ↗</a></div></section>
+
+  <style>
+    .home-flagship-section{padding-top:72px}
+    .home-section-heading{align-items:end}
+    .home-section-heading>p{max-width:510px}
+    .home-spotlight-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+    .home-spotlight{overflow:hidden;border:1px solid var(--line);border-radius:22px;background:var(--surface);box-shadow:0 12px 35px rgba(16,25,35,.055);transition:transform .25s ease,box-shadow .25s ease}
+    .home-spotlight:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+    .home-spotlight-visual{position:relative;display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;overflow:hidden;background:#e8efeb}
+    .home-spotlight-visual img{display:block;width:100%;height:100%;object-fit:contain;transition:transform .4s ease}
+    .home-spotlight:hover .home-spotlight-visual img{transform:scale(1.025)}
+    .home-spotlight-senpai .home-spotlight-visual{background:linear-gradient(135deg,#071d1c,#123f36)}
+    .home-spotlight-amlan .home-spotlight-visual{background:linear-gradient(135deg,#071b2a,#0d4056)}
+    .home-spotlight-index{position:absolute;left:16px;top:16px;padding:7px 10px;border:1px solid rgba(255,255,255,.25);border-radius:999px;background:rgba(6,23,26,.76);color:#e5fff7;font-size:.62rem;font-weight:900;letter-spacing:.11em;backdrop-filter:blur(8px)}
+    .home-spotlight-copy{padding:24px 25px 26px}
+    .home-spotlight-meta{display:flex;justify-content:space-between;gap:12px;color:var(--teal-dark);font-size:.67rem;font-weight:900;letter-spacing:.09em;text-transform:uppercase}
+    :root[data-theme="dark"] .home-spotlight-meta{color:var(--teal)}
+    .home-spotlight-copy h3{margin:11px 0 8px;font-size:clamp(1.6rem,2.4vw,2.1rem)}
+    .home-spotlight-copy p{min-height:84px;font-size:.91rem;line-height:1.75}
+    .home-spotlight-tags{display:flex;flex-wrap:wrap;gap:7px;margin:17px 0 20px}
+    .home-spotlight-tags span{padding:6px 9px;border:1px solid var(--line);border-radius:999px;color:var(--muted);font-size:.68rem;font-weight:700}
+    .home-spotlight-actions{display:flex;align-items:center;flex-wrap:wrap;gap:14px}
+    .home-spotlight-actions .btn{font-size:.82rem;padding:11px 15px}
+    .home-quiet-link{font-size:.8rem;font-weight:800;color:var(--teal-dark)}
+    :root[data-theme="dark"] .home-quiet-link{color:var(--teal)}
+    .home-selected-section{padding-top:30px}
+    .home-selected-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+    .home-selected-grid .card-cover{aspect-ratio:4/3}
+    .home-research-section{padding-top:40px}
+    .home-research-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+    .home-research-card{overflow:hidden;border:1px solid var(--line);border-radius:20px;background:var(--surface);transition:transform .24s ease,box-shadow .24s ease}
+    .home-research-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+    .home-research-visual{position:relative;display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;overflow:hidden;background:#eef2f1}
+    .home-research-visual img{display:block;width:100%;height:100%;object-fit:contain}
+    .home-research-visual-basketball img{padding:16px;object-fit:contain}
+    .home-research-visual-elsevier img{padding:12px 18px;object-fit:contain}
+    .home-research-visual>span{position:absolute;left:14px;bottom:13px;padding:7px 10px;border-radius:999px;background:rgba(8,24,29,.88);color:#fff;font-size:.59rem;font-weight:900;letter-spacing:.1em}
+    .home-research-copy{padding:22px 24px 24px}
+    .home-research-meta{color:var(--teal-dark);font-size:.67rem;font-weight:900;letter-spacing:.08em;text-transform:uppercase}
+    :root[data-theme="dark"] .home-research-meta{color:var(--teal)}
+    .home-research-copy h3{margin:10px 0 9px;font-size:1.24rem;line-height:1.3}
+    .home-research-copy p{min-height:80px;font-size:.88rem;line-height:1.72}
+    .home-research-copy .text-link{color:var(--teal-dark);font-size:.8rem}
+    :root[data-theme="dark"] .home-research-copy .text-link{color:var(--teal)}
+    .home-collaboration-section{padding-top:36px}
+    .home-collaboration-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .home-focus-section{padding-top:42px}
+    .home-about-section{padding-top:50px}
+    .home-contact-panel .eyebrow{color:var(--teal)}
+    .adventures-home-feature{padding-top:52px;padding-bottom:56px}
+    .adventures-home-grid{display:grid;grid-template-columns:minmax(250px,.78fr) minmax(0,1.22fr);gap:clamp(24px,4vw,52px);align-items:center}
+    .adventures-home-copy h2{margin:9px 0 12px;font-size:clamp(2rem,3.5vw,3rem)}
+    .adventures-home-copy p{max-width:410px;margin-bottom:20px}
+    .adventures-home-card{position:relative;display:block;min-height:300px;overflow:hidden;border:1px solid rgba(255,255,255,.16);border-radius:22px;isolation:isolate;background:#10202b;box-shadow:0 20px 55px rgba(16,25,35,.15);color:#fff}
+    .adventures-home-card img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:center 46%;transition:transform .5s ease}
+    .adventures-home-card:hover img{transform:scale(1.035)}
+    .adventures-home-shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(7,17,25,.88),rgba(7,17,25,.55) 57%,rgba(7,17,25,.08))}
+    .adventures-home-card-copy{min-height:300px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:clamp(22px,4vw,42px)}
+    .adventures-home-kicker{color:#79e5d4;font-size:.65rem;font-weight:800;letter-spacing:.16em}
+    .adventures-home-card-copy strong{margin:9px 0 6px;color:#fff;font:800 clamp(2.4rem,5vw,4rem) Manrope,sans-serif;letter-spacing:-.07em;line-height:1}
+    .adventures-home-stats{color:rgba(255,255,255,.88);font-size:.9rem;font-weight:600}
+    .adventures-home-stats i{color:#78e2d0;font-style:normal;padding:0 4px}
+    .adventures-home-link{margin-top:22px;padding:9px 13px;border:1px solid rgba(255,255,255,.45);border-radius:999px;color:#fff;font-size:.78rem;font-weight:800;background:rgba(255,255,255,.08);backdrop-filter:blur(8px)}
+    @media(max-width:1050px){.home-selected-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:760px){.home-flagship-section{padding-top:46px}.home-section-heading{display:block}.home-section-heading>p{margin-top:12px}.home-spotlight-grid,.home-research-grid,.home-collaboration-grid{grid-template-columns:1fr}.home-spotlight-copy{padding:20px}.home-spotlight-copy p,.home-research-copy p{min-height:0}.home-selected-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.home-research-copy{padding:19px}.home-collaboration-section{padding-top:28px}.adventures-home-feature{padding-top:35px;padding-bottom:40px}.adventures-home-grid{grid-template-columns:1fr;gap:20px}.adventures-home-card,.adventures-home-card-copy{min-height:265px}.adventures-home-card-copy{padding:24px}.adventures-home-card-copy strong{font-size:clamp(2.5rem,12vw,3.5rem)}.adventures-home-stats{font-size:.76rem}}
+    @media(max-width:460px){.home-selected-grid{grid-template-columns:1fr}.home-spotlight-actions{align-items:stretch;flex-direction:column}.home-spotlight-actions .btn{width:100%}.home-quiet-link{text-align:center}}
+  
+    /* HOMEPAGE_HERO_CTA_ALIGNMENT_V1 */
+    .hero--stacked .hero-actions.hero-actions--featured {
+      display: grid;
+      grid-template-columns: 1.18fr 1fr .88fr;
+      align-items: stretch;
+      gap: 11px;
+      width: 100%;
+      max-width: 540px;
+      margin-top: 26px;
+    }
+    .hero--stacked .hero-actions.hero-actions--featured .hero-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-width: 0;
+      min-height: 60px;
+      padding: 16px 13px;
+      border-radius: 15px;
+      font-size: .96rem;
+      font-weight: 850;
+      line-height: 1.15;
+      letter-spacing: -.012em;
+      white-space: nowrap;
+      box-shadow: 0 10px 24px rgba(0,0,0,.16);
+    }
+    .hero--stacked .hero-actions.hero-actions--featured .hero-cta--work {
+      background: #36d0b4;
+      border-color: #36d0b4;
+      color: #062b29;
+      box-shadow: 0 12px 28px rgba(54,208,180,.22);
+    }
+    .hero--stacked .hero-actions.hero-actions--featured .hero-cta--github {
+      background: rgba(255,255,255,.105);
+      border-color: rgba(255,255,255,.42);
+      color: #f6f9fa;
+    }
+    .hero--stacked .hero-actions.hero-actions--featured .hero-cta--about {
+      background: rgba(255,255,255,.035);
+      border-color: rgba(255,255,255,.34);
+      color: #f6f9fa;
+    }
+    .hero--stacked .hero-actions.hero-actions--featured .hero-cta:hover {
+      transform: translateY(-3px);
+      filter: brightness(1.08);
+    }
+    @media (max-width: 680px) {
+      .hero--stacked .hero-actions.hero-actions--featured {
+        grid-template-columns: 1fr;
+        max-width: 360px;
+        gap: 10px;
+        margin-top: 20px;
+      }
+      .hero--stacked .hero-actions.hero-actions--featured .hero-cta {
+        min-height: 56px;
+        padding: 15px 18px;
+      }
+    }
+</style>
+</BaseLayout>

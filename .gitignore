@@ -1,0 +1,60 @@
+node_modules/
+dist/
+.astro/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+# Local backups
+/backups/
+*before-*.json
+
+# Temporary patch folders
+/portfolio-patch-src/
+/portfolio-visual-refinement-patch/
+/preview/
+/fardin-hero-headline-fix/
+
+# Temporary installation scripts
+/ADD-GITHUB-PROFILE-LINKS.mjs
+/ALIGN-HOMEPAGE-HERO-BUTTONS.mjs
+
+# Temporary project update documentation
+/*-ASSET-MAP.md
+/*-INSTALLATION-GUIDE.txt
+/*-UPDATE-README.txt
+# Portfolio backups
+/backups/
+**/*before-*.json
+
+# Temporary patch folders
+/portfolio-patch-src/
+/portfolio-visual-refinement-patch/
+/preview/
+/fardin-hero-headline-fix/
+
+# Temporary update and recovery scripts
+/ADD-GITHUB-PROFILE-LINKS.mjs
+/ALIGN-HOMEPAGE-HERO-BUTTONS.mjs
+/UPDATE-*.mjs
+/RESTORE-*.mjs
+/RESTORE-*.ps1
+/RUN-*.cmd
+
+# Internal installation guides and working notes
+/*.txt
+/*-ASSET-MAP.md
+/CONTENT-INVENTORY.md
+/*-README.md
+# Remaining local installation scripts
+/INSTALL-TRAINING-UPDATE.ps1
+/ADD-GITHUB-PROFILE-LINKS.mjs
+/ALIGN-HOMEPAGE-HERO-BUTTONS.mjs
+/UPDATE-*.mjs
+/RESTORE-*.mjs
+/RESTORE-*.ps1
+/RUN-*.cmd
+
+# Downloaded patch archives
+/*.zip

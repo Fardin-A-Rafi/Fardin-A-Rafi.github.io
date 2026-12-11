@@ -1,0 +1,139 @@
+singletons:
+  - name: site
+    label: Profile & Site Settings
+    file: src/data/site.json
+    icon: settings
+    fields:
+      - { name: name, label: Name, widget: string }
+      - { name: initials, label: Initials, widget: string }
+      - { name: roleLine, label: Eyebrow / Role Line, widget: string }
+      - { name: headline, label: Homepage Headline, widget: string }
+      - { name: intro, label: Introduction, widget: text }
+      - { name: location, label: Location, widget: string }
+      - { name: portrait, label: Portrait Image, widget: image, required: false }
+      - { name: email, label: Public Email, widget: string, required: false }
+      - { name: linkedin, label: LinkedIn URL, widget: string, required: false }
+      - { name: github, label: GitHub URL, widget: string, required: false }
+      - { name: cv, label: CV PDF, widget: file, required: false }
+      - { name: availabilityNote, label: Availability Note, widget: string, required: false }
+      - { name: footerNote, label: Footer Text, widget: string, required: false }
+
+backend:
+  name: github
+  repo: Fardin-A-Rafi/Fardin-A-Rafi.github.io
+  branch: main
+  auth_methods: [token]
+
+media_folder: public/images/uploads
+public_folder: /images/uploads
+
+collections:
+  - name: projects
+    label: Projects
+    label_singular: Project
+    file: src/content/projects/projects.json
+    format: json
+    identifier_field: slug
+    fields:
+      - { name: slug, label: URL Slug, widget: string }
+      - { name: title, label: Title, widget: string }
+      - { name: category, label: Main Category, widget: select, options: [Product Design, Business Solution Design, Projects & Collaborations, Digital Products, Brand & Product Launches, Case Studies] }
+      - { name: categories, label: Additional Categories, widget: list, required: false }
+      - { name: description, label: Short Description, widget: text }
+      - { name: overview, label: Project Overview, widget: text, required: false }
+      - { name: cover, label: Cover Image, widget: image, required: false }
+      - { name: featured, label: Featured on Homepage, widget: boolean, default: false }
+      - { name: status, label: Publication Status, widget: select, options: [draft, published], default: draft }
+      - { name: role, label: Your Role, widget: string, required: false }
+      - { name: year, label: Year, widget: string, required: false }
+      - { name: myContribution, label: My Contribution, widget: list, required: false }
+      - { name: tags, label: Tags, widget: list, required: false }
+      - { name: problem, label: Problem / Pain Points, widget: text, required: false }
+      - { name: targetUsers, label: Target Users, widget: text, required: false }
+      - { name: solution, label: Solution, widget: text, required: false }
+      - { name: features, label: Features, widget: list, required: false }
+      - { name: process, label: Design / Development Process, widget: list, required: false }
+      - name: gallery
+        label: Gallery Images
+        widget: list
+        required: false
+        fields:
+          - { name: src, label: Image, widget: image }
+          - { name: alt, label: Image Description, widget: string }
+      - { name: outcome, label: Outcome / Learning, widget: text, required: false }
+  - name: experience
+    label: Professional Experience
+    label_singular: Experience
+    file: src/data/experience.json
+    format: json
+    identifier_field: company
+    fields:
+      - { name: company, label: Company, widget: string }
+      - { name: role, label: Position, widget: string }
+      - { name: period, label: Dates, widget: string, required: false }
+      - { name: summary, label: Responsibilities and outcomes, widget: text }
+      - { name: status, label: Publication Status, widget: select, options: [draft, published], default: draft }
+  - name: research
+    label: Research & Publications
+    label_singular: Research Entry
+    file: src/data/research.json
+    format: json
+    identifier_field: title
+    fields:
+      - { name: title, label: Title, widget: string }
+      - { name: type, label: Work Type, widget: string }
+      - { name: summary, label: Summary, widget: text }
+      - { name: status, label: Publication Status, widget: select, options: [draft, published], default: draft }
+  - name: achievements
+    label: Competitions & Achievements
+    label_singular: Achievement
+    file: src/data/achievements.json
+    format: json
+    identifier_field: title
+    fields:
+      - { name: title, label: Award or Competition, widget: string }
+      - { name: result, label: Result, widget: string }
+      - { name: detail, label: Details, widget: text }
+      - { name: status, label: Publication Status, widget: select, options: [draft, published], default: draft }
+  - name: education
+    label: Education
+    label_singular: Education Entry
+    file: src/data/education.json
+    format: json
+    identifier_field: institution
+    fields:
+      - { name: institution, label: Institution, widget: string }
+      - { name: qualification, label: Qualification, widget: string }
+      - { name: program, label: Programme / Degree, widget: string }
+      - { name: period, label: Study Dates, widget: string, required: false }
+      - { name: summary, label: Details, widget: text }
+      - { name: status, label: Publication Status, widget: select, options: [draft, published], default: draft }
+  - name: adventures
+    label: Adventures & Photo Stories
+    label_singular: Adventure
+    file: src/data/adventures.json
+    format: json
+    identifier_field: title
+    fields:
+      - { name: title, label: Title, widget: string }
+      - { name: location, label: Location, widget: string, required: false }
+      - { name: date, label: Date, widget: string, required: false }
+      - { name: cover, label: Cover Photograph, widget: image }
+      - { name: story, label: Story / Caption, widget: text }
+      - { name: status, label: Publication Status, widget: select, options: [draft, published], default: draft }
+  - name: articles
+    label: Journal Articles
+    label_singular: Journal Article
+    file: src/content/articles/articles.json
+    format: json
+    identifier_field: slug
+    fields:
+      - { name: slug, label: URL Slug, widget: string }
+      - { name: title, label: Title, widget: string }
+      - { name: category, label: Category, widget: string, required: false }
+      - { name: date, label: Publication Date, widget: datetime, required: false }
+      - { name: description, label: Short Description, widget: text }
+      - { name: overview, label: Project Overview, widget: text, required: false }
+      - { name: cover, label: Cover Image, widget: image, required: false }
+      - { name: status, label: Publication Status, widget: select, options: [draft, published], default: draft }
+      - { name: body, label: Article Body, widget: markdown }

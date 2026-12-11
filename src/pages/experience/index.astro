@@ -1,0 +1,10 @@
+---
+import BaseLayout from '../../components/BaseLayout.astro';
+import experience from '../../data/experience.json';
+import site from '../../data/site.json';
+const visibleExperience = import.meta.env.DEV ? experience : experience.filter((item) => item.status === 'published');
+---
+<BaseLayout title="Professional Experience — Fardin A Rafi" active="experience">
+  <section class="page-hero"><div class="container"><div class="eyebrow">Professional journey</div><h1>Experience across products, brands and business.</h1><p>A record of roles, initiatives and contributions. Entries are drafts until dates, responsibilities and outcomes are confirmed.</p>{site.cv && <a class="btn btn-primary" href={site.cv}>Download CV ↓</a>}</div></section>
+  <section class="section-sm"><div class="container"><div class="timeline">{visibleExperience.map((item) => <article class="timeline-item"><div class="period">{item.period}</div><h3>{item.role}</h3><strong>{item.company}</strong><p>{item.summary}</p><span class="pill status-draft">Draft — verify details</span></article>)}</div>{visibleExperience.length === 0 && <div class="empty-state"><h3>Experience details are being prepared.</h3><p>Verified roles, dates and contributions will appear here once reviewed.</p></div>}</div></section>
+</BaseLayout>

@@ -1,0 +1,9 @@
+---
+import BaseLayout from '../../components/BaseLayout.astro';
+import articles from '../../content/articles/articles.json';
+const published = articles.filter((article) => article.status === 'published');
+---
+<BaseLayout title="Journal — Fardin A Rafi">
+  <section class="page-hero"><div class="container"><div class="eyebrow">Journal / Notes & reflections</div><h1>Ideas in progress. Lessons from doing.</h1><p>Writing about product development, innovation, technology, business and experiences along the way.</p></div></section>
+  <section class="section-sm"><div class="container">{published.length ? <div class="grid two-col">{published.map((article) => <a class="card article-card" href={`/journal/${article.slug}/`}><div class="card-meta"><span class="pill">{article.category || 'Journal'}</span><span class="article-date">{article.date || ''}</span></div><h3>{article.title}</h3><p>{article.description}</p><span class="text-link">Read article ↗</span></a>)}</div> : <div class="empty-state"><div class="focus-icon" style="margin-inline:auto">✎</div><h2>First notes coming soon.</h2><p>This space is ready for articles, reflections and ideas. New posts can be added through the content system.</p></div>}</div></section>
+</BaseLayout>

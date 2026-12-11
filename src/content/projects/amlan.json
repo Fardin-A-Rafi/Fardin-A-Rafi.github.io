@@ -1,0 +1,56 @@
+{
+  "slug": "amlan",
+  "title": "AMLAN — Making Recycling Rewarding",
+  "category": "Digital Products",
+  "categories": [
+    "Digital Products"
+  ],
+  "description": "A behaviour-driven recycling and rewards platform that connects everyday recyclers with local brands through a circular value loop.",
+  "cover": "/images/projects/amlan/amlan-cover.webp",
+  "coverFit": "contain",
+  "featured": true,
+  "status": "draft",
+  "presentation": "amlan-digital-product",
+  "role": "Product ideation, behavioural design, user journey architecture, incentive modelling, UI/UX design and Android MVP development",
+  "year": "",
+  "tags": [
+    "Circular economy",
+    "Recycling rewards",
+    "Behavioural design",
+    "Android MVP",
+    "Kotlin",
+    "Jetpack Compose"
+  ],
+  "projectContext": "A two-sided circular-economy platform designed to turn everyday recycling behaviour into an ongoing consumer and local-brand reward loop.",
+  "overview": "AMLAN is a behaviour-driven recycling and rewards platform designed to bridge the gap between environmental awareness and actual action. Instead of relying only on awareness campaigns and recycling bins, it makes participation tangible: users record recycling activity, earn points and discover everyday offers from local businesses. For partner brands, the platform creates customer touchpoints, foot traffic opportunities and a way to connect sustainability initiatives with everyday consumer behaviour.",
+  "problem": "Recycling awareness does not always translate into consistent participation. For consumers, sorting waste and finding collection points can feel like effort without an immediate, visible benefit. For local brands, sustainability messaging can be difficult to connect with measurable customer engagement. AMLAN explores how a simple incentive loop can connect these two sides: rewarding responsible behaviour while giving partner businesses a relevant way to reach and retain customers.",
+  "targetUsers": "Consumers and everyday recyclers who want accessible ways to build sustainable habits; local cafés, supermarkets, fashion and lifestyle retailers looking to create customer engagement; and community actors interested in making recycling more participatory.",
+  "solution": "A mobile-first Android MVP that connects recycling activity to a points wallet and a partner-offer marketplace. Users can scan registered collection-point QR codes, submit recycling activity, track illustrative environmental impact, earn demo points and explore rewards. A community area adds social storytelling, while behavioural onboarding questions help AMLAN understand local recycling habits and barriers.",
+  "features": [
+    "Recycling check-in: Camera-based QR scanning helps users identify and check in at registered collection points.",
+    "Recycling activity submission: Users can choose or capture a photo of sorted recyclables as part of the submission flow; verification is simulated in the current competition MVP.",
+    "Points wallet: A simple points balance and activity history make the incentive visible and easy to understand.",
+    "Rewards marketplace: Illustrative offers from cafés, fashion and lifestyle brands show how earned points could unlock everyday benefits.",
+    "Impact dashboard: A personal dashboard visualises recycling and environmental indicators; values shown in the prototype are demo data, not measured outcomes.",
+    "Community engagement: A video/story-sharing area is designed to make recycling visible, social and repeatable.",
+    "Behavioural onboarding: A short survey captures existing recycling habits, common disposal methods and barriers to participation."
+  ],
+  "process": [
+    "Frame the behaviour challenge: move beyond awareness and make the next recycling action feel simple, visible and worthwhile.",
+    "Map the two-sided ecosystem: connect the consumer recycling journey with the local brand partner journey.",
+    "Design the reward loop: structure collection-point check-in, activity submission, points, offers and redemption as one connected experience.",
+    "Build the Android MVP: implement the core screens and interactions using Kotlin and Jetpack Compose, with camera-based QR scanning and demo data.",
+    "Make prototype boundaries explicit: distinguish implemented interactions from simulated verification, sample offers and future backend integrations."
+  ],
+  "myContributionIntro": "I shaped AMLAN from the product idea and behaviour-change logic through the user journeys, interface design and Android MVP implementation.",
+  "myContribution": [
+    "Developed the product concept and two-sided value proposition for consumers and local brand partners.",
+    "Designed the behavioural incentive model, user journey architecture and recycling-to-reward flow.",
+    "Designed the UI/UX for onboarding, recycling, wallet, rewards marketplace and community engagement.",
+    "Developed the functional Android MVP using Kotlin and Jetpack Compose, integrating QR-scanning and supporting libraries."
+  ],
+  "outcome": "The current deliverable is a functional Android MVP that demonstrates the main consumer-facing experience: QR check-in, recycling activity submission, a points wallet, a sample rewards marketplace, behavioural onboarding and community storytelling. It is a product prototype, not a live recycling network. Merchant offers and points are illustrative; OTP verification, photo verification/collection approval and the demo data are simulated or locally stored. Real-time waste verification, live merchant partnerships and backend integration remain future development work.",
+  "gallery": [],
+  "amlanAppDownload": "/downloads/amlan-app-release.apk",
+  "coverAspect": "16 / 9"
+}

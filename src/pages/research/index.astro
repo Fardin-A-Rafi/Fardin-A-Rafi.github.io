@@ -1,0 +1,105 @@
+---
+import BaseLayout from '../../components/BaseLayout.astro';
+import research from '../../data/research.json';
+const article = research.find((item) => item.slug === 'explainable-ai-composites');
+const thesis = research.find((item) => item.slug === 'lattice-basketball');
+---
+<BaseLayout title="Research & Publications — Fardin A. Rafi" description="Product-design research into Wilson’s Airless Gen1 basketball, computational fluid dynamics and explainable machine learning for advanced composites." active="research">
+  <section class="research-intro">
+    <div class="container">
+      <div class="eyebrow">Research / Product design / Publications</div>
+      <h1>Products worth questioning.<br /><span>Research that looks closer.</span></h1>
+      <p>Product innovations, engineering investigations and peer-reviewed research — exploring how design decisions translate into material behaviour, performance and real-world use.</p>
+      <div class="research-counts" aria-label="Research portfolio overview">
+        <div><strong>02</strong><span>Featured studies</span></div>
+        <div><strong>01</strong><span>Product-design research</span></div>
+        <div><strong>Q1</strong><span>Journal publication</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-sm research-list">
+    <div class="container">
+      <div class="research-section-heading">
+        <div><div class="eyebrow">Featured research</div><h2>From product innovation<br />to intelligent materials.</h2></div>
+        <p>The lead case study examines Wilson’s Airless Gen1 as a product innovation, then connects its design to my CFD thesis. The second feature highlights my co-authored Q1 journal publication on explainable machine learning for advanced composites.</p>
+      </div>
+
+      <article class="research-card research-card--basketball">
+        <a class="basketball-card-visual" href="/research/lattice-basketball/" aria-label="Explore Wilson Airless Gen1 product-design research">
+          <img src={thesis.productImage} alt="Three Wilson Airless Gen1 lattice basketballs in burgundy, black and natural colourways" width="691" height="343" loading="lazy" decoding="async" />
+          <span class="basketball-card-overline">WILSON AIRLESS GEN1 / PRODUCT INNOVATION</span>
+          <span class="basketball-card-caption">A basketball without an air bladder.</span>
+          <small class="basketball-card-image-credit">Product image shown by Design Milk · Wilson Airless Gen1</small>
+        </a>
+        <div class="research-card-body basketball-card-body">
+          <div class="research-card-meta"><span class="pill">Product-design research</span><span>KUET thesis · 2024 / Product context · 2023–24</span></div>
+          <h3>{thesis.shortTitle}</h3>
+          <p class="research-card-description">A product-led investigation of Wilson’s 3D-printed Airless Gen1: how its open lattice changes construction and handling, and what CFD can tell us about the ball’s drag, lift, spin and potential flight behaviour.</p>
+          <div class="research-card-credit">Sports engineering <span>·</span> Product design <span>·</span> ANSYS Fluent</div>
+          <a class="text-link" href="/research/lattice-basketball/">Explore the product research <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+
+      <article class="research-card research-card--journal-feature">
+        <a class="journal-paper-visual" href="/research/explainable-ai-composites/" aria-label="Explore Fardin Alam Rafi's Q1 Elsevier journal publication">
+          <img src={article.paperFirstPageImage} alt="First page of the Composites Part B: Engineering article, showing the Elsevier masthead, paper title and author list including Fardin Alam Rafi" width="1008" height="422" loading="lazy" decoding="async" />
+          <span class="journal-paper-overline">ELSEVIER / Q1-RANKED JOURNAL</span>
+          <span class="journal-paper-credit">Composites Part B: Engineering · Article first page</span>
+        </a>
+        <div class="research-card-body journal-feature-body">
+          <div class="research-card-meta">
+            <span class="pill">Peer-reviewed journal article</span>
+            <a class="q1-ranking-pill" href={article.journalRankingUrl} target="_blank" rel="noreferrer">Q1 journal · SCImago 2025 ↗</a>
+            <span>Online first · 12 Dec 2025 / Issue · 2026</span>
+          </div>
+          <h3>{article.title}</h3>
+          <p class="research-card-description">{article.summary} The study combines experimental literature data, six regression algorithms and explainability methods to examine how material and processing variables relate to composite performance.</p>
+          <div class="journal-feature-stats" aria-label="Research scale">
+            <div><strong>{article.datasetCount}</strong><span>Experimental results</span></div>
+            <div><strong>{article.sourceCount}</strong><span>Peer-reviewed sources</span></div>
+            <div><strong>{article.modelCount}</strong><span>ML algorithms compared</span></div>
+          </div>
+          <div class="research-card-credit">{article.journal} <span>·</span> Elsevier <span>·</span> Fardin Alam Rafi — {article.authorPosition}</div>
+          <div class="journal-feature-actions">
+            <a class="text-link" href="/research/explainable-ai-composites/">Explore publication <span aria-hidden="true">↗</span></a>
+            <a class="text-link text-link-secondary" href={article.url} target="_blank" rel="noreferrer">Read on ScienceDirect <span aria-hidden="true">↗</span></a>
+          </div>
+          <p class="ranking-footnote">Q1 refers to the journal’s 2025 SCImago quartile ranking, not a separate rating of this individual article.</p>
+        </div>
+      </article>
+
+      <aside class="research-context-card research-context-card--wide">
+        <div>
+          <div class="eyebrow">How I approach research</div>
+          <h3>Understand the product. Investigate the physics. Question the outcome.</h3>
+        </div>
+        <p>My research interests connect product architecture and user experience with simulation, data and evidence — from a new basketball construction to intelligent prediction of advanced composite properties.</p>
+        <a class="text-link" href="/research/lattice-basketball/">See the basketball case study ↗</a>
+      </aside>
+
+      <div class="research-note">
+        <span class="research-note-mark">↗</span>
+        <div><strong>Research is an ongoing practice.</strong><p>Additional academic work, interviews and investigations will be added as their methods, findings and supporting materials are ready to share.</p></div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .research-intro{padding:72px 0 44px;background:linear-gradient(125deg,#101923 0%,#142631 65%,#123b42 120%);color:#f5f8fa}
+  .research-intro .eyebrow{color:#49d8bd}.research-intro h1{max-width:1000px;margin:16px 0 18px;font-size:clamp(2.7rem,6vw,5.25rem);line-height:1.03;letter-spacing:-.065em}.research-intro h1 span{color:#46d5bb}.research-intro p{max-width:730px;color:#c1cdd4;font-size:1.06rem;line-height:1.8}
+  .research-counts{display:flex;flex-wrap:wrap;gap:0;margin-top:34px;border:1px solid rgba(255,255,255,.13);border-radius:16px;overflow:hidden;width:max-content;max-width:100%;background:rgba(255,255,255,.035)}.research-counts div{padding:14px 23px;min-width:150px;border-right:1px solid rgba(255,255,255,.12)}.research-counts div:last-child{border-right:0}.research-counts strong{display:block;color:#fff;font:800 1.5rem Manrope,sans-serif;letter-spacing:-.05em}.research-counts span{font-size:.76rem;color:#acbdc6}
+  .research-list{padding-top:58px}.research-section-heading{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:26px}.research-section-heading h2{margin:9px 0 0;font-size:clamp(2rem,4vw,3rem)}.research-section-heading p{max-width:430px;margin:0;font-size:.95rem;line-height:1.75}
+  .research-card{border:1px solid var(--line);border-radius:20px;overflow:hidden;background:var(--surface);display:flex;flex-direction:column;min-width:0;transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}.research-card:hover{transform:translateY(-3px);border-color:rgba(40,198,170,.5);box-shadow:var(--shadow)}
+  .research-card-body{padding:24px;display:flex;flex-direction:column;flex:1}.research-card-meta{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px;flex-wrap:wrap}.research-card-meta>span:last-child{color:var(--muted);font-size:.75rem;font-weight:700}.research-card h3{font:800 clamp(1.35rem,2.2vw,1.85rem)/1.16 Manrope,sans-serif;letter-spacing:-.045em;margin:0 0 10px;color:var(--ink)}.research-card-description{font-size:.94rem;line-height:1.72;margin:0 0 16px}.research-card-credit{font-size:.78rem;font-weight:700;color:var(--muted);margin-top:auto;padding-top:8px}.research-card-credit span{color:var(--teal-dark);padding:0 5px}.research-card .text-link{margin-top:17px;color:var(--teal-dark)}:root[data-theme="dark"] .research-card .text-link{color:var(--teal)}
+  .basketball-card-visual{position:relative;display:flex;align-items:center;justify-content:center;min-height:320px;padding:24px;background:#f3f3ef;overflow:hidden;color:#fff}.basketball-card-visual img{width:100%;height:100%;max-height:420px;object-fit:contain;display:block}.basketball-card-overline,.basketball-card-caption{position:absolute;left:20px;padding:8px 11px;border-radius:999px;background:rgba(8,18,25,.88);color:#fff;font-size:.62rem;font-weight:800;letter-spacing:.11em}.basketball-card-overline{top:18px}.basketball-card-caption{bottom:18px;font-size:.75rem;letter-spacing:0}.basketball-card-image-credit{position:absolute;right:20px;bottom:22px;color:#263640;background:rgba(255,255,255,.82);padding:5px 8px;border-radius:999px;font-size:.61rem;font-weight:800}.basketball-card-body h3{max-width:920px;font-size:clamp(1.7rem,3vw,2.35rem)}
+  .research-card--journal-feature{margin-top:22px}.journal-paper-visual{height:clamp(265px,30vw,380px);position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;padding:15px 20px;background:#f3f3ef;color:#fff}.journal-paper-visual img{display:block;width:100%;height:100%;object-fit:contain;object-position:center}.journal-paper-overline{position:absolute;top:17px;left:18px;padding:8px 11px;border-radius:999px;background:rgba(8,18,25,.92);color:#fff;font-size:.62rem;font-weight:850;letter-spacing:.1em}.journal-paper-credit{position:absolute;right:18px;bottom:17px;padding:7px 10px;border-radius:999px;background:rgba(255,255,255,.94);color:#273844;font-size:.64rem;font-weight:800}
+  .journal-feature-body h3{max-width:1030px;font-size:clamp(1.45rem,2.55vw,2.1rem);line-height:1.18}.q1-ranking-pill{display:inline-flex;align-items:center;padding:7px 10px;border-radius:999px;background:rgba(30,190,163,.13);border:1px solid rgba(30,190,163,.35);color:var(--teal-dark);font-size:.73rem;font-weight:850;text-decoration:none}.q1-ranking-pill:hover{text-decoration:underline}:root[data-theme="dark"] .q1-ranking-pill{color:#65dfca}
+  .journal-feature-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin:12px 0 8px;border:1px solid var(--line);border-radius:13px;overflow:hidden;background:rgba(120,140,150,.045)}.journal-feature-stats div{padding:14px 18px;border-right:1px solid var(--line)}.journal-feature-stats div:last-child{border-right:0}.journal-feature-stats strong{display:block;font:800 1.55rem/1.1 Manrope,sans-serif;letter-spacing:-.05em;color:var(--teal-dark)}.journal-feature-stats span{display:block;margin-top:4px;color:var(--muted);font-size:.73rem}.journal-feature-actions{display:flex;gap:24px;align-items:center;flex-wrap:wrap}.journal-feature-actions .text-link{margin-top:16px}.journal-feature-actions .text-link-secondary{color:var(--ink-2)!important}.ranking-footnote{font-size:.72rem;line-height:1.55;color:var(--muted);margin:14px 0 0}
+  .research-context-card{padding:clamp(22px,3vw,34px);border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,var(--surface),color-mix(in srgb,var(--surface) 84%,var(--teal) 16%));display:flex;flex-direction:column;justify-content:center}.research-context-card h3{font:800 clamp(1.4rem,2.5vw,1.9rem)/1.15 Manrope,sans-serif;letter-spacing:-.04em;margin:12px 0}.research-context-card p{line-height:1.75;font-size:.9rem}.research-context-card .text-link{margin-top:10px;color:var(--teal-dark)}:root[data-theme="dark"] .research-context-card .text-link{color:var(--teal)}.research-context-card--wide{display:grid;grid-template-columns:1.05fr 1fr auto;align-items:center;gap:24px;margin-top:24px}.research-context-card--wide h3{margin-bottom:0}.research-context-card--wide p{margin:0}
+  .research-note{display:flex;gap:16px;align-items:flex-start;margin-top:28px;padding:21px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}.research-note-mark{font-size:1.4rem;color:var(--teal);font-weight:800}.research-note strong{display:block;margin-bottom:5px}.research-note p{margin:0;font-size:.85rem;line-height:1.7;color:var(--muted)}
+  @media(max-width:900px){.research-section-heading{display:block}.research-section-heading p{margin-top:14px}.research-context-card--wide{grid-template-columns:1fr 1fr}.research-context-card--wide .text-link{grid-column:1/-1}}
+  @media(max-width:800px){.basketball-card-visual{min-height:250px}.journal-paper-visual{height:clamp(230px,42vw,320px)}}
+  @media(max-width:580px){.research-intro{padding:52px 0 34px}.research-counts div{min-width:0;flex:1;padding:12px 14px}.basketball-card-visual{min-height:215px;padding:12px}.basketball-card-overline,.basketball-card-caption{left:12px;font-size:.54rem}.basketball-card-caption{font-size:.68rem}.basketball-card-image-credit{right:12px;bottom:48px;font-size:.54rem}.research-card-body{padding:19px}.journal-paper-visual{height:220px;padding:10px}.journal-paper-overline{top:10px;left:10px;font-size:.5rem}.journal-paper-credit{right:10px;bottom:10px;font-size:.52rem}.journal-feature-stats div{padding:11px 9px}.journal-feature-stats strong{font-size:1.28rem}.journal-feature-stats span{font-size:.64rem}.research-context-card--wide{grid-template-columns:1fr;gap:10px}.research-context-card--wide .text-link{grid-column:auto}}
+</style>

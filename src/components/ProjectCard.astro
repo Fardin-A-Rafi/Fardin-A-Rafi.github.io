@@ -1,0 +1,22 @@
+---
+const { project } = Astro.props;
+const cats = (project.categories || [project.category]).join('|');
+const search = [project.title, project.description, project.category, ...(project.tags || [])].join(' ');
+const isBusinessSolution = project.category === 'Business Solution Design' || project.categories?.includes('Business Solution Design');
+const isAmlan = project.slug === 'amlan';
+const coverFit = isBusinessSolution ? 'contain' : project.coverFit || (isAmlan ? 'contain' : 'cover');
+const coverAspect = isBusinessSolution || isAmlan ? '16 / 9' : project.coverAspect;
+---
+<article class:list={['card', isBusinessSolution ? 'card--business' : null, isAmlan ? 'card--amlan' : null]} data-project-card data-categories={cats} data-search={search}>
+  <a href={`/projects/${project.slug}/`} aria-label={`View ${project.title}`}>
+    <div class:list={['card-cover', isBusinessSolution ? 'card-cover--business' : null, coverFit === 'contain' ? 'card-cover--contain' : null, isAmlan ? 'card-cover--amlan' : null]} style={coverAspect ? `aspect-ratio:${coverAspect}` : undefined}>
+      <img src={project.cover || '/images/placeholders/generic.svg'} alt={`${project.title} project visual`} loading="lazy" style={`object-fit:${coverFit}`} />
+    </div>
+    <div class="card-body">
+      <div class="card-meta"><span class="pill">{project.category}</span><small>{project.year || 'Portfolio project'}</small></div>
+      <h3 class="card-title">{project.title}</h3>
+      <p>{project.description}</p>
+      <div class="card-meta"><small>{import.meta.env.DEV ? 'Preview project' : project.status === 'published' ? 'View project' : 'Content in preparation'}</small><span class="text-link">Explore ↗</span></div>
+    </div>
+  </a>
+</article>

@@ -1,0 +1,262 @@
+---
+import BaseLayout from '../../components/BaseLayout.astro';
+import training from '../../content/projects/people-development-training.json';
+const domains = training.trainingDomains;
+const photos = {
+  hero: '/images/training/04-workshop-presentation.webp',
+  experience: '/images/training/02-audience-session.webp',
+  approach: '/images/training/05-app-and-process-training.webp',
+  scenario: '/images/training/06-interactive-training.webp',
+  impact: '/images/training/07-large-group-session.webp',
+  momentsOne: '/images/training/01-training-session-wide.webp',
+  momentsTwo: '/images/training/03-group-training.webp'
+};
+---
+<BaseLayout title={`${training.title} — Fardin A. Rafi`} description={training.description} active="work">
+  <main class="training-page">
+    <section class="training-hero">
+      <div class="training-wrap">
+        <a class="training-back" href="/work/">← Back to work</a>
+        <div class="training-hero-grid">
+          <div class="training-hero-copy">
+            <div class="training-kicker">BRAND & PRODUCT LAUNCHES · PEOPLE DEVELOPMENT</div>
+            <h1>{training.title}</h1>
+            <p class="training-lead">I design and deliver practical training that helps people turn product knowledge, brand standards and digital tools into confident action.</p>
+            <div class="training-tags"><span>Product launches</span><span>Field capability</span><span>People development</span></div>
+          </div>
+          <figure class="training-hero-photo">
+            <img src={photos.hero} alt="Fardin presenting a practical training session to a group, beside projected training material" fetchpriority="high" />
+            <figcaption><span>IN THE ROOM</span><strong>Learning through practice, not just presentation.</strong></figcaption>
+          </figure>
+        </div>
+        <div class="training-stats" aria-label="Training experience statistics">
+          <div><strong>14+</strong><span>Training sessions</span></div>
+          <div><strong>600+</strong><span>People trained</span></div>
+          <div><strong>7+</strong><span>Cities reached</span></div>
+          <div><strong>2</strong><span>Countries · Bangladesh & Dubai</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="training-section training-experience">
+      <div class="training-wrap training-feature-row">
+        <figure class="training-feature-photo">
+          <img src={photos.experience} alt="Fardin presenting to a seated audience during a field-team training" loading="lazy" />
+          <figcaption>Training teams across multiple products, launches and field initiatives.</figcaption>
+        </figure>
+        <div class="training-feature-copy">
+          <div class="training-label">THE EXPERIENCE</div>
+          <h2>Training across products, teams and markets.</h2>
+          <p>Across multiple product launches and field initiatives, I have trained teams in brand guidelines, field operations, sales and marketing, product awareness, consumer contact, app onboarding, digital literacy and people development.</p>
+          <p>My focus is not simply to explain information. It is to help people apply it in the situations they face every day — whether presenting a product, speaking with a customer or completing a task through a digital app.</p>
+          <div class="training-domain-list">{domains.map((domain) => <span>{domain}</span>)}</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="training-section training-field-stories">
+      <div class="training-wrap">
+        <div class="training-field-heading">
+          <div class="training-label">IN THE FIELD</div>
+          <h2>Training designed around real teams and real situations.</h2>
+          <p>Different groups need different ways to learn. I use the session format, examples and level of interaction to match the people in the room.</p>
+        </div>
+        <div class="training-field-grid">
+          <article class="training-field-card">
+            <figure class="training-field-photo">
+              <img src={photos.momentsOne} alt="Fardin facilitating a training session for a large audience" loading="lazy" />
+            </figure>
+            <div class="training-field-copy">
+              <div class="training-label">GROUP FACILITATION</div>
+              <h3>Making complex information clear to larger teams.</h3>
+              <p>Large-group sessions translate product knowledge, brand standards and field priorities into clear messages that teams can use consistently.</p>
+            </div>
+          </article>
+          <article class="training-field-card">
+            <figure class="training-field-photo">
+              <img src={photos.momentsTwo} alt="Fardin engaging directly with participants during a group training session" loading="lazy" />
+            </figure>
+            <div class="training-field-copy">
+              <div class="training-label">PARTICIPANT ENGAGEMENT</div>
+              <h3>Keeping learning active and two-way.</h3>
+              <p>Discussion and direct interaction help participants ask questions, share the situations they face and connect the training to their day-to-day work.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="training-section training-method">
+      <div class="training-wrap training-feature-row training-feature-row-reverse">
+        <div class="training-feature-copy">
+          <div class="training-label">MY APPROACH</div>
+          <h2>Start with the people. Then design the training.</h2>
+          <p class="training-section-lead">People rarely need another generic presentation about things they already know. They need help with the parts of the job that are difficult to perform in real life.</p>
+          <div class="training-steps">
+            <article><span>01</span><div><h3>Pre-survey</h3><p>Understand what participants already know, where they struggle and what they need to do in the field.</p></div></article>
+            <article><span>02</span><div><h3>Personalise</h3><p>Adapt examples, language and exercises to their roles, experience and digital familiarity.</p></div></article>
+            <article><span>03</span><div><h3>Practise together</h3><p>Use one-to-one role-play, group discussion and realistic case scenarios so people learn by doing.</p></div></article>
+            <article><span>04</span><div><h3>Activate on the spot</h3><p>Move from explanation to action through product demonstrations, app walkthroughs and field simulations.</p></div></article>
+          </div>
+        </div>
+        <figure class="training-feature-photo training-feature-photo-tall">
+          <img src={photos.approach} alt="Fardin explaining a practical process during an in-person training workshop" loading="lazy" />
+          <figcaption>Adapting the session to the people and the task in front of them.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="training-section training-scenario">
+      <div class="training-wrap training-feature-row">
+        <figure class="training-feature-photo">
+          <img src={photos.scenario} alt="Fardin facilitating an interactive workshop with participants" loading="lazy" />
+          <figcaption>Turning the lesson into a realistic practice session.</figcaption>
+        </figure>
+        <div class="training-feature-copy">
+          <div class="training-label">A REAL-LIFE TRAINING SCENARIO</div>
+          <h2>From “how to use the app” to handling a real customer interaction.</h2>
+          <p>In an app-onboarding session, I do not stop at showing participants where to tap. I set up a realistic field situation: approach a retailer, introduce the product, explain its value, respond to a possible objection and complete the onboarding process using the app.</p>
+          <p>Participants take turns playing the field representative and the retailer. They practise the conversation, repeat the app workflow and learn how to handle the interaction naturally.</p>
+          <div class="training-callout">The objective is not just knowing how the app works. It is being able to use it confidently in front of a real customer.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="training-section training-impact">
+      <div class="training-wrap training-impact-grid">
+        <div class="training-impact-copy">
+          <div class="training-label">REPORTED IMPACT</div>
+          <h2>Confidence that carries into the work.</h2>
+          <p>An internal HR feedback survey reported a 23% improvement in participants’ self-reported confidence and job satisfaction following the training.</p>
+          <p class="training-fineprint">Survey-reported change based on internal HR feedback. This is not an independently measured productivity result.</p>
+        </div>
+        <div class="training-impact-visual">
+          <figure class="training-feature-photo">
+            <img src={photos.impact} alt="A large group attending a training session led by Fardin" loading="lazy" />
+            <figcaption>Reaching large groups through practical team learning.</figcaption>
+          </figure>
+          <div class="training-impact-number"><strong>+23%</strong><span>Reported improvement in workforce confidence and job satisfaction</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="training-cta">
+      <div class="training-wrap"><div class="training-label">PEOPLE MAKE THE LAUNCH</div><h2>Good training is measured by what people can do afterwards.</h2><p>For me, the most meaningful outcome is seeing participants leave with greater clarity, confidence and the ability to act.</p><a href="/contact/" class="training-contact">Get in touch ↗</a></div>
+    </section>
+  </main>
+</BaseLayout>
+
+<style>
+  .training-page{background:var(--paper);color:var(--ink);overflow:hidden}
+  .training-wrap{width:min(1180px,calc(100% - 44px));margin:0 auto}
+  .training-hero{padding:30px 0 44px;background:radial-gradient(ellipse at 82% 25%,rgba(40,198,170,.12),transparent 35%),linear-gradient(135deg,var(--paper),var(--surface));border-bottom:1px solid var(--line)}
+  .training-back{display:inline-flex;align-items:center;color:var(--muted);text-decoration:none;font-size:.88rem;font-weight:700;margin-bottom:24px;transition:color .2s}
+  .training-back:hover{color:var(--teal)}
+  .training-hero-grid{display:grid;grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);gap:clamp(26px,4vw,58px);align-items:center}
+  .training-kicker,.training-label{font-size:.7rem;letter-spacing:.16em;font-weight:800;color:var(--teal-dark);text-transform:uppercase}
+  :root[data-theme="dark"] .training-kicker,:root[data-theme="dark"] .training-label{color:var(--teal)}
+  .training-hero h1{font-family:Manrope,sans-serif;font-size:clamp(2.65rem,5vw,5.1rem);line-height:.99;letter-spacing:-.065em;max-width:670px;margin:16px 0 20px;color:var(--ink)}
+  .training-lead{font-size:clamp(1.02rem,1.5vw,1.22rem);line-height:1.7;color:var(--muted);max-width:620px;margin:0}
+  .training-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+  .training-tags span,.training-domain-list span{border:1px solid var(--line);border-radius:99px;background:var(--surface);color:var(--ink-2);padding:7px 11px;font-size:.73rem;font-weight:700}
+  .training-hero-photo,.training-feature-photo{position:relative;overflow:hidden;margin:0;border:1px solid var(--line);border-radius:20px;background:var(--surface);box-shadow:var(--shadow)}
+  .training-hero-photo{height:clamp(300px,36vw,455px)}
+  .training-hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center 46%}
+  .training-hero-photo::after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(180deg,transparent,rgba(5,15,23,.82));pointer-events:none}
+  .training-hero-photo figcaption{position:absolute;z-index:1;left:20px;right:20px;bottom:18px;display:flex;flex-direction:column;gap:4px;color:#fff}
+  .training-hero-photo figcaption span{color:#83ead8;font-size:.62rem;letter-spacing:.16em;font-weight:800}
+  .training-hero-photo figcaption strong{font:700 1.05rem Manrope,sans-serif}
+  .training-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:34px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .training-stats div{padding:18px 18px 16px 0;display:flex;flex-direction:column;gap:5px}
+  .training-stats div+div{padding-left:22px;border-left:1px solid var(--line)}
+  .training-stats strong{font:800 clamp(2rem,3.5vw,2.8rem) Manrope,sans-serif;letter-spacing:-.055em;line-height:1;color:var(--ink)}
+  .training-stats span{font-size:.82rem;color:var(--muted)}
+  .training-section{padding:clamp(54px,7vw,88px) 0;background:var(--paper);border-bottom:1px solid var(--line)}
+  .training-feature-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,68px);align-items:center}
+  .training-feature-row-reverse{grid-template-columns:minmax(0,1.15fr) minmax(300px,.85fr)}
+  .training-feature-photo{height:clamp(310px,34vw,435px)}
+  .training-feature-photo img{width:100%;height:100%;object-fit:cover;object-position:center 40%;transition:transform .45s ease}
+  .training-feature-photo:hover img{transform:scale(1.025)}
+  .training-feature-photo figcaption{position:absolute;left:0;right:0;bottom:0;padding:32px 16px 14px;color:#fff;font-size:.78rem;font-weight:600;background:linear-gradient(180deg,transparent,rgba(5,15,23,.78))}
+  .training-feature-copy h2,.training-impact-copy h2,.training-moments h2,.training-cta h2{font:800 clamp(1.9rem,3.3vw,3.1rem)/1.08 Manrope,sans-serif;letter-spacing:-.05em;color:var(--ink);margin:12px 0 18px}
+  .training-feature-copy p,.training-impact-copy p,.training-cta p{font-size:.98rem;line-height:1.8;color:var(--muted);margin:0 0 14px}
+  .training-domain-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+  .training-method{background:var(--surface)}
+  .training-section-lead{max-width:700px}
+  .training-steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;margin-top:24px}
+  .training-steps article{display:flex;align-items:flex-start;gap:12px;padding:16px 15px;border:1px solid var(--line);border-radius:14px;background:var(--paper);min-width:0}
+  .training-steps article>span{flex:0 0 auto;color:var(--teal-dark);font-size:.72rem;font-weight:900;letter-spacing:.1em;padding-top:2px}
+  :root[data-theme="dark"] .training-steps article>span{color:var(--teal)}
+  .training-steps h3{font:800 1rem Manrope,sans-serif;color:var(--ink);margin:0 0 5px}
+  .training-steps p{font-size:.82rem;line-height:1.6;margin:0;color:var(--muted)}
+  .training-feature-photo-tall{height:clamp(430px,48vw,620px)}
+  .training-feature-photo-tall img{object-position:center 28%}
+  .training-callout{margin-top:20px;border-left:3px solid var(--teal);padding:12px 0 12px 16px;color:var(--ink-2);font-weight:700;line-height:1.65;background:linear-gradient(90deg,rgba(40,198,170,.09),transparent)}
+  .training-impact{background:var(--surface)}
+  .training-impact-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,70px);align-items:center}
+  .training-impact-visual{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(170px,.65fr);gap:14px;align-items:stretch}
+  .training-impact-visual .training-feature-photo{height:250px}
+  .training-impact-number{display:flex;flex-direction:column;justify-content:center;padding:20px;border:1px solid var(--line);border-radius:17px;background:var(--paper)}
+  .training-impact-number strong{font:800 clamp(3rem,5.3vw,4.7rem)/1 Manrope,sans-serif;letter-spacing:-.08em;color:var(--teal-dark)}
+  :root[data-theme="dark"] .training-impact-number strong{color:var(--teal)}
+  .training-impact-number span{font-size:.88rem;line-height:1.5;font-weight:800;color:var(--ink);margin-top:12px}
+  .training-fineprint{font-size:.8rem!important}
+  
+  
+  
+  
+  
+  
+  .training-cta{padding:clamp(50px,7vw,80px) 0;background:linear-gradient(125deg,#10212d,#183746 70%,#0c242c);color:#fff}
+  .training-cta .training-label{color:#76e0cd}
+  .training-cta h2{max-width:780px;color:#f4f8f8}
+  .training-cta p{max-width:680px;color:#c3d0d7}
+  .training-contact{display:inline-flex;margin-top:14px;padding:12px 18px;border-radius:99px;background:#e9fffa;color:#0c3b35;font-weight:800;text-decoration:none;transition:transform .2s}
+  .training-contact:hover{transform:translateY(-2px)}
+  @media(max-width:900px){.training-hero-grid{grid-template-columns:1fr 1fr;gap:24px}.training-feature-row,.training-feature-row-reverse{gap:28px}.training-impact-visual{grid-template-columns:1fr}.training-impact-visual .training-feature-photo{height:260px}.training-impact-number{min-height:170px}}
+  @media(max-width:700px){.training-wrap{width:min(100% - 32px,1180px)}.training-hero{padding:22px 0 34px}.training-hero-grid{grid-template-columns:1fr;gap:24px}.training-hero-photo{height:clamp(260px,66vw,390px);grid-row:1}.training-hero-copy{grid-row:2}.training-hero h1{font-size:clamp(2.5rem,10vw,4rem)}.training-stats{grid-template-columns:repeat(2,1fr);margin-top:26px}.training-stats div{padding:15px 8px 14px 0}.training-stats div+div{padding-left:14px}.training-stats div:nth-child(3){border-left:0;padding-left:0;border-top:1px solid var(--line)}.training-stats div:nth-child(4){border-top:1px solid var(--line)}.training-stats strong{font-size:2.25rem}.training-stats span{font-size:.75rem}.training-section{padding:52px 0}.training-feature-row,.training-feature-row-reverse,.training-impact-grid{grid-template-columns:1fr;gap:24px}.training-feature-photo,.training-feature-photo-tall{height:clamp(250px,70vw,390px)}.training-feature-row-reverse .training-feature-copy{order:2}.training-feature-row-reverse .training-feature-photo{order:1}.training-feature-row-reverse .training-feature-photo-tall{height:clamp(330px,92vw,500px)}.training-steps{grid-template-columns:1fr 1fr;gap:9px}.training-steps article{padding:13px 12px}.training-steps p{font-size:.78rem}.training-impact-visual{grid-template-columns:1.15fr .85fr}.training-impact-visual .training-feature-photo{height:220px}.training-impact-number{padding:16px;min-height:220px}.training-impact-number strong{font-size:3rem}.training-impact-number span{font-size:.8rem}}
+  @media(max-width:420px){.training-tags span{font-size:.66rem}.training-steps{grid-template-columns:1fr}.training-impact-visual{grid-template-columns:1fr}.training-impact-visual .training-feature-photo{height:230px}.training-impact-number{min-height:150px}}
+
+
+  /* Portfolio-wide dark editorial treatment for the training case study. */
+  .training-page { --training-bg:#101923; --training-panel:#172832; --training-panel-alt:#1b303b; --training-text:#f3f7f8; --training-muted:#b7c5cd; --training-line:rgba(225,238,242,.13); background:var(--training-bg); color:var(--training-text); }
+  .training-page .training-hero { background:radial-gradient(ellipse at 82% 25%,rgba(40,198,170,.15),transparent 36%),linear-gradient(135deg,#101923,#142833); border-color:var(--training-line); }
+  .training-page .training-section { background:#101923; border-color:var(--training-line); }
+  .training-page .training-method,.training-page .training-impact,.training-page .training-field-stories { background:#152630; }
+  .training-page .training-kicker,.training-page .training-label { color:#65dfca; }
+  .training-page h1,.training-page h2,.training-page h3 { color:var(--training-text); }
+  .training-page p { color:var(--training-muted); }
+  .training-page .training-back { color:#bdcbd2; }
+  .training-page .training-tags span,.training-page .training-domain-list span { border-color:var(--training-line); background:#1a2d37; color:#d7e3e8; }
+  .training-page .training-stats { border-color:var(--training-line); }
+  .training-page .training-stats div+div { border-color:var(--training-line); }
+  .training-page .training-stats strong { color:var(--training-text); }
+  .training-page .training-stats span { color:var(--training-muted); }
+  .training-page .training-hero-photo,.training-page .training-feature-photo { border-color:var(--training-line); background:#172832; box-shadow:0 18px 42px rgba(0,0,0,.18); }
+  .training-page .training-hero-photo img,.training-page .training-feature-photo img { object-fit:contain; background:#172832; }
+  .training-page .training-steps article { border-color:var(--training-line); background:#1a2d37; }
+  .training-page .training-steps article>span { color:#65dfca; }
+  .training-page .training-steps h3 { color:var(--training-text); }
+  .training-page .training-steps p { color:var(--training-muted); }
+  .training-page .training-callout { color:#e5f0f2; background:linear-gradient(90deg,rgba(40,198,170,.12),transparent); }
+  .training-page .training-impact-number { border-color:var(--training-line); background:#1a2d37; }
+  .training-page .training-impact-number strong { color:#65dfca; }
+  .training-page .training-impact-number span { color:var(--training-text); }
+  .training-field-heading { max-width:760px; margin-bottom:24px; }
+  .training-field-heading h2 { margin:10px 0 12px; font:800 clamp(1.9rem,3.3vw,3.1rem)/1.08 Manrope,sans-serif; letter-spacing:-.05em; }
+  .training-field-heading p { max-width:680px; margin:0; font-size:.98rem; line-height:1.75; }
+  .training-field-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+  .training-field-card { min-width:0; overflow:hidden; border:1px solid var(--training-line); border-radius:18px; background:#192c36; box-shadow:0 14px 34px rgba(0,0,0,.14); }
+  .training-field-photo { height:clamp(210px,22vw,285px); margin:0; overflow:hidden; background:#172832; }
+  .training-field-photo img { display:block; width:100%; height:100%; object-fit:contain; background:#172832; }
+  .training-field-copy { padding:20px 22px 22px; }
+  .training-field-copy h3 { margin:8px 0 8px; font:800 1.1rem/1.2 Manrope,sans-serif; letter-spacing:-.035em; }
+  .training-field-copy p { margin:0; font-size:.86rem; line-height:1.65; }
+  .training-page .training-cta { background:linear-gradient(125deg,#10212d,#183746 70%,#0c242c); }
+  @media(max-width:700px) {
+    .training-field-grid { grid-template-columns:1fr; gap:13px; }
+    .training-field-photo { height:clamp(200px,62vw,285px); }
+    .training-field-copy { padding:17px 18px 19px; }
+  }
+
+</style>

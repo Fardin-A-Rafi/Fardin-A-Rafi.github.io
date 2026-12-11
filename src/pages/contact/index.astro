@@ -1,0 +1,53 @@
+---
+import BaseLayout from '../../components/BaseLayout.astro';
+import site from '../../data/site.json';
+---
+<BaseLayout title="Contact — Fardin A. Rafi" active="contact">
+  <section class="page-hero contact-hero">
+    <div class="container">
+      <div class="eyebrow">Contact</div>
+      <h1>Let's connect and make something meaningful.</h1>
+      <p>Have an idea, opportunity or project in mind? I'd be happy to hear from you and explore how we could work together.</p>
+    </div>
+  </section>
+  <section class="section-sm">
+    <div class="container contact-grid">
+      <a class="contact-card contact-card--email" href={`mailto:${site.email}`}>
+        <span class="contact-icon">✉</span>
+        <span class="contact-label">EMAIL</span>
+        <h2>{site.email}</h2>
+        <span class="contact-action">Send me an email ↗</span>
+      </a>
+      <a class="contact-card" href={site.linkedin} target="_blank" rel="noreferrer">
+        <span class="contact-icon contact-icon--linkedin">in</span>
+        <span class="contact-label">LINKEDIN</span>
+        <h2>Let's connect professionally.</h2>
+        <span class="contact-action">Visit my LinkedIn profile ↗</span>
+      </a>
+    </div>
+    <div class="container cv-invitation">
+      <div><div class="eyebrow">Want to know more?</div><h2>Let's talk about my work.</h2><p>Get in touch with me to get to know me and my work more. I'm happy to share my CV, discuss selected projects and tell you more about my experience.</p></div>
+      <a class="btn btn-primary" href={`mailto:${site.email}?subject=${encodeURIComponent('Getting to know your work')}`}>Get in touch ↗</a>
+    </div>
+  </section>
+  <style>
+    .contact-hero{padding-bottom:28px}
+    .contact-hero h1{max-width:850px}
+    .contact-hero p{max-width:680px}
+    .contact-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+    .contact-card{display:flex;flex-direction:column;align-items:flex-start;min-height:245px;padding:28px;border-radius:20px;border:1px solid var(--line);background:var(--surface);transition:transform .2s ease,border-color .2s ease}
+    .contact-card:hover{transform:translateY(-4px);border-color:var(--teal)}
+    .contact-icon{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:rgba(40,198,170,.14);color:var(--teal-dark);font-size:1.4rem;font-weight:800;margin-bottom:22px}
+    :root[data-theme="dark"] .contact-icon{color:var(--teal)}
+    .contact-icon--linkedin{font-family:Arial,sans-serif}
+    .contact-label{font-size:.68rem;font-weight:800;letter-spacing:.15em;color:var(--teal-dark)}
+    :root[data-theme="dark"] .contact-label{color:var(--teal)}
+    .contact-card h2{font-size:clamp(1.2rem,2.5vw,1.7rem);margin:9px 0 15px;overflow-wrap:anywhere}
+    .contact-action{font-size:.88rem;font-weight:800;margin-top:auto}
+    .cv-invitation{margin-top:22px;padding:30px 32px;border:1px solid var(--line);border-radius:20px;background:var(--surface);display:flex;justify-content:space-between;align-items:center;gap:28px}
+    .cv-invitation h2{font-size:1.65rem;margin:7px 0}
+    .cv-invitation p{max-width:680px;margin:0}
+    .cv-invitation .btn{flex-shrink:0}
+    @media(max-width:680px){.contact-grid{grid-template-columns:1fr}.contact-card{min-height:210px;padding:23px}.cv-invitation{align-items:flex-start;flex-direction:column;padding:24px}.cv-invitation .btn{width:100%}}
+  </style>
+</BaseLayout>

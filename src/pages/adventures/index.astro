@@ -1,0 +1,288 @@
+---
+import BaseLayout from '../../components/BaseLayout.astro';
+import adventures from '../../data/adventures.json';
+
+const places = adventures.filter((item) => item.status === 'published');
+const locationCount = places.length;
+---
+<BaseLayout
+  title="Adventures — Fardin A. Rafi"
+  description="A personal travel journal through 13+ countries, 45+ cities and many more places to come."
+  active="adventures"
+>
+  <section class="adventures-hero" aria-labelledby="adventures-title">
+    <img
+      class="adventures-hero-image"
+      src="/images/adventures/banner.webp"
+      alt="Mountain landscape during a paragliding adventure"
+      width="1920"
+      height="1080"
+      fetchpriority="high"
+    />
+    <div class="adventures-hero-shade" aria-hidden="true"></div>
+    <div class="container adventures-hero-inner">
+      <div class="eyebrow">Beyond work · Travel journal</div>
+      <h1 id="adventures-title">Adventures</h1>
+      <p class="adventures-hero-lead">13+ countries. 45+ cities. And many more to go.</p>
+      <div class="adventures-hero-stats" aria-label="Travel highlights">
+        <div><strong>13+</strong><span>Countries</span></div>
+        <div><strong>45+</strong><span>Cities</span></div>
+        <div><strong>∞</strong><span>More to go</span></div>
+      </div>
+      <a class="btn btn-primary" href="#places">Explore the places <span aria-hidden="true">↓</span></a>
+    </div>
+    <div class="adventures-hero-index">PHOTO JOURNAL <span>·</span> {locationCount} PLACES FEATURED</div>
+  </section>
+
+  <section class="section adventures-places" id="places">
+    <div class="container">
+      <div class="section-heading adventures-section-heading">
+        <div>
+          <div class="eyebrow">Places & moments</div>
+          <h2>A few stops along the way.</h2>
+          <p>Every place leaves something behind — a view, a story, a new perspective, or a reason to keep exploring.</p>
+        </div>
+        <span class="adventures-count">{locationCount} locations</span>
+      </div>
+
+      {places.length > 0 ? (
+        <div class="adventures-gallery">
+          {places.map((item) => (
+            <article class="adventure-card">
+              <button
+                class="adventure-photo"
+                type="button"
+                data-lightbox
+                data-src={item.cover}
+                data-alt={item.alt || `Travel photograph from ${item.title}`}
+                aria-label={`View photograph from ${item.title}`}
+              >
+                <img
+                  src={item.cover}
+                  alt={item.alt || `Travel photograph from ${item.title}`}
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="adventure-photo-open" aria-hidden="true">↗</span>
+              </button>
+              <div class="adventure-card-caption">
+                <h3>{item.title}</h3>
+                <span>Explore</span>
+              </div>
+            </article>
+          ))}
+        </div>
+      ) : (
+        <div class="empty-state">
+          <h2>The journey is being prepared.</h2>
+          <p>Travel photographs will appear here as they are added.</p>
+        </div>
+      )}
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .adventures-hero {
+    position: relative;
+    min-height: clamp(470px, 62vw, 690px);
+    display: flex;
+    align-items: flex-end;
+    overflow: hidden;
+    isolation: isolate;
+    padding: 110px 0 66px;
+    color: #fff;
+    background: #0d1b24;
+  }
+  .adventures-hero-image {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 48%;
+  }
+  .adventures-hero-shade {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background:
+      linear-gradient(90deg, rgba(7, 17, 25, .88) 0%, rgba(7, 17, 25, .64) 48%, rgba(7, 17, 25, .14) 100%),
+      linear-gradient(0deg, rgba(7, 17, 25, .42), transparent 58%);
+  }
+  .adventures-hero-inner {
+    width: min(1180px, calc(100% - 44px));
+  }
+  .adventures-hero .eyebrow {
+    color: #75e4d2;
+  }
+  .adventures-hero h1 {
+    margin: 14px 0 12px;
+    color: #fff;
+    font-size: clamp(3.8rem, 9vw, 7rem);
+    letter-spacing: -.075em;
+  }
+  .adventures-hero-lead {
+    max-width: 620px;
+    color: rgba(255, 255, 255, .88);
+    font-size: clamp(1.1rem, 2.2vw, 1.55rem);
+    font-weight: 600;
+    margin: 0 0 26px;
+  }
+  .adventures-hero-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 0 0 28px;
+  }
+  .adventures-hero-stats div {
+    min-width: 116px;
+    display: grid;
+    gap: 1px;
+    padding: 11px 15px;
+    border: 1px solid rgba(255, 255, 255, .2);
+    border-radius: 13px;
+    background: rgba(8, 22, 30, .48);
+    backdrop-filter: blur(10px);
+  }
+  .adventures-hero-stats strong {
+    color: #fff;
+    font: 800 1.35rem Manrope, sans-serif;
+  }
+  .adventures-hero-stats span {
+    color: rgba(255, 255, 255, .72);
+    font-size: .72rem;
+    font-weight: 700;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+  }
+  .adventures-hero-index {
+    position: absolute;
+    right: max(22px, calc((100vw - 1180px) / 2));
+    bottom: 26px;
+    color: rgba(255, 255, 255, .72);
+    font-size: .62rem;
+    font-weight: 800;
+    letter-spacing: .15em;
+  }
+  .adventures-hero-index span { color: #63e1cb; padding: 0 7px; }
+  .adventures-places { padding-top: 70px; }
+  .adventures-section-heading { align-items: end; }
+  .adventures-section-heading h2 {
+    margin: 8px 0 10px;
+    font-size: clamp(2rem, 4vw, 3.2rem);
+  }
+  .adventures-section-heading p { max-width: 620px; margin: 0; }
+  .adventures-count {
+    flex: 0 0 auto;
+    padding: 8px 13px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    color: var(--muted);
+    background: var(--surface);
+    font-size: .76rem;
+    font-weight: 700;
+  }
+  .adventures-gallery {
+    columns: 4 230px;
+    column-gap: 17px;
+  }
+  .adventure-card {
+    display: inline-block;
+    width: 100%;
+    margin: 0 0 17px;
+    break-inside: avoid;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: 17px;
+    background: var(--surface);
+    transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+  }
+  .adventure-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow);
+    border-color: rgba(40, 198, 170, .48);
+  }
+  .adventure-photo {
+    position: relative;
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    background: #101923;
+    text-align: left;
+  }
+  .adventure-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    transition: transform .35s ease;
+  }
+  .adventure-card:hover .adventure-photo img { transform: scale(1.025); }
+  .adventure-photo-open {
+    position: absolute;
+    right: 11px;
+    bottom: 11px;
+    display: grid;
+    width: 34px;
+    height: 34px;
+    place-items: center;
+    border: 1px solid rgba(255, 255, 255, .45);
+    border-radius: 50%;
+    background: rgba(8, 18, 25, .72);
+    color: #fff;
+    font-size: 1rem;
+    backdrop-filter: blur(8px);
+  }
+  .adventure-card-caption {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 13px 15px;
+  }
+  .adventure-card-caption h3 {
+    margin: 0;
+    font-size: 1rem;
+    letter-spacing: -.025em;
+  }
+  .adventure-card-caption span {
+    color: var(--teal-dark);
+    font-size: .68rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: .08em;
+  }
+  :root[data-theme="dark"] .adventure-card-caption span { color: var(--teal); }
+  @media (max-width: 760px) {
+    .adventures-hero {
+      min-height: 510px;
+      padding: 90px 0 70px;
+      align-items: center;
+    }
+    .adventures-hero-image { object-position: 54% center; }
+    .adventures-hero-shade {
+      background: linear-gradient(90deg, rgba(7,17,25,.82), rgba(7,17,25,.4)),
+        linear-gradient(0deg, rgba(7,17,25,.48), transparent 65%);
+    }
+    .adventures-hero-inner { width: min(100% - 30px, 1180px); }
+    .adventures-hero h1 { font-size: clamp(3.5rem, 15vw, 5.4rem); }
+    .adventures-hero-index { right: 15px; bottom: 17px; font-size: .53rem; }
+    .adventures-places { padding-top: 46px; }
+    .adventures-section-heading { display: block; }
+    .adventures-count { display: inline-flex; margin-top: 16px; }
+    .adventures-gallery { columns: 2 145px; column-gap: 10px; }
+    .adventure-card { margin-bottom: 10px; border-radius: 13px; }
+    .adventure-card-caption { padding: 10px 11px; }
+    .adventure-card-caption h3 { font-size: .9rem; }
+    .adventure-card-caption span { font-size: .57rem; }
+  }
+  @media (max-width: 390px) {
+    .adventures-gallery { columns: 1; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .adventure-card, .adventure-photo img { transition: none; }
+  }
+</style>

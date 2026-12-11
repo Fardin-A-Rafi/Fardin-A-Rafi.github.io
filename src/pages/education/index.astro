@@ -1,0 +1,9 @@
+---
+import BaseLayout from '../../components/BaseLayout.astro';
+import education from '../../data/education.json';
+const visibleEducation = import.meta.env.DEV ? education : education.filter((item) => item.status === 'published');
+---
+<BaseLayout title="Education — Fardin A Rafi">
+  <section class="page-hero"><div class="container"><div class="eyebrow">Education & learning</div><h1>Building a foundation across engineering and innovation.</h1><p>Academic background, selected coursework and learning experiences.</p></div></section>
+  <section class="section-sm"><div class="container"><div class="grid two-col">{visibleEducation.map((item) => <article class="focus-card"><div class="focus-icon">{item.institution.includes('KTH') ? 'KTH' : 'KUET'}</div><span class="pill">{item.qualification}</span><h3 style="margin-top:12px">{item.institution}</h3><strong>{item.program}</strong><p>{item.period}</p><p>{item.summary}</p>{item.status !== 'published' && <span class="pill status-draft">Draft — verify details</span>}</article>)}</div>{visibleEducation.length === 0 && <div class="empty-state"><h3>Education details are being prepared.</h3><p>Verified programme information will appear here when approved for publication.</p></div>}</div></section>
+</BaseLayout>

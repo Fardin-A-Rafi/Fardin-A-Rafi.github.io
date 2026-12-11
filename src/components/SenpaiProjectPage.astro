@@ -1,0 +1,279 @@
+---
+const demoUrl = 'https://senpai-mvp.vercel.app/demo';
+const appUrl = 'https://senpai-mvp.vercel.app/';
+const repositoryUrl = 'https://github.com/Fardin-A-Rafi/senpai-mvp';
+
+const featureRows = [
+  {
+    number: '01',
+    label: 'WORKSPACE',
+    title: 'Work Chat',
+    description: 'A persistent AI-assisted workspace where people can work through professional tasks, ask questions, explore ideas and develop solutions. Conversations are saved so users can return to them.',
+    src: '/images/projects/senpai/01-work-chat.webp',
+    alt: 'senpAI Work Chat showing a saved professional conversation in the workspace.',
+  },
+  {
+    number: '02',
+    label: 'ON-DEMAND ANALYSIS',
+    title: 'Work Intelligence',
+    description: 'Users choose a work conversation and request an analysis. senpAI looks for evidence-linked interaction signals, recurring approaches and potential development opportunities. The user stays in control of which conversation is analysed.',
+    src: '/images/projects/senpai/02-work-intelligence.webp',
+    alt: 'senpAI Work Intelligence dashboard with conversation analysis and learning signals.',
+  },
+  {
+    number: '03',
+    label: 'LONGITUDINAL VIEW',
+    title: 'An evolving learning profile',
+    description: 'Observations accumulate across analysed conversations to reveal repeated ways of approaching tasks and possible areas to practise. It is a reflective learning aid, not a measure of job performance or an employee score.',
+    src: '/images/projects/senpai/03-learning-profile.webp',
+    alt: 'senpAI evolving learning profile with demonstrated approaches, recurring patterns and growth opportunities.',
+  },
+  {
+    number: '04',
+    label: 'PERSONALISED LEARNING',
+    title: 'Learning Lab',
+    description: 'The Learning Lab turns selected learning opportunities into personalised workplace activities. A learner chooses a mode that fits the capability or situation they want to develop.',
+    src: '/images/projects/senpai/05-learning-lab.webp',
+    alt: 'senpAI Learning Lab showing the scenario creation panel and five learning modes.',
+    modes: true,
+  },
+  {
+    number: '05',
+    label: 'EVIDENCE-LED SCENARIOS',
+    title: 'Choose a learning opportunity',
+    description: 'The learner selects an observation and a learning mode before generating a scenario. This connects practice to a signal from the person’s own work rather than a generic exercise.',
+    src: '/images/projects/senpai/04-learning-observation.webp',
+    alt: 'senpAI Learning Lab observation selector and learning mode options.',
+  },
+  {
+    number: '06',
+    label: 'PRACTICE & FEEDBACK',
+    title: 'Scenario generation and feedback',
+    description: 'Generated activities include a task, a learning objective and examples of what a useful response can demonstrate. After the learner responds, senpAI provides constructive feedback and possible next steps.',
+    src: '/images/projects/senpai/06-scenario-feedback.webp',
+    alt: 'senpAI completed practice scenario with task instructions, feedback and development suggestions.',
+  },
+  {
+    number: '07',
+    label: 'PRACTICAL KNOWLEDGE',
+    title: 'Experience Library',
+    description: 'A space to capture real workplace situations, actions and lessons worth passing on. Relevant entries can provide practical context when senpAI creates future learning scenarios.',
+    src: '/images/projects/senpai/07-experience-library.webp',
+    alt: 'senpAI Experience Library form for capturing a professional experience and its lessons.',
+  },
+];
+
+const learningModes = [
+  { name: 'Observe', text: 'Separate facts, assumptions and unknowns before acting.' },
+  { name: 'Coach', text: 'Work through a question at a time with guided support.' },
+  { name: 'Practice', text: 'Apply a skill to a realistic workplace task.' },
+  { name: 'Challenge', text: 'Work through a demanding decision under pressure and uncertainty.' },
+  { name: 'Reflection', text: 'Review an approach and identify what to improve next time.' },
+];
+
+const techGroups = [
+  { title: 'Product & experience design', kicker: 'CONCEPT TO USER JOURNEY', items: ['Product concept', 'Feature definition', 'UX flows', 'Interface design'] },
+  { title: 'Application', kicker: 'FRONTEND & APP LAYER', items: ['Next.js 16', 'React', 'TypeScript', 'Next.js App Router'] },
+  { title: 'Data & identity', kicker: 'PERSISTENCE & ACCESS', items: ['Supabase PostgreSQL', 'Supabase Auth', 'Row Level Security'] },
+  { title: 'AI inference & orchestration', kicker: 'MODEL INTEGRATION', items: ['Groq API', 'OpenAI-compatible interface', 'GPT-OSS-20B', 'Server-side API routes'] },
+  { title: 'Deployment & protection', kicker: 'PUBLIC MVP OPERATIONS', items: ['Vercel', 'Cloudflare Turnstile', 'Guest usage quotas', 'Groq usage reservation'] },
+];
+
+const architectureSteps = [
+  { title: 'Work Chat', text: 'Users work through real professional tasks in a persistent workspace.' },
+  { title: 'Supabase', text: 'Conversations are stored in PostgreSQL and associated with the relevant account.' },
+  { title: 'Work Intelligence', text: 'A selected conversation is analysed on request through the server-side AI layer.' },
+  { title: 'Learning Lab', text: 'Structured observations inform scenarios, practice activities and feedback.' },
+  { title: 'Learning over time', text: 'Accumulated observations contribute to an evolving profile; practical experience can be captured in the library.' },
+];
+
+const applications = [
+  { title: 'Employee onboarding', text: 'Help new hires navigate unfamiliar responsibilities and workplace situations.' },
+  { title: 'Continuous development', text: 'Surface individual learning opportunities from selected work interactions.' },
+  { title: 'AI-assisted coaching', text: 'Turn everyday problem-solving into guided development exercises.' },
+  { title: 'Knowledge retention', text: 'Capture practical experience and make useful approaches reusable.' },
+  { title: 'Learning & Development', text: 'Support personalised learning pathways alongside existing training.' },
+];
+
+const demoSteps = [
+  { number: '01', title: 'Start with 2–3 meaningful conversations', intro: 'Try different workplace situations. Give senpAI real work to learn from:', examples: ['Problem-solving: explain a real challenge and work through possible solutions.', 'Analysis: share a small dataset or business situation and ask for insights.', 'Planning: develop a product idea, project plan or business strategy.'], note: 'Aim for 4–6 back-and-forth exchanges per chat. Give context, explain your goals, add constraints, challenge suggestions and ask follow-up questions. Let the conversation develop naturally.' },
+  { number: '02', title: 'Discover your Work Intelligence', intro: 'Open Work Intelligence, select your conversations and run an analysis. senpAI will look for patterns in how you approach tasks, solve problems, make decisions and work with AI.' },
+  { number: '03', title: 'Turn insights into skills', intro: 'Head to the Learning Lab and explore your personalised learning scenarios. Try the coaching, practice, challenge and reflection activities to develop the areas identified in your analysis.' },
+  { number: '04', title: 'Build your Experience Library', intro: 'Save useful lessons, problem-solving approaches and professional experiences that you may want to revisit or share.' },
+];
+---
+
+<article class="senpai-project">
+  <section class="senpai-hero-wrap">
+    <div class="container">
+      <a class="senpai-back" href="/work/">← Back to work</a>
+      <div class="senpai-hero">
+        <div class="senpai-hero-copy">
+          <div class="senpai-eyebrow"><span></span> DIGITAL PRODUCT / INDEPENDENT BUILD / PUBLIC MVP</div>
+          <div class="senpai-logo-panel"><img src="/images/projects/senpai/senpai-logo.webp" alt="senpAI — Turn AI into Ability" width="1316" height="736" /></div>
+          <h1>Turn AI into <em>Ability.</em></h1>
+          <p class="senpai-hero-subtitle">AI-powered Workplace Intelligence &amp; Personalised Learning Platform</p>
+          <p class="senpai-hero-description">senpAI transforms everyday interactions with generative AI into opportunities for professional development — connecting AI-assisted work, evidence-based learning signals and personalised practice.</p>
+          <div class="senpai-hero-actions">
+            <a class="senpai-btn senpai-btn-primary" href={demoUrl} target="_blank" rel="noopener noreferrer">Try the interactive demo <span>↗</span></a>
+            <a class="senpai-btn senpai-btn-secondary" href={appUrl} target="_blank" rel="noopener noreferrer">Open the platform <span>↗</span></a>
+          </div>
+          <p class="senpai-demo-note">The interactive demo opens a fictional sample workspace using temporary guest access.</p>
+          <div class="senpai-repository"><a href={repositoryUrl} target="_blank" rel="noopener noreferrer">GitHub repository · private ↗</a><span>Source code available upon request.</span></div>
+        </div>
+        <figure class="senpai-hero-screen">
+          <div class="senpai-window-bar"><i></i><i></i><i></i><span>senpAI / Work Intelligence</span></div>
+          <img src="/images/projects/senpai/02-work-intelligence.webp" alt="senpAI Work Intelligence dashboard displayed in the live product." width="1919" height="848" fetchpriority="high" />
+          <figcaption>From everyday work conversations to evidence-linked learning insights.</figcaption>
+        </figure>
+      </div>
+      <div class="senpai-metrics" aria-label="senpAI project highlights">
+        <div><strong>03</strong><span>Connected product capabilities</span></div>
+        <div><strong>05</strong><span>Learning modes</span></div>
+        <div><strong>LIVE MVP</strong><span>Public interactive demo</span></div>
+        <div><strong>GUEST + ACCOUNT</strong><span>Ways to access the workspace</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container senpai-content">
+    <section class="senpai-section senpai-build" id="how-i-built-it">
+      <div class="senpai-section-label">01 / PRODUCT DESIGN &amp; ENGINEERING</div>
+      <div class="senpai-build-heading">
+        <div><span class="senpai-build-kicker">INDEPENDENTLY BUILT · FULL-STACK AI PRODUCT</span><h2>From product concept to a deployed AI application.</h2></div>
+        <p>I developed senpAI across the product and engineering layers: defining the product experience, shaping the user journeys, building the application, integrating AI inference and deploying a public MVP.</p>
+      </div>
+      <div class="senpai-skill-strip" aria-label="My contribution">
+        <span>PRODUCT CONCEPT</span><i></i><span>UX / UI DESIGN</span><i></i><span>APPLICATION ARCHITECTURE</span><i></i><span>FULL-STACK DEVELOPMENT</span><i></i><span>AI INTEGRATION</span><i></i><span>DEPLOYMENT</span>
+      </div>
+      <div class="senpai-tech-grid">
+        {techGroups.map((group, index) => <article class={`senpai-tech-card ${index === 3 ? 'senpai-tech-card-featured' : ''}`}>
+          <span class="senpai-tech-kicker">{group.kicker}</span>
+          <h3>{group.title}</h3>
+          <div class="senpai-tech-tags">{group.items.map((item) => <span>{item}</span>)}</div>
+        </article>)}
+      </div>
+      <div class="senpai-groq-highlight">
+        <div class="senpai-groq-mark">AI</div>
+        <div><span class="senpai-groq-kicker">AI INTEGRATION / GROQ</span><h3>Server-side inference, connected to the learning workflow.</h3><p>senpAI uses the Groq API through an OpenAI-compatible interface with GPT-OSS-20B. The server-side AI layer supports conversation analysis and the generation of personalised learning experiences.</p></div>
+        <div class="senpai-groq-pills"><span>Groq API</span><span>GPT-OSS-20B</span><span>Server-side routes</span></div>
+      </div>
+      <div class="senpai-engineering-note">
+        <div><span class="senpai-note-kicker">ENGINEERING CONSIDERATIONS</span><h3>Access, privacy and resource control.</h3></div>
+        <ul><li>PostgreSQL Row Level Security to protect account-scoped data.</li><li>Supabase Auth supports guest sessions and permanent accounts.</li><li>Guest usage quotas help manage temporary public access.</li><li>An application-wide Groq usage reservation mechanism helps manage AI resource consumption.</li><li>Cloudflare Turnstile bot protection is used for public access flows.</li></ul>
+      </div>
+    </section>
+
+    <section class="senpai-section senpai-demo-guide" id="try-the-demo">
+      <div class="senpai-demo-guide-head">
+        <div><span class="senpai-demo-kicker">A QUICK GUIDE FOR VISITORS</span><h2>How to get the most out of senpAI</h2><p class="senpai-demo-lead">Don't just test the AI. Give it real work to learn from.</p></div>
+        <a class="senpai-btn senpai-btn-guide" href={demoUrl} target="_blank" rel="noopener noreferrer">Start the interactive demo <span>↗</span></a>
+      </div>
+      <div class="senpai-demo-steps">
+        {demoSteps.map((step) => <article class="senpai-demo-step">
+          <div class="senpai-demo-step-number">{step.number}</div>
+          <div class="senpai-demo-step-copy"><h3>{step.title}</h3><p>{step.intro}</p>
+            {step.examples && <ul>{step.examples.map((example) => <li>{example}</li>)}</ul>}
+            {step.note && <p class="senpai-demo-step-note">{step.note}</p>}
+          </div>
+        </article>)}
+      </div>
+      <div class="senpai-demo-tip"><strong>A useful tip</strong><p>Be authentic. Use realistic work-related prompts rather than generic test questions. The more context and interaction you provide, the richer the learning experience can be.</p></div>
+      <p class="senpai-demo-safety">Please use fictional or non-confidential information in the public demo.</p>
+    </section>
+
+    <section class="senpai-section senpai-problem" id="the-problem">
+      <div class="senpai-section-label">03 / THE PROBLEM</div>
+      <div class="senpai-two-col">
+        <h2>AI helps people get work done. But does it help them get better at the work?</h2>
+        <div><p>Generative AI has changed how people work, but most AI tools focus on delivering answers rather than developing the person asking the questions.</p><p>For junior employees entering a company, learning often depends on informal guidance, manager availability and access to experienced colleagues. Valuable problem-solving experiences and practical knowledge can easily get lost between individual tasks and conversations.</p><p class="senpai-emphasis">The gap: getting work done with AI is not the same as becoming better at doing that work.</p></div>
+      </div>
+    </section>
+
+    <section class="senpai-section" id="the-solution">
+      <div class="senpai-section-label">04 / THE SOLUTION</div>
+      <div class="senpai-section-heading"><h2>Connect work, insight and learning.</h2><p>senpAI creates a development loop around the way people already work with AI — without presenting learning observations as employee performance scores.</p></div>
+      <div class="senpai-capability-grid">
+        <article class="senpai-capability"><div class="senpai-capability-number">01</div><div class="senpai-capability-icon">⌘</div><h3>Work Chat</h3><p>A persistent AI-assisted workspace for professional tasks, questions, ideas and solutions. Conversations are saved and can be revisited.</p><span>WORK / CREATE / RETURN</span></article>
+        <article class="senpai-capability"><div class="senpai-capability-number">02</div><div class="senpai-capability-icon">⌁</div><h3>Work Intelligence</h3><p>An on-demand analysis layer that reviews a selected work conversation to identify evidence-backed learning signals, recurring approaches and development opportunities.</p><span>NOTICE / UNDERSTAND / GROW</span></article>
+        <article class="senpai-capability"><div class="senpai-capability-number">03</div><div class="senpai-capability-icon">✳</div><h3>Learning Lab</h3><p>Turns selected learning opportunities into personalised workplace scenarios, practice activities and constructive feedback.</p><span>OBSERVE / PRACTISE / REFLECT</span></article>
+        <article class="senpai-capability senpai-capability-wide"><div class="senpai-capability-number">EXTENSION</div><div class="senpai-capability-icon">▤</div><h3>Experience Library</h3><p>Captures real workplace situations, actions and lessons worth passing on. Relevant entries can provide practical context when senpAI creates learning scenarios.</p><span>CAPTURE / PRESERVE / REUSE EXPERIENCE</span></article>
+      </div>
+    </section>
+
+    <section class="senpai-section" id="product-walkthrough">
+      <div class="senpai-section-label">05 / PRODUCT WALKTHROUGH</div>
+      <div class="senpai-section-heading"><h2>Explore the product, one capability at a time.</h2><p>These are screens from the working MVP. Each view is shown beside the capability it supports; select an image to enlarge it.</p></div>
+      <div class="senpai-feature-list">
+        {featureRows.map((feature, index) => <article class={index % 2 === 1 ? 'senpai-feature-row is-reversed' : 'senpai-feature-row'}>
+          <div class="senpai-feature-copy"><span class="senpai-feature-label">{feature.number} / {feature.label}</span><h3>{feature.title}</h3><p>{feature.description}</p>
+            {feature.modes && <div class="senpai-mode-pills" aria-label="Five Learning Lab modes">{learningModes.map((mode) => <span>{mode.name}</span>)}</div>}
+          </div>
+          <figure class="senpai-feature-visual">
+            <button type="button" class="senpai-feature-image" data-lightbox data-src={feature.src} data-alt={feature.alt} aria-label={`Enlarge ${feature.title} screenshot`}><img src={feature.src} alt={feature.alt} loading="lazy" width="1919" height="900" /><span>View image ↗</span></button>
+            <figcaption>senpAI · {feature.title}</figcaption>
+          </figure>
+        </article>)}
+      </div>
+    </section>
+
+    <section class="senpai-section senpai-learning" id="learning-modes">
+      <div class="senpai-section-label">06 / PERSONALISED LEARNING</div>
+      <div class="senpai-section-heading"><h2>Five ways to turn insight into ability.</h2><p>Each mode serves a different learning purpose, allowing users to engage with a development opportunity in a way that fits the task.</p></div>
+      <div class="senpai-mode-grid">{learningModes.map((mode, index) => <article class="senpai-mode"><span>0{index + 1}</span><h3>{mode.name}</h3><p>{mode.text}</p></article>)}</div>
+    </section>
+
+    <section class="senpai-section" id="system-architecture">
+      <div class="senpai-section-label">07 / HOW THE SYSTEM WORKS</div>
+      <div class="senpai-section-heading"><h2>A connected work-to-learning flow.</h2><p>Analysis is initiated by the user for a selected conversation. The platform then uses the resulting observations to support personalised learning.</p></div>
+      <div class="senpai-flow">{architectureSteps.map((step, index) => <article class="senpai-flow-step"><div class="senpai-flow-index">{String(index + 1).padStart(2, '0')}</div><div><h3>{step.title}</h3><p>{step.text}</p></div>{index < architectureSteps.length - 1 && <span class="senpai-flow-arrow" aria-hidden="true">→</span>}</article>)}</div>
+    </section>
+
+    <section class="senpai-section" id="potential-applications">
+      <div class="senpai-section-label">08 / POTENTIAL CORPORATE APPLICATIONS</div>
+      <div class="senpai-section-heading"><h2>Where this approach could create value.</h2><p>These are potential organisational applications for future exploration and corporate pilots, not claims of existing enterprise deployments.</p></div>
+      <div class="senpai-application-grid">{applications.map((item, index) => <article class="senpai-application"><span>0{index + 1}</span><h3>{item.title}</h3><p>{item.text}</p></article>)}</div>
+    </section>
+
+    <section class="senpai-section senpai-status" id="development-status">
+      <div class="senpai-section-label">09 / DEVELOPMENT STATUS</div>
+      <div class="senpai-status-grid">
+        <div><span class="senpai-live-mark"><i></i> INTERACTIVE MVP DEPLOYED</span><h2>From product concept to a working public demo.</h2><p>Core MVP capabilities include persistent AI conversations, on-demand Work Intelligence analysis, five Learning Lab modes, personalised learning profiles, guest access and account conversion. The project is being prepared for wider demonstration and further development.</p><p class="senpai-built-line">Built independently — from product concept and architecture to implementation, AI integration and deployment.</p></div>
+        <div class="senpai-status-links"><a class="senpai-btn senpai-btn-primary" href={demoUrl} target="_blank" rel="noopener noreferrer">Try senpAI Demo <span>↗</span></a><a class="senpai-btn senpai-btn-secondary" href={appUrl} target="_blank" rel="noopener noreferrer">Open main application <span>↗</span></a><a class="senpai-private-link" href={repositoryUrl} target="_blank" rel="noopener noreferrer">GitHub: senpai-mvp <span>Private repository · source code available upon request ↗</span></a></div>
+      </div>
+    </section>
+  </div>
+</article>
+
+<style>
+  .senpai-project{--sp-green:#0d3d34;--sp-deep:#082a27;--sp-mint:#45d3a5;--sp-soft:#eaf5ef;color:var(--ink)}
+  .senpai-hero-wrap{padding:30px 0 0;background:linear-gradient(180deg,var(--paper),color-mix(in srgb,var(--paper) 88%,var(--teal) 12%))}
+  .senpai-back{display:inline-flex;margin:0 0 20px;color:var(--muted);font-size:.88rem;font-weight:700}.senpai-back:hover,.senpai-repository a:hover,.senpai-private-link:hover{color:var(--teal-dark)}
+  .senpai-hero{display:grid;grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);gap:clamp(24px,4vw,48px);align-items:center;padding:clamp(24px,4vw,48px);border-radius:28px;background:radial-gradient(circle at 75% 15%,rgba(55,201,156,.22),transparent 30%),linear-gradient(130deg,#082a27,#104c40 62%,#0b342f);color:#f5fbf7;box-shadow:0 26px 70px rgba(6,39,34,.16)}
+  .senpai-eyebrow{display:flex;align-items:center;gap:9px;color:#a8e7d0;font-size:.68rem;letter-spacing:.14em;font-weight:800;line-height:1.5}.senpai-eyebrow span,.senpai-live-mark i{width:8px;height:8px;border-radius:50%;background:#48d6a8;box-shadow:0 0 0 5px rgba(72,214,168,.12)}
+  .senpai-logo-panel{width:min(100%,440px);padding:10px 16px;margin:22px 0 20px;border-radius:18px;background:#fff;box-shadow:0 12px 30px rgba(0,0,0,.13)}.senpai-logo-panel img{display:block;width:100%;height:auto;max-height:175px;object-fit:contain}
+  .senpai-hero h1{font-size:clamp(2.7rem,5vw,4.7rem);line-height:.98;letter-spacing:-.065em;margin:0 0 12px;color:#fff}.senpai-hero h1 em{font-style:normal;color:#4cd8a9}.senpai-hero-subtitle{max-width:560px;color:#d9eee5;font-size:1.05rem;font-weight:700;line-height:1.45;margin:0 0 10px}.senpai-hero-description{max-width:570px;color:rgba(235,247,241,.76);font-size:.94rem;line-height:1.75}
+  .senpai-hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.senpai-demo-note{margin:11px 0 0;color:rgba(231,244,237,.68);font-size:.76rem;line-height:1.55}.senpai-btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:13px 18px;border-radius:999px;font-size:.86rem;font-weight:800;transition:transform .2s ease,background .2s ease,border-color .2s ease}.senpai-btn:hover{transform:translateY(-2px)}.senpai-btn-primary{background:#45d3a5;color:#062e28;border:1px solid #45d3a5}.senpai-btn-primary:hover{background:#75e4c0}.senpai-btn-secondary{color:#f2fbf6;border:1px solid rgba(220,245,233,.34);background:rgba(255,255,255,.06)}.senpai-btn-secondary:hover{background:rgba(255,255,255,.13);border-color:#69dcb7}
+  .senpai-repository{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin-top:17px;font-size:.77rem;color:rgba(231,244,237,.64)}.senpai-repository a{font-weight:800;color:#b5edda}
+  .senpai-hero-screen{min-width:0;margin:0;padding:13px;border:1px solid rgba(135,226,194,.35);border-radius:20px;background:rgba(3,18,18,.5);box-shadow:0 20px 55px rgba(0,0,0,.24)}.senpai-window-bar{height:25px;display:flex;align-items:center;gap:6px;padding:0 4px 10px;color:rgba(220,242,231,.72);font-size:.65rem;font-weight:700}.senpai-window-bar i{width:8px;height:8px;border-radius:50%;background:#e78378}.senpai-window-bar i:nth-child(2){background:#e9c16d}.senpai-window-bar i:nth-child(3){background:#72c99b}.senpai-window-bar span{margin-left:8px}.senpai-hero-screen img{display:block;width:100%;height:auto;aspect-ratio:1919/848;object-fit:contain;border-radius:10px;background:#e8f1ed}.senpai-hero-screen figcaption{padding:10px 4px 0;color:#b9dfd0;font-size:.75rem}
+  .senpai-metrics{display:grid;grid-template-columns:repeat(4,1fr);margin:18px 0 0;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--surface)}.senpai-metrics>div{padding:18px 20px;border-right:1px solid var(--line)}.senpai-metrics>div:last-child{border-right:0}.senpai-metrics strong{display:block;color:var(--ink);font:800 clamp(1.05rem,2vw,1.45rem) Manrope;letter-spacing:-.04em}.senpai-metrics span{display:block;margin-top:4px;color:var(--muted);font-size:.76rem;line-height:1.4}
+  .senpai-content{padding-bottom:10px}.senpai-section{padding:76px 0;border-bottom:1px solid var(--line)}.senpai-section-label{margin-bottom:20px;color:var(--teal-dark);font-size:.72rem;letter-spacing:.16em;font-weight:800}:global(:root[data-theme="dark"]) .senpai-section-label{color:var(--teal)}
+  .senpai-section-heading{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:28px}.senpai-section-heading h2,.senpai-build-heading h2,.senpai-two-col h2{font-size:clamp(2rem,4vw,3.35rem);line-height:1.06;letter-spacing:-.055em;margin:0;max-width:730px}.senpai-section-heading p{max-width:490px;margin:0;line-height:1.75;color:var(--muted)}
+  .senpai-build{padding-top:62px}.senpai-build-heading{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,5vw,68px);align-items:end}.senpai-build-kicker,.senpai-demo-kicker{display:inline-block;margin-bottom:14px;color:var(--teal-dark);font-size:.68rem;letter-spacing:.14em;font-weight:900}:global(:root[data-theme="dark"]) .senpai-build-kicker,:global(:root[data-theme="dark"]) .senpai-demo-kicker{color:var(--teal)}.senpai-build-heading p{margin:0;color:var(--muted);font-size:1rem;line-height:1.8}
+  .senpai-skill-strip{display:flex;flex-wrap:wrap;align-items:center;gap:10px 13px;margin:28px 0 18px;padding:14px 17px;border-radius:13px;background:var(--surface);border:1px solid var(--line);color:var(--teal-dark);font-size:.66rem;font-weight:900;letter-spacing:.1em}:global(:root[data-theme="dark"]) .senpai-skill-strip{color:var(--teal)}.senpai-skill-strip i{width:4px;height:4px;border-radius:50%;background:var(--sp-mint)}
+  .senpai-tech-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.senpai-tech-card{padding:21px;border:1px solid var(--line);border-radius:17px;background:var(--surface)}.senpai-tech-card-featured{background:linear-gradient(145deg,#0b352f,#135444);border-color:#1b715d;color:#f2fbf6}.senpai-tech-kicker{display:block;margin-bottom:10px;color:var(--teal-dark);font-size:.62rem;font-weight:900;letter-spacing:.12em}:global(:root[data-theme="dark"]) .senpai-tech-kicker{color:var(--teal)}.senpai-tech-card-featured .senpai-tech-kicker{color:#91e7c7}.senpai-tech-card h3{font-size:1.02rem;line-height:1.3;margin:0 0 14px}.senpai-tech-tags{display:flex;flex-wrap:wrap;gap:7px}.senpai-tech-tags span{padding:6px 9px;border-radius:8px;background:var(--paper);color:var(--muted);font-size:.72rem;font-weight:750}.senpai-tech-card-featured .senpai-tech-tags span{background:rgba(255,255,255,.11);color:#e5f7ee}
+  .senpai-groq-highlight{display:grid;grid-template-columns:58px minmax(0,1fr) auto;gap:18px;align-items:center;margin-top:14px;padding:23px;border:1px solid rgba(53,201,156,.42);border-radius:18px;background:linear-gradient(110deg,rgba(53,201,156,.12),var(--surface))}.senpai-groq-mark{display:grid;place-items:center;width:54px;height:54px;border-radius:16px;background:#0d3d34;color:#85e6c1;font-size:1.1rem;font-weight:900;letter-spacing:-.04em}.senpai-groq-kicker{color:var(--teal-dark);font-size:.63rem;font-weight:900;letter-spacing:.14em}:global(:root[data-theme="dark"]) .senpai-groq-kicker{color:var(--teal)}.senpai-groq-highlight h3{margin:6px 0;font-size:1.17rem;line-height:1.35}.senpai-groq-highlight p{margin:0;color:var(--muted);font-size:.86rem;line-height:1.7}.senpai-groq-pills{display:flex;flex-direction:column;gap:7px}.senpai-groq-pills span{padding:7px 10px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);font-size:.7rem;font-weight:800;white-space:nowrap}
+  .senpai-engineering-note{display:grid;grid-template-columns:.8fr 1.2fr;gap:30px;margin-top:14px;padding:25px;border-radius:19px;background:#0c342e;color:#effaf4}.senpai-note-kicker{color:#8ee4c2;font-size:.65rem;letter-spacing:.14em;font-weight:800}.senpai-engineering-note h3{font-size:1.4rem;margin:10px 0 0;color:#fff}.senpai-engineering-note ul{margin:0;padding-left:19px;color:#d3e8dd;font-size:.88rem;line-height:1.85}
+  .senpai-demo-guide{padding:clamp(26px,4vw,42px);margin:54px 0 0;border:1px solid rgba(53,201,156,.35);border-radius:25px;background:linear-gradient(135deg,#082a27,#104c40 65%,#0d3d34);color:#f3fbf6}.senpai-demo-guide-head{display:flex;justify-content:space-between;align-items:end;gap:24px;padding-bottom:24px;border-bottom:1px solid rgba(223,247,235,.16)}.senpai-demo-kicker{color:#9ce7cb;margin-bottom:10px}.senpai-demo-guide h2{margin:0;color:#fff;font-size:clamp(2rem,4vw,3.1rem);line-height:1.05;letter-spacing:-.055em}.senpai-demo-lead{margin:10px 0 0;color:#b7ead4;font-size:1.04rem;font-weight:800}.senpai-btn-guide{flex-shrink:0;background:#45d3a5;color:#062e28;border:1px solid #45d3a5}.senpai-demo-steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 26px}.senpai-demo-step{display:grid;grid-template-columns:42px minmax(0,1fr);gap:14px;padding:24px 0;border-bottom:1px solid rgba(223,247,235,.14)}.senpai-demo-step-number{display:grid;place-items:center;width:38px;height:38px;border:1px solid rgba(143,231,197,.45);border-radius:12px;color:#9ce7cb;font-size:.8rem;font-weight:900}.senpai-demo-step h3{margin:2px 0 8px;color:#fff;font-size:1.05rem}.senpai-demo-step p,.senpai-demo-step li{color:#d6eae0;font-size:.85rem;line-height:1.68}.senpai-demo-step p{margin:0 0 8px}.senpai-demo-step ul{margin:8px 0;padding-left:18px}.senpai-demo-step li+li{margin-top:5px}.senpai-demo-step-note{padding:10px 12px;margin-top:11px!important;border-left:2px solid #52d5a7;border-radius:0 8px 8px 0;background:rgba(255,255,255,.055)}.senpai-demo-tip{display:grid;grid-template-columns:135px minmax(0,1fr);gap:15px;margin-top:22px;padding:16px 18px;border-radius:13px;background:rgba(255,255,255,.08)}.senpai-demo-tip strong{color:#9ce7cb}.senpai-demo-tip p{margin:0;color:#e0f0e7;font-size:.87rem;line-height:1.7}.senpai-demo-safety{margin:16px 0 0;color:#b3d4c5;font-size:.75rem;font-style:italic}
+  .senpai-two-col{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,5vw,68px);align-items:start}.senpai-two-col p{font-size:1rem;line-height:1.8}.senpai-two-col .senpai-emphasis{padding:14px 18px;border-left:3px solid var(--teal);background:var(--surface);border-radius:0 12px 12px 0;color:var(--ink);font-weight:800}
+  .senpai-capability-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.senpai-capability{position:relative;min-height:260px;padding:25px;border:1px solid var(--line);border-radius:20px;background:var(--surface);overflow:hidden}.senpai-capability-wide{grid-column:1/-1;min-height:unset;display:grid;grid-template-columns:auto minmax(140px,.7fr) minmax(0,1.3fr);column-gap:18px;align-items:center}.senpai-capability-number{position:absolute;top:18px;right:20px;color:var(--muted);font-size:.7rem;letter-spacing:.12em;font-weight:800}.senpai-capability-icon{display:grid;place-items:center;width:45px;height:45px;margin-bottom:20px;border-radius:14px;background:rgba(40,198,170,.13);color:var(--teal-dark);font-size:1.35rem;font-weight:800}:global(:root[data-theme="dark"]) .senpai-capability-icon{color:var(--teal)}.senpai-capability h3{margin:0 0 10px;font-size:1.25rem}.senpai-capability p{font-size:.9rem;line-height:1.7;margin:0 0 18px}.senpai-capability>span{display:block;color:var(--teal-dark);font-size:.64rem;letter-spacing:.12em;font-weight:800}:global(:root[data-theme="dark"]) .senpai-capability>span{color:var(--teal)}.senpai-capability-wide .senpai-capability-icon{grid-row:1;grid-column:1;margin:0}.senpai-capability-wide .senpai-capability-number{position:absolute;top:18px;right:20px}.senpai-capability-wide h3{grid-column:2;grid-row:1;margin:0;align-self:center}.senpai-capability-wide p{grid-column:3;grid-row:1;margin:0 0 22px}.senpai-capability-wide>span{grid-column:3;grid-row:1;align-self:end;margin:0}
+  .senpai-feature-list{display:flex;flex-direction:column;gap:20px}.senpai-feature-row{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(20px,4vw,44px);align-items:center;padding:clamp(18px,3vw,30px);border:1px solid var(--line);border-radius:22px;background:var(--surface)}.senpai-feature-row.is-reversed .senpai-feature-copy{order:2}.senpai-feature-row.is-reversed .senpai-feature-visual{order:1}.senpai-feature-label{display:inline-block;margin-bottom:12px;color:var(--teal-dark);font-size:.66rem;font-weight:900;letter-spacing:.14em}:global(:root[data-theme="dark"]) .senpai-feature-label{color:var(--teal)}.senpai-feature-copy h3{margin:0 0 12px;font-size:clamp(1.45rem,2.3vw,2rem);line-height:1.15;letter-spacing:-.035em}.senpai-feature-copy p{margin:0;color:var(--muted);font-size:.93rem;line-height:1.8}.senpai-feature-visual{min-width:0;margin:0;padding:10px;border-radius:15px;background:#e9f1ed;border:1px solid rgba(13,61,52,.1)}.senpai-feature-image{position:relative;display:block;width:100%;padding:0;border:0;border-radius:9px;background:#e9f1ed;cursor:zoom-in}.senpai-feature-image img{display:block;width:100%;height:auto;max-height:440px;object-fit:contain;border-radius:9px}.senpai-feature-image>span{position:absolute;right:10px;bottom:10px;padding:7px 10px;border-radius:999px;background:rgba(5,35,30,.88);color:#fff;font-size:.68rem;font-weight:800;opacity:0;transition:opacity .2s ease}.senpai-feature-image:hover>span,.senpai-feature-image:focus-visible>span{opacity:1}.senpai-feature-visual figcaption{padding:8px 3px 0;color:#42675c;font-size:.68rem;font-weight:800}
+  .senpai-mode-pills{display:flex;flex-wrap:wrap;gap:7px;margin-top:17px}.senpai-mode-pills span{padding:7px 10px;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--teal-dark);font-size:.72rem;font-weight:800}
+  .senpai-mode-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}.senpai-mode{padding:19px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(150deg,var(--surface),color-mix(in srgb,var(--surface) 88%,var(--teal) 12%))}.senpai-mode>span{font-size:.72rem;color:var(--teal-dark);font-weight:800;letter-spacing:.12em}.senpai-mode h3{margin:13px 0 7px;font-size:1.05rem}.senpai-mode p{font-size:.82rem;line-height:1.65;margin:0}
+  .senpai-flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;align-items:stretch}.senpai-flow-step{position:relative;display:flex;flex-direction:column;gap:12px;padding:19px;border-radius:16px;border:1px solid var(--line);background:var(--surface)}.senpai-flow-index{display:grid;place-items:center;width:34px;height:34px;border-radius:11px;background:var(--sp-green);color:#a7f0d4;font-size:.75rem;font-weight:800}.senpai-flow-step h3{font-size:1rem;margin:0 0 6px}.senpai-flow-step p{font-size:.79rem;line-height:1.62;margin:0}.senpai-flow-arrow{position:absolute;right:-14px;top:26px;z-index:2;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--paper);color:var(--teal-dark);font-weight:900}
+  .senpai-application-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}.senpai-application{padding:19px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}.senpai-application span{color:var(--teal-dark);font-size:.7rem;font-weight:800;letter-spacing:.12em}.senpai-application h3{margin:12px 0 7px;font-size:1rem}.senpai-application p{margin:0;font-size:.81rem;line-height:1.65}
+  .senpai-status{border:0;margin:0 0 20px;padding-bottom:30px}.senpai-status-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(270px,.85fr);gap:40px;padding:clamp(24px,4vw,42px);border-radius:24px;background:linear-gradient(130deg,#082a27,#104c40);color:#f6fbf8}.senpai-live-mark{display:inline-flex;align-items:center;gap:9px;color:#a9ebd2;font-size:.65rem;font-weight:800;letter-spacing:.14em}.senpai-status h2{margin:17px 0 14px;max-width:620px;font-size:clamp(2rem,3.8vw,3.1rem);color:#fff}.senpai-status p{max-width:660px;color:#d3e7dd;line-height:1.8}.senpai-status .senpai-built-line{margin-top:20px;color:#a9ebd2;font-weight:800}.senpai-status-links{display:flex;flex-direction:column;justify-content:center;align-items:stretch;gap:11px}.senpai-status-links .senpai-btn{width:100%}.senpai-private-link{display:flex;flex-direction:column;gap:5px;margin-top:8px;color:#c5eddb;font-size:.83rem;font-weight:800}.senpai-private-link span{font-size:.72rem;font-weight:500;color:rgba(231,245,237,.68)}
+  @media(max-width:1050px){.senpai-hero{grid-template-columns:1fr}.senpai-hero-copy{max-width:760px}.senpai-hero-screen{max-width:900px}.senpai-tech-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.senpai-mode-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.senpai-flow{grid-template-columns:repeat(3,minmax(0,1fr))}.senpai-flow-step:nth-child(3) .senpai-flow-arrow{display:none}.senpai-application-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+  @media(max-width:760px){.senpai-hero-wrap{padding-top:18px}.senpai-hero{padding:20px;border-radius:20px}.senpai-logo-panel{max-width:360px;padding:8px 12px}.senpai-hero h1{font-size:clamp(2.55rem,13vw,3.8rem)}.senpai-hero-actions{display:grid}.senpai-hero-actions .senpai-btn{width:100%}.senpai-metrics{grid-template-columns:repeat(2,1fr)}.senpai-metrics>div{border-bottom:1px solid var(--line)}.senpai-metrics>div:nth-child(2){border-right:0}.senpai-metrics>div:nth-child(n+3){border-bottom:0}.senpai-section{padding:55px 0}.senpai-build-heading,.senpai-two-col{grid-template-columns:1fr;gap:18px}.senpai-section-heading{display:block}.senpai-section-heading p{margin-top:12px}.senpai-skill-strip{gap:9px}.senpai-tech-grid{grid-template-columns:1fr}.senpai-groq-highlight{grid-template-columns:48px minmax(0,1fr);gap:13px;padding:17px}.senpai-groq-mark{width:46px;height:46px}.senpai-groq-pills{grid-column:1/-1;flex-direction:row;flex-wrap:wrap}.senpai-engineering-note{grid-template-columns:1fr;gap:15px}.senpai-demo-guide{margin-top:35px;padding:22px}.senpai-demo-guide-head{display:block}.senpai-btn-guide{margin-top:19px;width:100%}.senpai-demo-steps{grid-template-columns:1fr}.senpai-demo-step{padding:20px 0}.senpai-demo-tip{grid-template-columns:1fr;gap:7px}.senpai-capability-grid{grid-template-columns:1fr}.senpai-capability{min-height:0}.senpai-capability-wide{display:block}.senpai-capability-wide .senpai-capability-icon{margin-bottom:15px}.senpai-capability-wide .senpai-capability-number{position:absolute;top:18px;right:20px;margin:0}.senpai-capability-wide h3{margin:0 0 10px}.senpai-capability-wide p{margin:0 0 15px}.senpai-capability-wide>span{margin:0}.senpai-feature-row{grid-template-columns:1fr;gap:18px;padding:16px}.senpai-feature-row.is-reversed .senpai-feature-copy,.senpai-feature-row.is-reversed .senpai-feature-visual{order:initial}.senpai-feature-image img{max-height:unset}.senpai-mode-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.senpai-flow{grid-template-columns:1fr}.senpai-flow-step{flex-direction:row;align-items:flex-start}.senpai-flow-step>div:nth-child(2){flex:1}.senpai-flow-arrow{display:none}.senpai-application-grid{grid-template-columns:1fr 1fr}.senpai-status-grid{grid-template-columns:1fr;gap:20px;padding:22px}.senpai-repository{align-items:flex-start;flex-direction:column}}
+  @media(max-width:430px){.senpai-mode-grid,.senpai-application-grid{grid-template-columns:1fr}.senpai-metrics>div{padding:14px}.senpai-metrics strong{font-size:1rem}.senpai-skill-strip{font-size:.58rem}}
+</style>

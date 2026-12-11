@@ -1,0 +1,9 @@
+---
+import BaseLayout from '../../components/BaseLayout.astro';
+import achievements from '../../data/achievements.json';
+const visibleAchievements = import.meta.env.DEV ? achievements : achievements.filter((item) => item.status === 'published');
+---
+<BaseLayout title="Competitions & Achievements — Fardin A Rafi">
+  <section class="page-hero"><div class="container"><div class="eyebrow">Recognition & milestones</div><h1>Competitions, achievements and experiences beyond the classroom.</h1><p>A collection of awards, challenges, leadership experiences and milestones.</p></div></section>
+  <section class="section-sm"><div class="container"><div class="grid two-col">{visibleAchievements.map((item) => <article class="focus-card"><div class="focus-icon">✦</div><span class={`pill ${item.status === 'published' ? '' : 'status-draft'}`}>{item.status === 'published' ? 'Published' : 'Details to verify'}</span><h3 style="margin-top:12px">{item.title}</h3><strong>{item.result}</strong><p>{item.detail}</p></article>)}</div>{visibleAchievements.length === 0 && <div class="empty-state"><h3>Achievements will be added here.</h3><p>Only confirmed awards and participation records will be published.</p></div>}</div></section>
+</BaseLayout>

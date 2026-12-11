@@ -1,0 +1,1300 @@
+[
+  {
+    "slug": "nexcart",
+    "title": "NeXcart",
+    "category": "Product Design",
+    "categories": [
+      "Product Design"
+    ],
+    "description": "The smarter, space-saving airport luggage trolley.",
+    "cover": "/images/projects/nexcart/01-hero-overall-product.webp",
+    "featured": true,
+    "status": "draft",
+    "role": "Individual project",
+    "year": "2025",
+    "tags": [
+      "Airport mobility",
+      "Product concept",
+      "Foldable and stackable",
+      "Passenger experience",
+      "Fleet charging"
+    ],
+    "problem": "Traditional airport carts take up excessive airport floor and storage space. Passengers may struggle to access live flight and gate information, and waiting areas may have limited convenient phone-charging options. Travelling with children while managing suitcases and hand luggage can be difficult. For airport teams, collecting, storing and individually recharging large cart fleets takes staff time.",
+    "targetUsers": "Airport passengers, including solo travellers, families with children and frequent flyers. Airport operators responsible for trolley collection, distribution and maintenance. Airport management teams seeking better space use, an improved passenger experience and more efficient fleet operations.",
+    "solution": "NeXcart is a smart airport luggage trolley concept that combines a foldable and stackable luggage deck with a convertible basket. The basket is designed to work as an integrated toddler seat or a hand-luggage carrier. A handlebar touchscreen provides flight information and gate wayfinding, while built-in wireless charging and USB ports support passenger devices. The concept also proposes shared fleet charging through a docking station for connected folded carts.",
+    "features": [
+      "Foldable and stackable: the full-length luggage deck and convertible basket fold vertically for compact storage.",
+      "Dual-purpose basket: one collapsible basket works as an integrated toddler seat or a hand-luggage carrier.",
+      "Smart handlebar console: an operator-facing touchscreen provides flight information and gate wayfinding.",
+      "Device charging: built-in wireless charging and USB ports keep passengers' devices powered.",
+      "Shared fleet charging: connected folded carts charge simultaneously through a single docking station.",
+      "Passenger-friendly design: an ergonomic handle, braking system and lightweight aluminium construction aim to improve usability."
+    ],
+    "process": [
+      "The overall trolley concept and integrated product form are introduced in the main product render.",
+      "The handlebar console and charging interface are shown in detail.",
+      "The convertible basket folding mechanism is presented in three stages: deployed, being folded and folded against the mast.",
+      "The basket is shown in two proposed use modes: toddler seating and hand-luggage cargo carrying.",
+      "The folded-cart concept and stacking-space comparison are presented.",
+      "The shared fleet concept shows daisy-chain charging contacts, a mechanical coupler and a charging dock."
+    ],
+    "gallery": [
+      {
+        "src": "/images/projects/nexcart/02-smart-console-and-charging.webp",
+        "alt": "NeXcart smart handlebar console with touchscreen, phone cradle and charging interface",
+        "caption": "Smart console and charging interface, including the flight and gate information display, phone cradle and charging ports."
+      },
+      {
+        "src": "/images/projects/nexcart/03-collapsible-basket-folding-mechanism.webp",
+        "alt": "NeXcart convertible basket shown deployed, folding and folded against the mast",
+        "caption": "Convertible basket folding mechanism, shown as a three-stage sequence."
+      },
+      {
+        "src": "/images/projects/nexcart/04-dual-purpose-basket-modes.webp",
+        "alt": "NeXcart basket shown in toddler seating mode and hand-luggage cargo mode",
+        "caption": "Dual-purpose basket presented in toddler-seating mode and hand-luggage cargo mode."
+      },
+      {
+        "src": "/images/projects/nexcart/05-folded-cart-and-stacking-comparison.webp",
+        "alt": "NeXcart folded trolley and comparison of five folded carts with traditional airport carts",
+        "caption": "Folded trolley concept and stacking-space comparison."
+      },
+      {
+        "src": "/images/projects/nexcart/06-daisy-chain-charging-and-coupling.webp",
+        "alt": "NeXcart fleet charging concept with daisy-chain contacts, mechanical coupler and charging dock",
+        "caption": "Shared fleet charging concept with pass-through charging contacts, mechanical coupling and a dock station."
+      }
+    ],
+    "outcome": "",
+    "galleryLayout": "sequence",
+    "coverFit": "contain",
+    "overview": "NeXcart is a smart airport luggage trolley concept that brings together foldable and stackable storage, a convertible basket, passenger-facing information and device charging, and a shared fleet-charging concept.",
+    "myContribution": [
+      "Concept development",
+      "Research",
+      "Design",
+      "Mechanism selection",
+      "Feasibility analysis"
+    ]
+  },
+  {
+    "slug": "5-in-1-personal-care-propack",
+    "title": "ProPack 5-in-1",
+    "category": "Product Design",
+    "categories": [
+      "Product Design"
+    ],
+    "description": "A modular, all-in-one grooming concept developed for Studio X by Marico.",
+    "cover": "/images/projects/propack/01-propack-hero-product.webp",
+    "featured": true,
+    "status": "draft",
+    "role": "Project contributor — concept development & design",
+    "year": "2023",
+    "tags": [
+      "Marico Product Competition",
+      "Studio X",
+      "5-in-1",
+      "Product Design",
+      "Modular Personal Care"
+    ],
+    "problem": "The concept addresses the hassle of carrying multiple separate bottles, sprays and deodorant sticks; limited storage space in backpacks, gym lockers and shared hostel shelves; forgotten fragrance or deodorant essentials; and uneven product usage when one item in a standard combo pack runs out before the others.",
+    "targetUsers": "Students in hostels and dorms who need compact essentials for shared bathrooms; campers and adventurers who prioritize lightweight, space-saving gear; and travellers or all-in-one seekers who value streamlined convenience for flights, road trips and daily gym routines.",
+    "solution": "ProPack 5-in-1 is a modular, all-in-one grooming concept for Marico’s Studio X brand. Designed around young consumers’ preference for compact, multi-functional gear, it brings five daily essentials into one travel-ready bottle: a combined shower gel, shampoo and facewash chamber, a detachable pocket perfume, and an integrated deodorant balm.",
+    "features": [
+      "3-in-1 Body Gel Chamber: A 400mL reservoir combines shower gel, shampoo and facewash in a single formula, dispensed through a top flip-top pour cap.",
+      "Modular Pocket Perfume Compartment: A flush-fit recessed slot houses a detachable Studio X pocket perfume. It slides out for on-the-go use and can be replaced when empty.",
+      "Integrated Deo Balm & Thumbwheel: The flat-bottomed cap provides a stable standing base while housing a full-width anti-sweat deodorant bar, raised and lowered through an ergonomic side-mounted thumbwheel.",
+      "Ergonomic Side Grip: Contoured finger grooves along the bottle help provide a secure, slip-free hold in wet shower environments."
+    ],
+    "process": [],
+    "gallery": [
+      {
+        "src": "/images/projects/propack/02-dispenser-cap-and-detachable-perfume.webp",
+        "alt": "ProPack 5-in-1 upper dispenser cap and removable Studio X pocket perfume module",
+        "caption": "Dispenser cap and detachable pocket-perfume module. The recessed perfume compartment is designed to slide up and out for separate use."
+      },
+      {
+        "src": "/images/projects/propack/03-thumbwheel-deo-balm-and-base.webp",
+        "alt": "ProPack 5-in-1 side-mounted thumbwheel for the integrated deodorant balm and flat-bottom base",
+        "caption": "Side-mounted thumbwheel for raising and lowering the deodorant balm, integrated into a flat-bottomed base that supports upright storage."
+      },
+      {
+        "src": "/images/projects/propack/04-lifestyle-use.webp",
+        "alt": "ProPack 5-in-1 product shown in a hand with water-splash lifestyle setting",
+        "caption": "Lifestyle view of the ProPack 5-in-1 concept, highlighting its compact single-unit form."
+      }
+    ],
+    "outcome": "",
+    "projectContext": "Marico Product Competition — Studio X",
+    "overview": "Developed for Marico’s Studio X product competition, ProPack 5-in-1 explores how five daily personal-care essentials could be combined in one compact, travel-ready product. The concept uses a 400mL body-gel reservoir, a detachable pocket-perfume module and an integrated deodorant balm with a side-mounted thumbwheel.",
+    "myContributionIntro": "My work on this competition project included:",
+    "myContribution": [
+      "Concept building",
+      "Product design",
+      "Interviews",
+      "User surveys",
+      "Business use-case development",
+      "Market analysis"
+    ],
+    "galleryLayout": "sequence",
+    "coverFit": "contain"
+  },
+  {
+    "slug": "haj-e",
+    "title": "HAJ-E",
+    "category": "Product Design",
+    "categories": [
+      "Product Design",
+      "Digital Products"
+    ],
+    "description": "An off-grid wearable concept that helps members of a group find one another through local LoRa-based tracking, with simple direction and distance feedback when cellular connectivity is unavailable.",
+    "cover": "/images/projects/haje/haje-product-banner.webp",
+    "featured": false,
+    "status": "draft",
+    "role": "Product concept, wearable design and system architecture development",
+    "year": "",
+    "tags": [
+      "Product Design",
+      "Wearable Technology",
+      "LoRa Mesh",
+      "Off-grid Navigation",
+      "Digital Product"
+    ],
+    "problem": "In dense crowds or remote areas, cellular congestion, weak coverage or a lack of network access can interrupt the usual ways people contact one another. Map-heavy interfaces can also add cognitive load, particularly when users are stressed or unfamiliar with smartphones. When someone becomes separated, the group needs a simple way to understand direction and approximate distance.",
+    "targetUsers": "Primary users include pilgrims and travel groups, including older adults, non-technical users, Hajj and Umrah groups, Mahakumbh visitors and the agencies coordinating them. Secondary use cases include hikers, trekkers, disaster-response teams and industrial workers in tunnels or remote areas.",
+    "solution": "A wearable concept built around local group tracking rather than a dependency on internet or cellular data. GNSS and IMU sensing provide location and orientation inputs; a low-power LoRa radio supports peer-to-peer communication and a multi-hop relay concept; and the interface reduces the navigation cue to direction and distance, with group status and SOS functions.",
+    "features": [
+      "Off-grid group communication: Local group tracking and messaging are designed to work without an internet or cellular connection.",
+      "LoRa peer-to-peer mesh: A Sub-GHz radio link supports nearby device communication, with a multi-hop relay concept for group coverage.",
+      "Position and orientation inputs: GNSS and IMU sensing provide the location and motion data used by the navigation experience.",
+      "Glanceable navigation: Direction and distance cues reduce the need to interpret a complex map while moving through a crowd.",
+      "Group and emergency status: The interface concept includes group awareness, SOS and device or battery status.",
+      "Simple device pairing: NFC / BLE are identified as pairing options in the product concept."
+    ],
+    "process": [
+      "Define the disconnected-group navigation use case and the need for a low-cognitive-load wearable interaction.",
+      "Develop the wearable experience around a simple directional cue, distance feedback, group status and SOS.",
+      "Map the system architecture across GNSS and IMU sensing, on-device processing and LoRa peer-to-peer communication.",
+      "Demonstrate the core tracking interaction through a recorded proof-of-concept."
+    ],
+    "gallery": [],
+    "outcome": "The recorded proof-of-concept demonstrates user tracking with live distance and compass-heading feedback. This is a prototype demonstration, not proof of field-ready performance. Real-world range, multi-hop reliability in dense crowds, GNSS fallback accuracy, battery endurance, weather and impact resistance, and SOS performance still require validation.",
+    "coverAlt": "HAJ-E wearable concept render for off-grid group navigation and safety.",
+    "coverFit": "contain",
+    "presentation": "haje-product",
+    "overview": "HAJ-E is a wearable group-navigation and safety concept for Hajj and Umrah groups and other situations where mobile networks may be unreliable. The concept uses local positioning and low-power radio communication to help paired group members understand where others are and which direction to move.",
+    "hajeArchitectureSteps": [
+      {
+        "title": "Position sensing",
+        "body": "GNSS provides location input while the IMU contributes motion and orientation data for the wearable navigation experience."
+      },
+      {
+        "title": "On-device processing",
+        "body": "The architecture diagram identifies a Nordic nRF52840 as the edge-computing controller for processing sensing data and coordinating the device interaction."
+      },
+      {
+        "title": "LoRa communication",
+        "body": "A Semtech SX1262 Sub-GHz transceiver is shown as the low-power radio link for exchanging compact group-location messages."
+      },
+      {
+        "title": "Peer-to-peer relay",
+        "body": "The multi-hop mesh concept allows nearby devices to relay group information locally rather than depending on a cloud or cellular connection."
+      },
+      {
+        "title": "Glanceable user interface",
+        "body": "The wearable presents direction, distance, group awareness, SOS and device status so users can act without reading a detailed map."
+      }
+    ],
+    "demoVideo": "/videos/projects/haje-lora-prototype-demo.mp4",
+    "myContributionIntro": "The documented project scope covers product concept, wearable design and system architecture development.",
+    "myContribution": [
+      "Product concept and wearable experience development",
+      "System architecture development for sensing, edge processing and LoRa-based communication"
+    ]
+  },
+  {
+    "slug": "bremen-relock-pack",
+    "title": "Bremen Blue Blast — ReLock Packaging",
+    "category": "Product Design",
+    "categories": [
+      "Product Design",
+      "Brand & Product Launches"
+    ],
+    "description": "A professional team project documenting hard-pack packaging design, an inner ReLock foil concept and structural detailing for Bremen Blue Blast.",
+    "cover": "/images/projects/bremen/01-bremen-pack-comparison.webp",
+    "featured": true,
+    "status": "draft",
+    "role": "Team project — professional work",
+    "year": "2026",
+    "tags": [
+      "Packaging design",
+      "Inner ReLock foil",
+      "Structural packaging",
+      "Brand development",
+      "Professional work"
+    ],
+    "problem": "The supplied project brief identifies four packaging-related challenges: contents being exposed to air and moisture after opening; packs being crushed or damaged under pressure in pockets or bags; sharp corners creating discomfort when carried; and flat printed surfaces offering limited tactile differentiation.",
+    "targetUsers": "The original brief identifies adult consumers as the intended audience. This portfolio entry documents the packaging-design work and team contribution rather than promoting the tobacco product.",
+    "solution": "The Bremen Blue Blast 20-pack concept combines a resealable metallic inner liner, contoured pack corners and an embossed outer design. The supplied materials document the packaging concept and its intended structural features; no independent performance-testing results were provided.",
+    "features": [
+      "Inner ReLock foil: A resealable metallic inner liner designed to close after each use and limit exposure to air and moisture.",
+      "Rounded corners: Contoured vertical edges intended to distribute external pressure and help reduce corner crushing, bending and tearing.",
+      "Premium embossed design: Raised metallic typography and geometric detailing combined with matte and gloss surface finishes."
+    ],
+    "process": [
+      "The opening pack comparison presents two Bremen Blue Blast pack views and shows the inner foil structure.",
+      "The annotated packaging view identifies the inner ReLock foil, rounded corners and embossed outer design.",
+      "A supplied concept board documents the ReLock system as part of the packaging presentation.",
+      "The brand presentation board shows the Bremen identity and two pack-design variations."
+    ],
+    "gallery": [
+      {
+        "src": "/images/projects/bremen/02-relock-foil-rounded-corners-embossing.webp",
+        "alt": "Annotated Bremen Blue Blast packaging concept showing inner ReLock foil, rounded corners and embossed outer design",
+        "caption": "Annotated packaging details: inner ReLock foil, rounded corners and embossed surface treatment."
+      },
+      {
+        "src": "/images/projects/bremen/03-relock-concept-board.webp",
+        "alt": "Bremen Blue Blast ReLock concept presentation board from the supplied project materials",
+        "caption": "ReLock concept presentation board retained as part of the project documentation."
+      },
+      {
+        "src": "/images/projects/bremen/04-bremen-brand-packaging-board.webp",
+        "alt": "Bremen brand and packaging presentation board showing two pack designs",
+        "caption": "Brand and packaging presentation board showing the two Bremen pack-design variations."
+      }
+    ],
+    "outcome": "",
+    "galleryLayout": "sequence",
+    "coverFit": "contain",
+    "overview": "Bremen Blue Blast was a professional team project focused on hard-pack packaging design. The documented concept explores an inner resealable metallic liner, contoured corners and embossed surface detailing.",
+    "projectContext": "Professional work · Team project",
+    "myContributionIntro": "My contributions to the team project included:",
+    "myContribution": [
+      "Packaging design",
+      "Market survey",
+      "Brand development",
+      "User survey",
+      "Business use-case development",
+      "Marketing"
+    ]
+  },
+  {
+    "slug": "park-royal",
+    "title": "Park Royal",
+    "category": "Product Design",
+    "categories": [
+      "Product Design"
+    ],
+    "description": "Project overview to be added from your original materials.",
+    "cover": "/images/placeholders/park-royal.svg",
+    "featured": false,
+    "status": "draft",
+    "role": "To be confirmed",
+    "year": "",
+    "tags": [
+      "Product design"
+    ],
+    "problem": "Add documented pain points.",
+    "targetUsers": "Add target users.",
+    "solution": "Add the proposed solution.",
+    "features": [],
+    "process": [],
+    "gallery": [],
+    "outcome": "Add outcomes and evidence."
+  },
+  {
+    "slug": "jutech",
+    "title": "Jutech — Jutecil & Jutepen",
+    "category": "Product Design",
+    "categories": [
+      "Product Design"
+    ],
+    "description": "A stationery concept using high-pressure bonded jute fibres to create a wood-free pencil and a low-plastic ballpoint pen.",
+    "cover": "/images/projects/jutech/01-jutech-product-overview.webp",
+    "featured": true,
+    "status": "draft",
+    "role": "Individual project",
+    "year": "2021",
+    "tags": [
+      "Sustainable Product Design",
+      "Jute Composite",
+      "Stationery",
+      "Material Innovation",
+      "Jutecil",
+      "Jutepen"
+    ],
+    "problem": "The concept addresses plastic and wood waste from disposable plastic pen bodies and timber-based pencils. It also targets durability concerns with some eco-alternatives, including bending, peeling and moisture wear.",
+    "targetUsers": "Students and schools seeking practical stationery for eco-conscious campuses; offices, hotels and events looking for sustainable desk supplies and branded corporate giveaways; and eco-conscious consumers or zero-waste shops seeking durable, plastic-free writing tools for daily use.",
+    "solution": "Jutech proposes biodegradable stationery made from high-pressure bonded jute fibres: Jutecil, a wood-free pencil, and Jutepen, a low-plastic ballpoint pen. The compressed jute-fibre composite forms a rigid, lightweight barrel with a natural textured grip.",
+    "features": [
+      "Pressure-bonded jute composite: Strongly compressed jute fibres form a rigid, lightweight, splinter-free barrel with a natural textured grip.",
+      "Jutecil wood-free pencil: A standard graphite core sits inside an easily sharpenable jute-composite body, with zero wood used in the pencil body.",
+      "Jutepen low-plastic ballpoint pen: A slim jute-composite barrel is paired with a smooth pinpoint ink refill and a clear protective clip cap."
+    ],
+    "process": [],
+    "gallery": [
+      {
+        "src": "/images/projects/jutech/02-jutecil-and-jutepen-design-details.webp",
+        "alt": "Jutech design overview comparing Jutecil wood-free pencil and Jutepen low-plastic ballpoint pen, with jute composite material callouts",
+        "caption": "Jutecil and Jutepen compared side by side, with the jute-composite body and the two stationery formats identified."
+      },
+      {
+        "src": "/images/projects/jutech/03-jutech-editorial-product-view.webp",
+        "alt": "Editorial product view of Jutecil and Jutepen jute-composite stationery on a geometric surface",
+        "caption": "Editorial product view showing the natural-textured jute-composite barrels and the transparent protective clip cap."
+      }
+    ],
+    "outcome": "",
+    "projectContext": "Hult Prize Competition",
+    "overview": "Jutech explores biodegradable stationery made from high-pressure bonded jute fibres. The concept includes Jutecil, a wood-free pencil with a standard graphite core, and Jutepen, a low-plastic ballpoint pen with a clear protective clip cap.",
+    "galleryLayout": "sequence",
+    "coverFit": "contain",
+    "myContributionIntro": "My individual contributions to the Jutech concept included:",
+    "myContribution": [
+      "Prototyping",
+      "Feasibility analysis",
+      "Business case study",
+      "Factory visit",
+      "Mechanical property refinement"
+    ]
+  },
+  {
+    "slug": "wegro-x-sheba",
+    "title": "WeGro × ShebaPay",
+    "category": "Business Solution Design",
+    "categories": [
+      "Business Solution Design"
+    ],
+    "description": "A proposed fintech integration to digitise WeGro field-officer cash deposits, automate transfers through ShebaPay and reconcile collections against WeGro's Ogro app and ERP records.",
+    "cover": "/images/projects/wegro/01-wegro-field-cash-collection-cover.webp",
+    "featured": true,
+    "status": "draft",
+    "role": "Business solution design",
+    "year": "2025",
+    "tags": [
+      "Business Solution Design",
+      "FinTech Integration",
+      "Field Officer Payments",
+      "AutoPay",
+      "Virtual Accounts",
+      "Automated Reconciliation"
+    ],
+    "problem": "The existing collection journey relies on Field Officers collecting cash from farmers and depositing it through multiple banking channels. The proposal identifies fragmented multi-bank settlements without a centralised portal, T+1 reconciliation timelines, manual matching between bank deposits and Ogro breakdowns, and fraud or misreporting risks linked to cash handling and Field Officer turnover. It also notes that another app could add friction for Field Officers with limited app familiarity.",
+    "targetUsers": "Field Officers collecting farmer payments; WeGro's finance, accounts and operations teams responsible for payment verification and reconciliation; and the ShebaPay and banking partners supporting the proposed collection and transfer flow.",
+    "solution": "The proposal gives each Field Officer a ShebaPay wallet tagged to a zone and links the officer to a branch virtual account configured for WeGro. After cash collection, the officer recharges the wallet through Sheba-affiliated bank counters. AutoPay is proposed to sweep funds to WeGro's main wallet at a configured 10–30 minute interval. A ShebaPay dashboard connects with WeGro's ERP through APIs and cross-checks cash-in data against Ogro breakdowns to support automated money-receipt generation and reconciliation.",
+    "features": [
+      "Zone-tagged Field Officer wallets: Each Field Officer receives a ShebaPay wallet associated with their operating zone.",
+      "Bank-counter cash-in: After collecting farmer payments, Field Officers recharge their wallet through Sheba-affiliated bank counters.",
+      "AutoPay transfers: The proposal specifies scheduled transfers from Field Officer wallets to WeGro's main wallet at a configured 10–30 minute interval.",
+      "Reusable virtual accounts: Each Field Officer is tagged to a branch virtual account configured for WeGro; the account can be reassigned when an officer leaves.",
+      "Ogro and ERP reconciliation: API integration links the ShebaPay dashboard with WeGro's ERP and cross-checks cash-in data against Ogro payment breakdowns for automated money-receipt generation.",
+      "Locked wallet flow and dashboard visibility: The proposed wallet is restricted to transfers to WeGro, while the dashboard provides field-wise transaction visibility, money-receipt status and filters."
+    ],
+    "process": [],
+    "gallery": [],
+    "outcome": "Add supported value and outcomes.",
+    "coverLayout": "wide",
+    "coverAlt": "WeGro field cash collection and ShebaPay integration proposal cover.",
+    "projectContext": "Professional solution proposal · Field-officer payment collection and reconciliation",
+    "companyName": "WeGro",
+    "companyLogo": "/images/projects/wegro/wegro-logo.webp",
+    "companyContext": "WeGro operates a nationwide agro-supply chain. Field Officers (FOs) collect daily payments from farmers, deposit the funds through banking channels and enter payment breakdowns in WeGro's Ogro app.",
+    "workType": "Business solution design",
+    "overview": "Sheba Platform Limited's proposal describes a ShebaPay integration to digitise Field Officer payment deposits and automate reconciliation for WeGro. The proposed framework combines zone-tagged wallets, branch virtual-account tagging, AutoPay transfers, a transaction dashboard and API-based integration with WeGro's ERP and Ogro payment breakdowns.",
+    "impactHeading": "A more traceable field-payment operation",
+    "impactIntro": "The proposed design connects collection, transfer and reconciliation activities that previously relied on separate banking channels and manual account matching.",
+    "architectureKicker": "01 / Current and proposed workflow",
+    "architectureHeading": "From field cash collection to automated reconciliation",
+    "architectureLayout": "gallery",
+    "architectureIntro": "The supplied visuals show the existing field collection process, the proposed ShebaPay and AutoPay framework, and the phased ecosystem rollout.",
+    "architectureVisuals": [
+      {
+        "src": "/images/projects/wegro/02-current-field-collection-process.webp",
+        "alt": "Current WeGro field payment collection and deposit process.",
+        "label": "CURRENT PROCESS",
+        "title": "Field cash collection and reconciliation",
+        "caption": "Field Officers collect farmer payments, deposit funds through banking channels and enter breakdowns in Ogro. Multiple bank settlements and manual matching create reconciliation delays."
+      },
+      {
+        "src": "/images/projects/wegro/03-proposed-shebapay-solution.webp",
+        "alt": "Proposed ShebaPay solution for WeGro showing Field Officer wallets, virtual-account tagging, AutoPay and ERP reconciliation.",
+        "label": "PROPOSED SOLUTION",
+        "title": "ShebaPay and AutoPay framework",
+        "caption": "Zone-tagged wallets, reusable virtual accounts, scheduled AutoPay transfers and an ERP-linked dashboard create a connected deposit and reconciliation workflow."
+      },
+      {
+        "src": "/images/projects/wegro/04-shebapay-ecosystem-rollout.webp",
+        "alt": "ShebaPay ecosystem and phased implementation concept for the WeGro integration.",
+        "label": "IMPLEMENTATION ROADMAP",
+        "title": "Phased ecosystem rollout",
+        "caption": "The proposal outlines a selected-zone proof of concept, nationwide rollout with a customised dashboard, and a later SDK integration in the Ogro app."
+      }
+    ],
+    "solutionHeading": "A connected field-payment and reconciliation workflow",
+    "businessImpactHeading": "Designed operational value",
+    "businessImpactIntro": "The benefits below are described in the proposal as intended outcomes of the proposed workflow, not as independently measured post-implementation results.",
+    "businessImpact": [
+      {
+        "title": "Less manual reconciliation",
+        "text": "API-linked cash-in data and Ogro breakdowns are designed to support automatic matching and money-receipt generation instead of repeated manual ledger checks."
+      },
+      {
+        "title": "Faster visibility of collections",
+        "text": "The dashboard is designed to provide field-wise transaction views, money-receipt status and filters across the collection process."
+      },
+      {
+        "title": "More continuity when Field Officers change",
+        "text": "Branch virtual accounts can be reassigned to incoming Field Officers, reducing the need to create a new account structure whenever staffing changes."
+      },
+      {
+        "title": "More controlled transfer flow",
+        "text": "The proposed locked-wallet setup restricts transfers to WeGro's main wallet, supporting a more traceable payment path."
+      }
+    ],
+    "rolloutHeading": "A phased implementation plan",
+    "rolloutIntro": "The proposal groups the work into three stages, moving from a selected-zone proof of concept to nationwide rollout and deeper app integration.",
+    "rolloutPhases": [
+      {
+        "phase": "POC 1",
+        "timing": "Weeks 1–6",
+        "title": "Selected-zone proof of concept",
+        "description": "Complete eKYC, create ShebaPay wallets and configure AutoPay in a selected operating zone."
+      },
+      {
+        "phase": "POC 2",
+        "timing": "Weeks 7–22",
+        "title": "Nationwide rollout",
+        "description": "Expand the framework nationally and introduce a customised dashboard for operational monitoring."
+      },
+      {
+        "phase": "POC 3",
+        "timing": "Weeks 23–30",
+        "title": "Ogro app and gateway integration",
+        "description": "Integrate the ShebaPay SDK into the Ogro app and extend the solution toward the investor payment gateway."
+      }
+    ],
+    "evidenceNote": "This case study describes a proposed solution from the supplied commercial proposal dated 2025. The source describes intended capabilities and rollout phases; it does not provide independently verified post-implementation KPIs. The 10–30 minute AutoPay interval is a proposed configuration. Confirm permission before publishing client or partner diagrams."
+  },
+  {
+    "slug": "pharma-fintech-pulsetech",
+    "title": "PulseTech — FinTech Payment & Settlement Design",
+    "category": "Business Solution Design",
+    "categories": [
+      "Business Solution Design"
+    ],
+    "description": "Professional solution design for a digital pharmacy distribution platform, connecting payment collection, gateway orchestration and automated settlement.",
+    "cover": "/images/projects/pulsetech/01-powering-pharmacy-payouts-cover.webp",
+    "featured": false,
+    "status": "draft",
+    "role": "Professional solution design",
+    "year": "2025",
+    "tags": [
+      "FinTech",
+      "B2B Payments",
+      "Payment Gateway",
+      "Settlement Automation",
+      "Pharma Distribution"
+    ],
+    "problem": "The existing order-to-cash process relied on payments collected from pharmacies by Sales Representatives (SRs) and REDX couriers. Manual cash handling created settlement delays and T+1 reconciliation bottlenecks. Routing field cash through MYCash also carried a fixed 0.2% transaction charge and required manual ledger matching. Delayed fund clearing created liquidity and credit friction across the pharmaceutical supply chain.",
+    "targetUsers": "Retail pharmacies placing orders through MedBox; PulseTech finance and operations teams; Sales Representatives involved in pharmacy relationships; and delivery partners involved in order fulfilment and collection.",
+    "solution": "The proposed design integrates ShebaPay as a unified B2B payment gateway and automated settlement engine within PulseTech’s order-to-cash workflow. It enables direct digital payments and interoperable mobile financial service rails—including Rocket and Nagad—into virtual accounts. The settlement design supports instant / T+1 ERP settlement, real-time webhooks, automated reconciliation and negotiable merchant discount rates (MDR).",
+    "features": [
+      "Embedded ShebaPay gateway: A unified payment gateway and automated settlement engine integrated into the pharmacy order-to-cash workflow.",
+      "Multi-channel digital collection: Direct payments and interoperable Rocket and Nagad MFS rails connected to virtual accounts.",
+      "Automated settlement: Instant / T+1 ERP settlement supported by real-time webhooks and automated reconciliation.",
+      "Negotiable merchant pricing: A negotiable merchant discount rate (MDR) replaces the fixed 0.2% legacy MYCash charge in the proposed design.",
+      "Reduced physical cash handling: The redesigned flow removes the need for field representatives and couriers to hold collected cash."
+    ],
+    "process": [],
+    "outcome": "",
+    "coverFit": "contain",
+    "projectContext": "Professional work · PulseTech Ltd. (MedBox)",
+    "companyLogo": "/images/projects/pulsetech/pulsetech-company-logo.webp",
+    "overview": "PulseTech Ltd. (MedBox) is a Bangladeshi health-tech enterprise operating a B2B/B2C digital healthcare and pharmaceutical distribution ecosystem. It connects retail pharmacies directly with medicine manufacturers and distributors for inventory procurement and last-mile fulfilment.",
+    "galleryLayout": "sequence",
+    "companyContext": "PulseTech Ltd. operates MedBox, a digital healthcare and pharmaceutical distribution ecosystem serving retail pharmacies and connecting them with medicine manufacturers and distributors.",
+    "existingFlowSummary": "Pharmacy payments were collected by Sales Representatives and REDX couriers. Funds moved through manual handoffs and legacy MYCash processing, creating delayed account settlement, T+1 reconciliation and a fixed 0.2% charge.",
+    "proposedFlowSummary": "The redesigned process introduces direct digital payment through ShebaPay, with Rocket and Nagad as interoperable collection rails. Funds are routed through virtual accounts and settled through an automated instant / T+1 process.",
+    "impactVisuals": [
+      {
+        "src": "/images/projects/pulsetech/02-pharmacy-wallet-value-proposition.webp",
+        "alt": "PulseTech pharmacy proposition visual showing cashback, supplier credit financing, a wallet-linked debit card, zero cash-out charge and no bank account requirement.",
+        "title": "For pharmacies",
+        "caption": "The pharmacy-facing concept visual presents cashback per transaction, supplier credit financing, a debit card linked to the wallet, zero cash-out charge and no bank account requirement."
+      },
+      {
+        "src": "/images/projects/pulsetech/03-pulsetech-operating-value-proposition.webp",
+        "alt": "PulseTech operating proposition visual showing multi-channel collection, instant or T+1 settlement, a real-time dashboard and auto-reconciliation.",
+        "title": "For PulseTech",
+        "caption": "The PulseTech operating concept visual highlights multi-channel collection, instant / T+1 settlement, a real-time dashboard and auto-reconciliation."
+      }
+    ],
+    "architectureVisuals": [
+      {
+        "src": "/images/projects/pulsetech/04-current-to-proposed-payment-architecture.webp",
+        "alt": "Side-by-side comparison of the existing cash-transfer process and proposed integrated FinTech settlement process for PulseTech.",
+        "title": "Architecture transformation",
+        "caption": "The overall architecture comparison shows the transition from fragmented cash collection and delayed reconciliation to integrated digital collection and settlement."
+      },
+      {
+        "src": "/images/projects/pulsetech/05-existing-cash-settlement-process.webp",
+        "alt": "Existing PulseTech MedBox pharmacy order, sales representative, MYCash and REDX cash collection and account settlement flow.",
+        "title": "Existing operating flow",
+        "caption": "The existing flow depended on Sales Representatives, MYCash, REDX and manual account settlement, with a fixed 0.2% charge and T+1 reconciliation."
+      },
+      {
+        "src": "/images/projects/pulsetech/06-proposed-fintech-settlement-process.webp",
+        "alt": "Proposed PulseTech payment process with direct payment, Rocket, Nagad, ShebaPay, virtual accounts and instant or T+1 settlement.",
+        "title": "Proposed settlement flow",
+        "caption": "The proposed process places ShebaPay at the centre of the payment flow, with direct payment, Rocket and Nagad collection and instant / T+1 settlement."
+      }
+    ],
+    "businessImpact": [
+      {
+        "title": "Faster working-capital availability",
+        "text": "The design targets faster cash-to-bank settlement, moving from delayed multi-party handoffs to instant / T+1 clearing."
+      },
+      {
+        "title": "Lower transaction and operational overhead",
+        "text": "The proposal replaces the fixed 0.2% legacy MFS charge with negotiable transaction pricing and reduces manual finance reconciliation work."
+      },
+      {
+        "title": "A more traceable collection flow",
+        "text": "The redesigned process removes physical cash custody from field agents and couriers, creating an auditable digital trail for each order."
+      }
+    ],
+    "companyName": "PulseTech Ltd. (MedBox)",
+    "workType": "Business solution design",
+    "impactHeading": "Solution concepts for both sides of the ecosystem",
+    "impactIntro": "Supporting solution visuals showing the pharmacy-facing proposition and the operational capabilities designed for PulseTech.",
+    "architectureHeading": "From cash-led collection to integrated settlement",
+    "architectureIntro": "The design reworks the payment and settlement layer of MedBox’s pharmacy order-to-cash workflow.",
+    "solutionHeading": "FinTech orchestration within the order-to-cash flow",
+    "businessImpactHeading": "Designed operational impact",
+    "businessImpactIntro": "The solution design sets out intended benefits for the pharmacy distribution and settlement process.",
+    "evidenceNote": "These are intended operational benefits described in the solution design. The supplied material does not include measured post-implementation results.",
+    "footerHeading": "Payment design for a connected pharmacy ecosystem.",
+    "coverAlt": "Powering Pharmacy Payouts — PulseTech professional solution design cover visual"
+  },
+  {
+    "slug": "team-kiloflight",
+    "title": "KiloFlight — Formula Student Racing Car",
+    "category": "Projects & Collaborations",
+    "categories": [
+      "Projects & Collaborations"
+    ],
+    "description": "A KUET Formula Student team project combining hands-on vehicle manufacturing, jute-composite bodywork and business-team preparation for the FS21 static challenge. Later generations of the team progressed to IMechE Formula Student UK 2022 and Formula SAE Japan 2023.",
+    "cover": "/images/projects/kiloflight/01-kiloflight-team-formula-sae-japan-2023.webp",
+    "coverFit": "cover",
+    "coverAlt": "KiloFlight Formula Student team standing behind their racing car at Formula SAE Japan 2023.",
+    "featured": false,
+    "status": "draft",
+    "presentation": "team-project",
+    "role": "Business Team & Manufacturing Team",
+    "year": "2021–2023",
+    "projectContext": "KUET Formula Student Team · FS21 static challenge · Team progression to international Formula Student events",
+    "tags": [
+      "Formula Student",
+      "Team Engineering",
+      "Vehicle Manufacturing",
+      "Jute Composite",
+      "Business & Finance",
+      "International Competition"
+    ],
+    "overview": "KiloFlight was a student Formula Student racing-car project at Khulna University of Engineering & Technology (KUET). The work brought together the practical demands of building a competition vehicle and the business preparation needed to present and justify the team's work. My involvement crossed two areas: the Business Team and the Manufacturing Team. This meant contributing both to the team's FS21 static-challenge preparation and to hands-on vehicle manufacturing.",
+    "projectStory": "Formula Student is a team-based engineering environment where a vehicle programme depends on more than the car alone. Alongside design and fabrication, teams need to explain their engineering decisions, communicate a coherent project story and prepare the business and financial material required for static events. KiloFlight gave me the opportunity to work across those connected dimensions.",
+    "contributions": [
+      {
+        "title": "Business Team — static challenge preparation",
+        "text": "Helped design the presentation format for the FS21 static challenge, developing a clear structure for communicating the team's project. I also worked on the supporting case study and financial analysis used in the static-event material."
+      },
+      {
+        "title": "Manufacturing Team — hands-on vehicle build",
+        "text": "Contributed to manufacturing activities and the production of vehicle body parts. The build incorporated jute-composite bodywork as a sustainability-oriented material choice."
+      }
+    ],
+    "buildDetails": [
+      {
+        "title": "Vehicle manufacturing",
+        "text": "The project involved practical workshop work alongside the wider engineering effort to prepare the Formula Student car. The photographs document the vehicle and hands-on fabrication activities that supported the build."
+      },
+      {
+        "title": "Jute-composite bodywork",
+        "text": "Jute composite was used for the car's bodywork as a sustainability-focused material decision. It brought material selection into the project alongside manufacturability and the presentation of the team's engineering approach. No measured weight or lifecycle comparison was provided, so the sustainability benefit is described as the design intent rather than a quantified result."
+      },
+      {
+        "title": "Business and financial preparation",
+        "text": "The Business Team work translated the technical project into a structured presentation, case-study narrative and financial analysis for the FS21 static challenge."
+      }
+    ],
+    "milestones": [
+      {
+        "year": "2021",
+        "title": "FS21 static challenge",
+        "text": "My contribution included presentation-format development, case-study preparation and financial analysis through the Business Team, alongside manufacturing work on the vehicle."
+      },
+      {
+        "year": "2022",
+        "title": "IMechE Formula Student UK",
+        "text": "A subsequent generation of the KiloFlight team went on to participate in IMechE Formula Student UK, continuing the team's competition journey."
+      },
+      {
+        "year": "2023",
+        "title": "Formula SAE Japan",
+        "text": "The team's next generation also progressed to Formula SAE Japan 2023. The team photograph in this project records that later international milestone."
+      }
+    ],
+    "galleryLayout": "sequence",
+    "gallery": [
+      {
+        "src": "/images/projects/kiloflight/01-kiloflight-team-formula-sae-japan-2023.webp",
+        "alt": "KiloFlight team members with their Formula Student racing car at Formula SAE Japan 2023.",
+        "caption": "KiloFlight team and car at Formula SAE Japan 2023 — a later milestone in the team's international competition journey."
+      },
+      {
+        "src": "/images/projects/kiloflight/02-kiloflight-race-car-front-view.webp",
+        "alt": "Front view of the KiloFlight Formula Student racing car, showing the nose, front wing and four-wheel layout.",
+        "caption": "The KiloFlight Formula Student car. The front view highlights the vehicle bodywork and overall competition-car layout."
+      },
+      {
+        "src": "/images/projects/kiloflight/03-workshop-metal-fabrication.webp",
+        "alt": "Hands-on workshop fabrication with a power grinder cutting a metal part and producing sparks.",
+        "caption": "Hands-on manufacturing during the build — workshop fabrication was part of the team's practical work."
+      },
+      {
+        "src": "/images/projects/kiloflight/04-team-members-fabrication-work.webp",
+        "alt": "Two KiloFlight team members collaborating on a fabrication task in the workshop.",
+        "caption": "Team members working together on a fabrication task, reflecting the collaborative nature of the vehicle build."
+      }
+    ],
+    "outcome": "KiloFlight brought together two sides of a Formula Student programme: making the vehicle and building the business and financial story around it. My experience across the Business and Manufacturing Teams gave me practical exposure to workshop production, jute-composite bodywork, presentation development, case-study preparation and financial analysis. The team's subsequent generations carried the project forward to IMechE Formula Student UK 2022 and Formula SAE Japan 2023.",
+    "evidenceNote": "The supplied photographs document the car, workshop activity and the team's later Formula SAE Japan 2023 milestone. No competition ranking, award, lap-time result or quantified manufacturing/sustainability metric has been supplied, so none is claimed here."
+  },
+  {
+    "slug": "nasa-space-apps",
+    "title": "NASA Space Apps Challenge 2022 — Outfitting a Mars Habitat",
+    "category": "Projects & Collaborations",
+    "categories": [
+      "Projects & Collaborations"
+    ],
+    "description": "A team concept for outfitting a Mars habitat with the UMIS-38 modular system: six standardized printable primitives designed to form 12+ reusable assets across habitat furniture, EVA tools and rover operations.",
+    "cover": "/images/projects/nasa-space-apps/01-nasa-space-apps-team-photo.webp",
+    "coverFit": "contain",
+    "featured": false,
+    "status": "draft",
+    "role": "Team project",
+    "year": "2022",
+    "projectContext": "NASA Space Apps Challenge Bangladesh 2022 · UMIS-38 Modular System",
+    "tags": [
+      "NASA Space Apps Challenge",
+      "Mars Habitat",
+      "Modular Design",
+      "Additive Manufacturing",
+      "Mechanical Systems"
+    ],
+    "overview": "The challenge considered a one-year Mars mission in which newly arrived astronauts must outfit a bare, pre-constructed habitat using only constrained in-situ 3D-printing resources. Our team concept, the 6-to-12 Tri-Domain Polymorphic Kit (UMIS-38), uses six standardized modular primitives and a common mechanical interface to create more than twelve reconfigurable assets. The same components are intended to serve habitat living and workspaces, sanitation, EVA field tools and a four-wheel utility rover.",
+    "problem": "Newly arrived astronauts on a one-year Mars mission occupy a bare, pre-constructed habitat and must produce the tools, furniture and operational equipment needed to live and work. The scenario provides three in-situ printers with different constraints: a small regolith-metal printer with a 150 × 100 × 100 mm build volume and scarce feedstock; a CO₂-derived polymer printer with a 310 × 130 × 140 mm build volume and abundant feedstock; and a coarse-resolution exterior concrete printer with approximately 25 mm resolution, constrained by a 2 m × 2 m × 2 m airlock. The design challenge is to work within the printers’ material availability, build-volume, tolerance and transport limits while avoiding a separate printed part for every use.",
+    "targetUsers": "The primary users are astronauts who need to outfit, operate and maintain a Mars surface habitat during a long-duration mission. The design also considers crew members performing lab work, sanitation, EVA field operations and rover-based exploration, all within strict printing, material and airlock constraints.",
+    "solution": "UMIS-38 is a Lego-inspired 6-to-12 Tri-Domain Polymorphic Kit built around a unified 50 mm self-clearing dovetail-and-spline interface. Instead of printing single-purpose objects, the crew fabricates six standardized primitives that connect without tools and can be reconfigured into 12+ assets across three domains: habitat furniture and sanitation, EVA field tools, and a four-wheel utility rover. Scarce sintered metal is reserved for high-stress joints, bearings and valve elements (under 3% of system mass), while compliant polymer crush-rib collars bridge rough print tolerances from the coarse concrete printer.",
+    "features": [
+      "01 — Regolith Concrete Anchor Plinth: A printed foundation block that anchors modular furniture and structural assemblies.",
+      "02 — Compliant Polymer Radial Hub & Tolerance Collar: A compliant interface with crush ribs that absorbs dimensional variation and bridges coarse concrete-print tolerances.",
+      "03 — TPMS Gyroid-Infill Structural Beam: A lightweight modular beam used as a repeatable structural member across habitat and field assemblies.",
+      "04 — Dual-Sided Deck & Grouser Tile: A reversible polymer tile with a smooth tabletop face and a high-traction ribbed face for different deployment modes.",
+      "05 — Sintered Metal Shear Cam-Lock & Indexed Hinge: A compact high-strength joint for tool-free locking and indexed reconfiguration, including a 90° cam-lock action.",
+      "06 — Universal Metal Chuck, Axle & Quarter-Turn Valve Core: A shared metal interface for rover axles, field-tool attachments and valve connections."
+    ],
+    "process": [
+      "Translate the mission scenario into a printer-and-material allocation strategy: use abundant CO₂-derived polymer for repeatable structural and interface parts, reserve scarce sintered metal for highly loaded joints and functional cores, and account for the concrete printer’s coarse resolution and the 2 m airlock constraint.",
+      "Standardize the six primitives around a common 50 mm self-clearing dovetail-and-spline interface. Develop the connection details through interlock geometry, cam-lock kinematics, tolerance bridging and chuck/valve mating.",
+      "Configure the primitives into multiple mission assets: a lab workstation that converts into a sleep cot, a sealed dry-composting sanitation unit, EVA geological tools and a four-wheel utility rover.",
+      "Design for disassembly, reconfiguration and reuse. The same beams, hubs, deck tiles and connectors can be recovered from one configuration and assembled into another as mission needs change."
+    ],
+    "galleryLayout": "sequence",
+    "gallery": [
+      {
+        "src": "/images/projects/nasa-space-apps/02-mars-habitat-integration-and-material-flow.webp",
+        "alt": "UMIS-38 Mars habitat integration drawing showing the habitat zones, modular components and print-to-deployment material flow.",
+        "caption": "Habitat integration and print-to-deployment workflow. The cutaway organizes living quarters, lab and workspace, airlock, sanitation and rover/field operations around the modular kit."
+      },
+      {
+        "src": "/images/projects/nasa-space-apps/03-six-core-printable-primitives.webp",
+        "alt": "Engineering sheet documenting the six UMIS-38 standardized printable primitives and their dimensions.",
+        "caption": "Six core printable primitives: anchor plinth, compliant adapter collar, gyroid structural beam, dual-sided deck tile, shear cam-lock and universal chuck/valve core."
+      },
+      {
+        "src": "/images/projects/nasa-space-apps/04-interface-kinematics-and-transformation-workflow.webp",
+        "alt": "Connection kinematics, dovetail interlock, cam-lock action, tolerance bridge, chuck and valve mating, and rover-to-workstation transformation sequence.",
+        "caption": "Interface kinematics and transformation sequence. The sheet documents the dovetail interlock, 90° cam-lock, tolerance bridge and the conversion of a rover assembly into a lab workstation."
+      },
+      {
+        "src": "/images/projects/nasa-space-apps/05-multi-domain-reconfigurable-assemblies.webp",
+        "alt": "UMIS-38 multi-domain reconfigurable assemblies including a four-wheel rover, lab workstation, bed/cot, geological tool and sanitation unit.",
+        "caption": "Multi-domain reconfigurable assemblies. Shared primitives are reused across rover mobility, habitat furniture, field tools and sanitation equipment."
+      }
+    ],
+    "outcome": "The design intent is to reduce total printed mass, feedstock demand and printer runtime by giving each printed component more than one role. Its modular interface and tolerance-bridging strategy are intended to support reconfiguration and component reuse in a constrained 0.38 g environment. The supplied materials document the concept, engineering interfaces and assembly logic; no prototype test results or measured mass/time savings were provided."
+  },
+  {
+    "slug": "markit",
+    "title": "markIT",
+    "category": "Digital Products",
+    "categories": [
+      "Digital Products"
+    ],
+    "description": "A connected web and Android platform for FMCG campaign management, field-force coordination and in-store execution across distributed teams.",
+    "cover": "/images/projects/markit/00-markit-laptop-banner.webp",
+    "featured": false,
+    "status": "draft",
+    "role": "Digital product case study",
+    "year": "",
+    "tags": [
+      "Digital Product",
+      "FMCG Operations",
+      "Field Force Management",
+      "Campaign Management",
+      "Web Dashboard",
+      "Android App"
+    ],
+    "problem": "Add the user problem.",
+    "targetUsers": "Add intended users.",
+    "solution": "Add the product solution.",
+    "features": [],
+    "process": [],
+    "gallery": [],
+    "outcome": "Add product status and outcomes.",
+    "coverAlt": "markIT web management platform displayed on a laptop.",
+    "coverFit": "contain",
+    "presentation": "markit-platform"
+  },
+  {
+    "slug": "senpai",
+    "title": "senpAI",
+    "category": "Digital Products",
+    "categories": [
+      "Digital Products"
+    ],
+    "description": "An AI-powered workplace intelligence and personalised learning platform that turns everyday interactions with generative AI into opportunities for professional development.",
+    "cover": "/images/projects/senpai/senpai-cover.webp",
+    "featured": true,
+    "status": "published",
+    "role": "Independent builder — product concept, architecture, full-stack implementation, AI integration and deployment",
+    "year": "2026",
+    "tags": [
+      "Workplace Intelligence",
+      "AI-powered Learning",
+      "Next.js",
+      "Supabase",
+      "Groq",
+      "Product Development"
+    ],
+    "problem": "Generative AI has changed how people work, but most AI tools focus on delivering answers rather than developing the person asking the questions. For junior employees entering a company, learning often depends on informal guidance, manager availability and access to experienced colleagues. Valuable problem-solving experiences and practical knowledge can be lost between individual tasks and conversations.",
+    "targetUsers": "Early-career professionals and junior employees who want to grow through their everyday AI-assisted work; experienced colleagues and organisations interested in preserving and sharing practical workplace knowledge.",
+    "solution": "senpAI connects work and learning through a persistent AI-assisted workspace, on-demand analysis of selected work conversations, and personalised learning activities. The Experience Library extends this concept by capturing practical experiences and reusable knowledge.",
+    "features": [
+      "Work Chat: A persistent AI-assisted workspace where users can work through professional tasks, ask questions, explore ideas and develop solutions. Conversations are saved and can be revisited.",
+      "Work Intelligence: An on-demand intelligence layer that analyses selected work conversations to identify evidence-backed learning signals, recurring approaches and potential skill-development opportunities.",
+      "Evolving learning profile: Accumulated observations across analysed conversations contribute to a reflective learning profile. It is intended for development, not employee performance scoring.",
+      "Learning Lab: Turns identified learning opportunities into personalised learning activities through Observe, Coach, Practice, Challenge and Reflection modes.",
+      "Experience Library: Captures practical workplace situations, actions and lessons so relevant experience can inform future learning scenarios."
+    ],
+    "process": [
+      "A user works through a professional task in the persistent Work Chat workspace.",
+      "The user selects a conversation and requests Work Intelligence analysis.",
+      "The server-side AI layer analyses the selected conversation and returns structured, evidence-linked observations.",
+      "The user chooses a learning opportunity and one of five Learning Lab modes to generate a personalised activity.",
+      "Practice and reflection contribute to the user’s evolving learning profile; practical experiences can also be captured in the Experience Library."
+    ],
+    "gallery": [],
+    "outcome": "An interactive MVP is deployed and publicly accessible. Core capabilities include persistent AI conversations, on-demand Work Intelligence analysis, five Learning Lab modes, personalised learning profiles, guest access and account conversion. The project is being prepared for wider demonstration and further development. Corporate applications described on this page are potential future use cases, not existing enterprise deployments.",
+    "shortDescription": "AI-powered workplace intelligence and personalised learning platform.",
+    "coverAlt": "senpAI — Turn AI into Ability. A workplace intelligence and personalised learning platform.",
+    "coverFit": "cover",
+    "coverAspect": "16 / 9",
+    "presentation": "senpai-platform",
+    "overview": "senpAI is an AI-powered workplace learning platform designed to transform everyday interactions with generative AI into opportunities for professional development. It connects AI-assisted work, evidence-based skill observations and personalised learning experiences, helping early-career professionals turn the way they work into the way they grow.",
+    "myContributionIntro": "Built independently — from product concept and architecture to implementation, AI integration and deployment.",
+    "myContribution": [
+      "Defined the product concept, problem framing and development direction.",
+      "Designed the connected Work Chat, Work Intelligence, Learning Lab and Experience Library experience.",
+      "Built the full-stack application using Next.js, React, TypeScript and server-side API routes.",
+      "Implemented Supabase authentication, PostgreSQL persistence and Row Level Security.",
+      "Integrated Groq-based AI inference using an OpenAI-compatible interface and GPT-OSS-20B.",
+      "Implemented guest access controls, usage safeguards and deployment with Vercel and Cloudflare Turnstile."
+    ]
+  },
+  {
+    "slug": "task",
+    "title": "tASK",
+    "category": "Digital Products",
+    "categories": [
+      "Digital Products"
+    ],
+    "description": "Digital product overview to be added from interface screenshots and original materials.",
+    "cover": "/images/placeholders/digital-3.svg",
+    "featured": false,
+    "status": "draft",
+    "role": "To be confirmed",
+    "year": "",
+    "tags": [
+      "Digital product"
+    ],
+    "problem": "Add user problem.",
+    "targetUsers": "Add intended users.",
+    "solution": "Add product solution.",
+    "features": [],
+    "process": [],
+    "gallery": [],
+    "outcome": "Add product status and outcomes."
+  },
+  {
+    "slug": "amlan",
+    "title": "AMLAN",
+    "category": "Digital Products",
+    "categories": [
+      "Digital Products"
+    ],
+    "description": "Digital product overview to be added from interface screenshots and original materials.",
+    "cover": "/images/placeholders/digital-4.svg",
+    "featured": false,
+    "status": "draft",
+    "role": "To be confirmed",
+    "year": "",
+    "tags": [
+      "Digital product"
+    ],
+    "problem": "Add user problem.",
+    "targetUsers": "Add intended users.",
+    "solution": "Add product solution.",
+    "features": [],
+    "process": [],
+    "gallery": [],
+    "outcome": "Add product status and outcomes."
+  },
+  {
+    "slug": "bat-campaign-payout-automation",
+    "title": "Digitizing Campaign Payout Automation for BAT",
+    "category": "Business Solution Design",
+    "categories": [
+      "Business Solution Design"
+    ],
+    "description": "A digital solution design connecting trade-marketing campaign KPIs and sales-representative receivables to wallet-based disbursement, recipient onboarding and real-time payout tracking.",
+    "cover": "/images/projects/bat/01-bat-campaign-payout-cover.webp",
+    "coverFit": "contain",
+    "coverAlt": "Digitizing Campaign Payout Automation for BAT — campaign automation banner with BAT Bangladesh branding.",
+    "featured": false,
+    "status": "draft",
+    "workType": "Business solution design",
+    "projectContext": "Professional work · Trade-marketing payout automation",
+    "companyName": "British American Tobacco (BAT Bangladesh)",
+    "companyContext": "A proposed digital payout architecture for trade-marketing campaigns. The design connects campaign and KPI tracking with sales-representative receivables, agency fund preparation, wallet disbursement, recipient onboarding and payout analytics.",
+    "companyLogo": "/images/projects/bat/bat-company-logo.webp",
+    "tags": [
+      "Trade Marketing",
+      "Campaign Automation",
+      "Sales Incentives",
+      "Digital Wallets",
+      "Payment Disbursement",
+      "Dashboard & Analytics"
+    ],
+    "overview": "The solution design maps a digital route from trade-marketing campaign activity to sales-representative payout. Campaign and gamification inputs feed KPI tracking and a receivables list; a third-party agency processes the payout and fund preparation; wallet-based disbursement and recipient onboarding support payment delivery; and a dashboard provides payout visibility.",
+    "problem": "The supplied process design spans several connected stages: campaign and gamification activity, KPI tracking, distributor-house and sales-representative data, a receivables list, third-party agency processing and wallet disbursement. The design brings these stages into a defined digital payout flow with recipient onboarding and clearer payout visibility.",
+    "targetUsers": "Trade-marketing and campaign teams; distributor houses; Sales Representatives (SRs) eligible for campaign payouts; third-party payout agencies; and operational or finance teams monitoring disbursement status. The recipient flow also includes Sheba Pay registered users completing E-KYC and app onboarding.",
+    "solution": "The proposed architecture links a trade-marketing campaign and its gamification/KPI inputs to a monthly list of receivables for Sales Representatives. The list moves to a third-party agency for purchase-order and E-Fund processing. Funds are then routed through a digital wallet and disbursement portal to registered Sheba Pay users. E-KYC and app onboarding support recipient readiness, while cash-out options include banks, mobile financial services (MFS), Bangla QR and debit cards. A custom dashboard provides campaign-wise payout tracking, KPI-linked views, real-time analytics and balance status.",
+    "features": [
+      "Campaign-to-KPI linkage: Trade-marketing campaign and gamification activity feed KPI-based tracking for distributor houses and Sales Representatives.",
+      "Receivables list: The process diagram shows a monthly list of Sales Representative receivables, dated the 3rd of each month.",
+      "Agency and fund preparation: A third-party agency receives the receivables list and processes purchase orders and E-Fund allocation.",
+      "Wallet-based disbursement: Funds move through a digital pay wallet and disbursement portal to Sheba Pay registered users.",
+      "Recipient onboarding: E-KYC and app onboarding are included in the proposed recipient-registration flow.",
+      "Multiple cash-out routes: The design shows access through banks, MFS, Bangla QR and debit cards."
+    ],
+    "impactHeading": "Custom payout dashboard and real-time visibility",
+    "impactKicker": "01 / Payout visibility",
+    "impactIntro": "The dashboard concept brings campaign-wise payout tracking, KPI-linked Sales Representative views, zone and role-based filters, instant disbursement status and balance visibility into one interface.",
+    "impactVisuals": [
+      {
+        "src": "/images/projects/bat/02-bat-custom-payout-dashboard.webp",
+        "alt": "Custom dashboard concept for campaign payout automation, showing insights, analytics, real-time payout tracking, KPI-linked SR disbursement views, filters and balance status.",
+        "title": "Custom payout dashboard",
+        "caption": "The dashboard concept combines campaign-wise payout tracking, KPI-linked SR disbursement views, zone and role-based filters, instant disbursement status and real-time analytics."
+      }
+    ],
+    "architectureHeading": "Campaign integration and digital disbursement flows",
+    "architectureKicker": "02 / Solution process",
+    "architectureLayout": "gallery",
+    "architectureIntro": "The two process diagrams show how campaign and KPI inputs connect to receivables, third-party agency processing, fund preparation, wallet disbursement, recipient onboarding and cash-out routes.",
+    "architectureVisuals": [
+      {
+        "src": "/images/projects/bat/03-digital-campaign-integration.webp",
+        "alt": "Digital campaign integration process linking trade-marketing campaign and gamification to KPIs, distributor houses, Sales Representatives, a monthly receivables list, third-party agency and Sheba Pay wallet disbursement with real-time analytics.",
+        "label": "CAMPAIGN & KPI FLOW",
+        "title": "Digital campaign integration",
+        "caption": "Trade-marketing campaigns and gamification feed KPI tracking for distributor houses and Sales Representatives. A monthly receivables list is routed to the third-party agency and into Sheba Pay wallet disbursement, with dashboard-based real-time analytics."
+      },
+      {
+        "src": "/images/projects/bat/04-tech-powered-payout-disbursement.webp",
+        "alt": "Technology-powered payment disbursement process showing receivables, third-party agency, purchase order, E-Fund, digital pay wallet, disbursement portal, Sheba Pay user onboarding, cash-in and cash-out through banks, MFS, Bangla QR and debit card.",
+        "label": "DIGITAL DISBURSEMENT FLOW",
+        "title": "Technology-powered payout disbursement",
+        "caption": "The receivables list moves through agency processing, purchase order and E-Fund into a digital wallet and disbursement portal. Registered users complete E-KYC and app onboarding, then access payouts through banks, MFS, Bangla QR or debit cards."
+      }
+    ],
+    "solutionHeading": "A connected campaign-to-payout workflow",
+    "businessImpactHeading": "Designed business value",
+    "businessImpactIntro": "The proposed design focuses on process visibility, controlled digital disbursement and wider recipient access. These are intended benefits of the workflow, not measured implementation results.",
+    "businessImpact": [
+      {
+        "title": "Campaign-to-payout traceability",
+        "text": "Connects campaign and KPI activity with a defined receivables list and payout-tracking dashboard."
+      },
+      {
+        "title": "Structured digital disbursement",
+        "text": "Maps a clear route from third-party agency processing and E-Fund preparation to wallet-based disbursement for registered recipients."
+      },
+      {
+        "title": "Multiple recipient access routes",
+        "text": "Includes banks, MFS, Bangla QR and debit cards as cash-out channels in the proposed recipient journey."
+      }
+    ],
+    "evidenceNote": "The supplied visuals describe a proposed solution architecture and dashboard concept. They do not confirm live implementation, achieved cost savings, payout-speed metrics, campaign uplift or user-adoption results.",
+    "footerHeading": "Connecting campaign performance with transparent digital payouts."
+  },
+  {
+    "slug": "shopup-talent-onboarding-portal",
+    "title": "Streamlined Talent Onboarding System for ShopUp",
+    "category": "Business Solution Design",
+    "categories": [
+      "Business Solution Design"
+    ],
+    "description": "Professional solution design for a centralized employee onboarding and payroll system, connecting digital document capture, NID and mobile verification, TalentX HRIS integration and multi-rail salary disbursement.",
+    "cover": "/images/projects/shopup/01-shopup-talent-onboarding-cover.webp",
+    "coverFit": "contain",
+    "coverAlt": "ShopUp digital system for multi-talent onboarding portal — project banner showing the ShopUp workplace and onboarding portal concept.",
+    "featured": false,
+    "status": "draft",
+    "workType": "Business solution design",
+    "projectContext": "Professional work · ShopUp (Shopfront Limited)",
+    "companyName": "ShopUp (Shopfront Limited)",
+    "companyLogo": "/images/projects/shopup/shopup-company-logo.webp",
+    "companyContext": "ShopUp (Shopfront Limited) is a Bangladeshi full-stack B2B commerce and supply-chain platform. Its ecosystem includes Mokam, a wholesale distribution platform connecting manufacturers with neighbourhood shops, and REDX, a last-mile logistics network operating across 64 districts and 493 sub-districts. The project brief describes a distributed field workforce of more than 6,000 employees across regional hubs.",
+    "overview": "The proposed system redesigns the employee journey from document submission and identity checks through HR approval, employee-record creation and salary payout. A centralized onboarding portal supports both self-service and hub-assisted eKYC, then connects verified employee data with TalentX and a ShebaPay-powered salary disbursement portal.",
+    "problem": "The existing onboarding journey depends on physical document submission at regional hubs, manual Hub HR verification and dispatch of files to Headquarters. Without real-time NID or mobile-number validation, identity checks and duplicate detection are limited. Hub teams re-enter information into spreadsheets, while HQ HR rechecks mismatches and manually updates TalentX. Repeated five-month contract renewals and manual salary-disbursement steps add further administrative work.",
+    "targetUsers": "Field candidates and new hires across ShopUp’s regional hubs; Hub HR teams supporting candidates with and without smartphones; HQ HR teams responsible for verification, employee records, approvals and contract administration; and payroll and finance teams coordinating salary disbursement and governance.",
+    "solution": "The proposed design introduces a centralized onboarding portal with two routes: Self eKYC for smartphone-equipped hires and Hub-Assisted eKYC for candidates without smartphones. Document capture feeds system-driven NID and mobile-number verification, duplicate checks and discrepancy flagging before HR review. A bi-directional API connection writes verified records to TalentX and supports single or bulk HR approval, employee-ID generation and digital appointment letters. For payroll, TalentX connects to a ShebaPay-powered Salary Disbursement Portal with Maker–Checker approval and payout options through inter-bank transfers, MFS and NFC-enabled debit cards.",
+    "tags": [
+      "Digital Onboarding",
+      "eKYC & NID Verification",
+      "HRIS Integration",
+      "TalentX API",
+      "Payroll Automation",
+      "ShebaPay",
+      "Workflow Design"
+    ],
+    "features": [
+      "Dual-mode digital onboarding: Self eKYC supports hires with smartphones, while Hub-Assisted eKYC allows Hub HR to capture documents for candidates without smartphones.",
+      "Automated identity validation: NID and mobile-number checks, duplicate detection and discrepancy flags are designed to run before HR review.",
+      "Centralized document and employee records: Scanned documents and onboarding information are captured in one portal instead of being passed between hubs and HQ as physical files or spreadsheets.",
+      "TalentX API integration: The proposed bi-directional connection automates employee-data write-back and reduces repeated manual entry into the core HRIS.",
+      "Digital HR approval and issuance: Single and bulk approval workflows support employee-ID creation and digital appointment-letter issuance.",
+      "ShebaPay payroll orchestration: TalentX connects to a centralized Salary Disbursement Portal with a Maker–Checker approval layer.",
+      "Multi-rail salary access: The design includes inter-bank transfers, MFS transfers such as bKash, Nagad and Rocket, and NFC-enabled ShebaPay debit cards using Mastercard/Visa rails.",
+      "Governance and audit controls: Role-based access, immutable audit logs and forensic reporting support controlled payout operations."
+    ],
+    "impactHeading": "Designed operating impact across onboarding and payroll",
+    "impactKicker": "01 / Intended impact",
+    "impactIntro": "The impact visual summarizes the intended value of the proposed workflow: fewer duplicate records, less manual re-entry, reduced onboarding administration, faster salary access and stronger audit readiness.",
+    "impactVisuals": [
+      {
+        "src": "/images/projects/shopup/06-designed-operational-impact.webp",
+        "alt": "ShopUp onboarding and payroll benefits graphic showing zero re-typing and duplicates, saving onboarding hours, T+0/T+1 salary disbursement and audit readiness.",
+        "title": "Onboarding and payroll benefits",
+        "caption": "The supplied concept visual summarizes intended benefits: API write-back to TalentX, built-in duplicate and NID mismatch checks, hub-level upload with auto-verification, wallet or MFS payout at T+0, bank settlement at T+1 and audit-ready controls."
+      }
+    ],
+    "architectureHeading": "From manual hub-to-HQ steps to a connected digital workflow",
+    "architectureKicker": "02 / Journey and solution architecture",
+    "architectureLayout": "gallery",
+    "architectureIntro": "The process visuals show the current onboarding journey, the redesigned sequence, the centralized portal and TalentX connection, and the ShebaPay salary-disbursement routes.",
+    "architectureVisuals": [
+      {
+        "src": "/images/projects/shopup/02-current-onboarding-journey.webp",
+        "alt": "Current ShopUp employee onboarding journey showing physical document submission, manual Hub HR verification, document dispatch to HQ, Excel input, HQ rechecks, employee ID and appointment letter issuance, and five-month renewals.",
+        "label": "CURRENT JOURNEY",
+        "title": "Current onboarding process",
+        "caption": "The current journey includes physical document submission, manual Hub HR verification, file transfer to HQ, spreadsheet input and rechecks. The supplied visual identifies missing NID verification, no centralized system, data mismatches and extra HQ reconciliation work."
+      },
+      {
+        "src": "/images/projects/shopup/03-streamlined-onboarding-solution.webp",
+        "alt": "Proposed streamlined ShopUp onboarding process showing self eKYC, assisted eKYC, centralized onboarding portal, HR verification, HRIS integration, approval and salary disbursement.",
+        "label": "PROPOSED JOURNEY",
+        "title": "Streamlined onboarding solution",
+        "caption": "The proposed flow adds self eKYC or Hub-Assisted eKYC, system verification, a centralized portal, HR approval and HRIS integration. The diagram distinguishes unchanged, removed and value-added steps."
+      },
+      {
+        "src": "/images/projects/shopup/04-digital-onboarding-and-talentx-integration.webp",
+        "alt": "ShopUp digital onboarding architecture showing employee and Hub HR document capture, a centralized onboarding portal, NID/mobile verification, TalentX integration and centralized salary disbursement.",
+        "label": "PORTAL & HRIS INTEGRATION",
+        "title": "Digital onboarding and TalentX integration",
+        "caption": "The architecture connects employee and Hub HR document capture to a centralized portal, NID/mobile verification, TalentX integration and a centralized ShebaPay salary-disbursement portal."
+      },
+      {
+        "src": "/images/projects/shopup/05-talentx-salary-disbursement.webp",
+        "alt": "ShopUp salary-disbursement concept showing TalentX employee data, CSV or Excel input, a disbursement portal, Maker–Checker approval, a ShebaPay personal account and payout through banks, MFS and a debit card.",
+        "label": "PAYROLL & PAYOUT RAILS",
+        "title": "TalentX and salary disbursement",
+        "caption": "The payout concept links TalentX employee data to a disbursement portal and Maker–Checker approval, then routes salary through a ShebaPay personal account to banks, MFS providers or a ShebaPay debit card."
+      }
+    ],
+    "solutionHeading": "A connected onboarding-to-payroll architecture",
+    "businessImpactHeading": "Designed business value",
+    "businessImpactIntro": "The proposed model is intended to reduce manual administration, improve employee-data integrity, accelerate access to salary and strengthen payout governance.",
+    "businessImpact": [
+      {
+        "title": "Less manual re-entry and reconciliation",
+        "text": "Centralized document capture and the proposed TalentX API write-back reduce repeated Excel input, physical file handoffs and HQ rechecking."
+      },
+      {
+        "title": "Stronger identity and data integrity",
+        "text": "NID and mobile-number verification, duplicate checks and discrepancy flags are designed to identify issues before employee records move through HR approval."
+      },
+      {
+        "title": "More flexible salary access",
+        "text": "The proposed payout model supports instant wallet/MFS disbursement and next-day bank settlement, with the supplied design specifying zero transaction cost for inter-bank transfers."
+      },
+      {
+        "title": "Audit-ready payroll governance",
+        "text": "Maker–Checker approval, role-based permissions, immutable audit logs and forensic reporting provide a structured control layer around disbursements."
+      }
+    ],
+    "evidenceNote": "The supplied materials describe a proposed solution design and intended benefits. They do not independently verify live implementation or measured outcomes. Statements such as 100% API write-back, T+0/T+1 clearing and zero-cost bank transfers are presented as design specifications in the provided materials, not as independently measured results.",
+    "footerHeading": "A more connected journey from first document to final disbursement."
+  },
+  {
+    "slug": "hybrid-pedal-skateboard",
+    "title": "Hybrid Pedal-Propelled Skateboard with Regenerative Electric Boost",
+    "category": "Product Design",
+    "categories": [
+      "Product Design",
+      "Engineering Projects"
+    ],
+    "description": "A 2023 Bachelor's project exploring a hybrid skateboard that combines a foot-actuated mechanical drive with regenerative energy recovery and a rear electric boost motor.",
+    "cover": "/images/projects/hybrid-pedal-skateboard/01-hybrid-pedal-skateboard-render.webp",
+    "coverAlt": "Rendered hybrid pedal-propelled skateboard with a wooden multi-layer deck, stepping lever and four red wheels.",
+    "coverFit": "contain",
+    "featured": false,
+    "status": "draft",
+    "presentation": "bachelor-project",
+    "role": "Bachelor's degree project",
+    "year": "2023",
+    "projectContext": "Bachelor's project · Mechanical engineering",
+    "tags": [
+      "Mechanical Design",
+      "Human-powered Drive",
+      "Regenerative Energy",
+      "Electric Assist",
+      "Product Development"
+    ],
+    "overview": "This Bachelor's project explored an alternative to the conventional skateboard push-off motion. The concept combines a foot-operated stepping lever and mechanical transmission with an under-deck generator, rechargeable battery and rear electric boost motor. The rider operates the lever while keeping both feet on the board; the mechanism transfers the stepping motion to the wheels and also drives a generator intended to recover part of the mechanical energy for the electric-assist system.",
+    "technicalImage": "/images/projects/hybrid-pedal-skateboard/02-skateboard-system-cad-architecture.webp",
+    "technicalImageAlt": "CAD engineering sheet showing the skateboard's isometric assembly and bottom view, including the stepping lever and linkage, generator, battery pack, controller, drive system, one-way clutch and boost motor.",
+    "technicalImageCaption": "System layout in CAD: the upper view shows the deck and stepping lever, while the underside view locates the linkage, generator, battery, motor controller, chain drive, one-way clutch and rear boost motor.",
+    "realLifeImage": "/images/projects/hybrid-pedal-skateboard/03-skateboard-rider-demonstration.webp",
+    "realLifeImageAlt": "A rider demonstrating the wooden hybrid pedal skateboard outside the mechanical engineering building.",
+    "realLifeImageCaption": "A real-life project photograph showing the board with a rider. It brings the concept out of the CAD environment and into a physical riding context.",
+    "systemIntro": "The concept is organized around three connected functions: mechanical propulsion from the rider, recovery of mechanical energy through a generator, and electric assistance from a rear-mounted motor. The CAD layout brings these components together beneath a compact deck.",
+    "mechanicalDrive": "A top-mounted stepping lever moves through a central deck slot and works with a return-spring assembly. Each downward step is transferred to an under-deck linkage, then through a one-way clutch and chain drive to rotate the wheels. This arrangement is intended to produce forward motion without the rider repeatedly pushing against the ground.",
+    "energyRecovery": "The stepping linkage also drives a compact generator or alternator beneath the deck. The generated electrical energy is routed to an integrated rechargeable battery pack, providing an energy-recovery function during normal riding. The material supplied describes the intended operating principle but does not include measured charging efficiency or range-extension results.",
+    "electricAssist": "A rear-mounted mini DC motor draws power from the rechargeable battery to provide an additional propulsion boost. A dedicated motor controller manages the electric drive. The project description states a boost speed of up to 15 km/h; no independent speed-test data was supplied.",
+    "deckChassis": "The deck is specified at 850 mm × 330 mm and uses a multi-layer plywood construction. A structural steel underframe and side rails reinforce the deck, support the rider loads and provide space to package the drive and electrical components beneath it.",
+    "runningGear": "Four heavy-duty treaded rubber wheels mounted on rigid steel axles provide the running gear. The design packages the mechanical transmission and electric-assist components within the available under-deck and wheelbase envelope.",
+    "engineeringChoices": [
+      {
+        "title": "Deck and structural frame",
+        "text": "An 850 mm × 330 mm multi-layer plywood deck is reinforced by a steel underframe and side rails. The frame is intended to carry dynamic rider loads while also providing mounting space for the mechanism and electrical hardware."
+      },
+      {
+        "title": "Mechanical transmission",
+        "text": "The stepping lever, return spring, under-deck linkage, one-way clutch and chain drive convert a vertical foot input into wheel rotation. The one-way clutch supports the drive arrangement by transmitting motion in the intended direction."
+      },
+      {
+        "title": "Regenerative electrical system",
+        "text": "A compact generator/alternator is coupled to the stepping mechanism and connected to a rechargeable battery pack. The system is intended to recover part of the rider's input energy for later use by the electric boost motor."
+      },
+      {
+        "title": "Electric boost and control",
+        "text": "A rear-mounted mini DC motor provides supplementary propulsion, with a dedicated motor controller between the battery and drive motor. The stated design boost capability is up to 15 km/h."
+      },
+      {
+        "title": "Four-wheel running gear",
+        "text": "Four treaded rubber wheels and rigid steel axles support the platform and provide traction. The four-wheel configuration is part of the compact chassis layout shown in the design material."
+      }
+    ],
+    "engineeringValue": [
+      {
+        "title": "Foot-on-deck propulsion",
+        "text": "A stepping lever replaces the repeated ground push-off action used by a conventional skateboard."
+      },
+      {
+        "title": "Energy recovery concept",
+        "text": "The mechanical drive also turns a generator, routing recovered electrical energy to an onboard rechargeable battery."
+      },
+      {
+        "title": "Integrated packaging",
+        "text": "The linkage, chain transmission, generator, battery, controller and boost motor are arranged beneath and around the deck."
+      }
+    ],
+    "outcome": "The project brought together mechanical actuation, power transmission, energy recovery and electric assistance in one skateboard concept. Its main engineering contribution is the integration of a foot-operated drive with an onboard regenerative and boost system. The supplied project material documents the design and a real-life riding photograph; it does not provide measured efficiency, range, durability or performance-test results.",
+    "galleryLayout": "sequence"
+  },
+  {
+    "slug": "melbu-design-innovation-challenge",
+    "title": "MELBU Design Innovation Challenge",
+    "category": "Projects & Collaborations",
+    "categories": [
+      "Projects & Collaborations"
+    ],
+    "description": "Champion of the MELBU Summer School Pitch Contest in Leipzig, Germany. An international Erasmus+ experience built around real-world market research, digital wearable-product surveys, innovation development and business pitching.",
+    "cover": "/images/projects/melbu-design-innovation/01-melbu-team-champion.webp",
+    "coverFit": "cover",
+    "coverAlt": "Team Absolute Zero celebrating its MELBU winning-team result with the Bangladesh flag at the Erasmus+ summer school in Leipzig.",
+    "featured": false,
+    "status": "draft",
+    "presentation": "collaboration-project",
+    "role": "Market Research · Innovation Development · Business Pitching",
+    "year": "2022",
+    "projectContext": "MELBU Summer School Pitch Contest · Erasmus+ · Leipzig University, Germany",
+    "tags": [
+      "International Collaboration",
+      "Design Innovation",
+      "Market Research",
+      "Digital Wearables",
+      "Business Pitching",
+      "Erasmus+"
+    ],
+    "overview": "As part of the MELBU international summer school in Leipzig, I worked in a multicultural team to turn market observations and research into an innovation concept and business pitch. Our team, Absolute Zero, was selected as the winning team of the 2022 summer-school pitch contest.",
+    "challenge": "The programme brought together students from different countries and disciplines for an intensive entrepreneurship and innovation experience. Our team competed in an international setting alongside teams from Germany, Poland, Czechia, Ukraine and other participating countries. The challenge was to identify an opportunity, understand customer needs, shape a value proposition and communicate a business idea through a final pitch.",
+    "research": "Our team carried out real-world market research and survey-based exploration of digital wearable products. We used the research to understand user needs and market opportunities, compare perspectives and inform the direction of our innovation concept. This gave the team a practical basis for moving beyond assumptions and shaping a proposition around observed needs.",
+    "development": "The work moved from research insights into concept development and business thinking. We discussed the value proposition, considered how the idea could create value for users, and structured the business case so that the concept could be communicated clearly to an audience and jury.",
+    "pitch": "We brought the research and concept together in a final business pitch, presenting the idea and its value proposition in a competitive, international setting. Team Absolute Zero was announced as the winner of the MELBU Summer School Pitch Contest 2022.",
+    "contributions": [
+      {
+        "title": "Market research & survey work",
+        "text": "Contributed to real-life market research and survey-based exploration of digital wearable products, helping the team ground its innovation direction in user and market insights."
+      },
+      {
+        "title": "Innovation & business concept",
+        "text": "Worked with the team to translate research findings into an innovation concept, clarify the value proposition and develop the business logic behind the idea."
+      },
+      {
+        "title": "Business pitching",
+        "text": "Helped shape the final presentation and communicate the concept as a business opportunity to an international audience and judging panel."
+      }
+    ],
+    "outcome": "Team Absolute Zero became the champion of the MELBU Summer School Pitch Contest 2022 in Leipzig. The experience combined applied market research, design innovation, entrepreneurship and international teamwork, strengthening my ability to connect customer insights with business-oriented innovation.",
+    "evidenceNote": "Leipzig University records the MELBU Summer School as taking place from 18–29 August 2022, with students from Bangladesh, Germany and Poland learning about value proposition design, business models, innovation, risk analysis, market research and pitching. The supplied banner also identifies Team Absolute Zero as a winner; the page uses the 2022 date shown in the programme materials.",
+    "gallery": [
+      {
+        "src": "/images/projects/melbu-design-innovation/02-melbu-summer-school-session.webp",
+        "alt": "A speaker leading a session during the MELBU Summer School in Leipzig, with the Erasmus+ programme displayed on screen.",
+        "caption": "Learning and working in an international summer-school environment at Leipzig University."
+      },
+      {
+        "src": "/images/projects/melbu-design-innovation/03-melbu-winning-team-announcement.webp",
+        "alt": "Team members standing with programme representatives after the MELBU Summer School Pitch Contest 2022 winner announcement.",
+        "caption": "A presentation and recognition moment during the MELBU Summer School Pitch Contest 2022 in Leipzig."
+      }
+    ]
+  },
+  {
+    "slug": "people-development-training",
+    "title": "Experience in People Development & Training",
+    "category": "Brand & Product Launches",
+    "categories": [
+      "Brand & Product Launches"
+    ],
+    "description": "14+ training sessions for 600+ people across 7+ cities in Bangladesh and Dubai, supporting multiple products and field teams.",
+    "cover": "/images/training/04-workshop-presentation.webp",
+    "coverFit": "cover",
+    "featured": false,
+    "status": "published",
+    "role": "Training design & delivery",
+    "year": "",
+    "tags": [
+      "People development",
+      "Product awareness",
+      "Field operations",
+      "Sales & marketing",
+      "Digital literacy",
+      "App onboarding"
+    ],
+    "overview": "Across multiple product launches and field operations, I have designed and delivered 14+ training sessions for 600+ people across 7+ cities in Bangladesh and Dubai. My focus is helping people turn brand standards, product knowledge and digital tools into confident action.",
+    "problem": "People rarely benefit from another generic presentation about things they already know. Training can become repetitive when every audience receives the same slides on communication, sales or app usage, without addressing the real challenges they face in their roles.",
+    "targetUsers": "Field teams, sales and marketing personnel, brand promoters and operational staff involved in product launches and consumer engagement.",
+    "solution": "I begin by understanding the participants before designing the session. A short pre-survey helps identify what they already know, where they struggle, their confidence with the task and their digital familiarity. I then tailor the examples and exercises to the audience instead of repeating one standard presentation.",
+    "features": [
+      "Brand guidelines & communication: applying brand standards consistently in real field situations.",
+      "Field operations: practising day-to-day workflows, outlet interactions and on-ground execution.",
+      "Sales & marketing: translating product value into clear conversations and practical selling situations.",
+      "Product awareness: understanding product features and explaining them accurately to consumers.",
+      "Consumer contact: practising how to approach people, listen, respond to questions and handle objections.",
+      "App onboarding: completing the actual digital workflow rather than only watching a demonstration.",
+      "Digital literacy: building confidence with the tools and processes required for the role.",
+      "People development: strengthening confidence, communication and readiness to perform."
+    ],
+    "process": [
+      "Pre-survey: understand participants’ existing knowledge, confidence and practical challenges before the session.",
+      "Personalised content: adapt examples, language and exercises to participants’ roles, experience and digital familiarity.",
+      "Interactive practice: use one-to-one role-play, group discussion and realistic case scenarios so participants learn by doing.",
+      "On-the-spot activation: practise product demonstrations, app walkthroughs and field workflows in realistic situations."
+    ],
+    "myContributionIntro": "I led the preparation and delivery of practical learning experiences, including:",
+    "myContribution": [
+      "Designing audience-specific training based on pre-session feedback",
+      "Facilitating interactive group sessions and one-to-one role-play",
+      "Creating real-life case scenarios for customer and retailer interactions",
+      "Delivering app onboarding and digital-literacy exercises",
+      "Helping participants practise product, consumer-contact and field workflows"
+    ],
+    "outcome": "An internal HR feedback survey reported a 23% improvement in participants’ self-reported confidence and job satisfaction following the training. This is a survey-reported change, not an independently measured productivity result.",
+    "galleryLayout": "sequence",
+    "gallery": [
+      {
+        "src": "/images/training/01-training-session-wide.webp",
+        "alt": "Fardin delivering a training session to a large group of participants",
+        "caption": "Facilitating a large-group training session"
+      },
+      {
+        "src": "/images/training/02-audience-session.webp",
+        "alt": "Fardin presenting to an audience during a training session",
+        "caption": "Presenting practical content to field teams"
+      },
+      {
+        "src": "/images/training/03-group-training.webp",
+        "alt": "Fardin engaging with participants during a group training session",
+        "caption": "Engaging directly with participants"
+      },
+      {
+        "src": "/images/training/04-workshop-presentation.webp",
+        "alt": "Fardin leading a workshop with projected training material",
+        "caption": "Workshop-based learning and discussion"
+      },
+      {
+        "src": "/images/training/05-app-and-process-training.webp",
+        "alt": "Fardin explaining a digital process during a training workshop",
+        "caption": "Explaining digital workflows in a practical setting"
+      },
+      {
+        "src": "/images/training/06-interactive-training.webp",
+        "alt": "Fardin conducting an interactive training session with participants",
+        "caption": "Interactive learning with real-world examples"
+      },
+      {
+        "src": "/images/training/07-large-group-session.webp",
+        "alt": "Fardin standing among participants during a large training session",
+        "caption": "Training and capability building at scale"
+      }
+    ]
+  }
+]
