@@ -1,39 +1,114 @@
+
 ---
 import BaseLayout from '../../components/BaseLayout.astro';
 import ProjectCard from '../../components/ProjectCard.astro';
 import projects from '../../content/projects/projects.json';
 import amlanProject from '../../content/projects/amlan.json';
 
-const hiddenProjectSlugs = new Set(['task', 'park-royal']);
-const portfolioVisibleSlugs = new Set([
-  'senpai',
-  'amlan',
-  'nexcart',
-  '5-in-1-personal-care-propack',
-  'markit',
-  'wegro-x-sheba',
-  'team-kiloflight',
-  'melbu-design-innovation-challenge',
+// Temporarily hide only these two projects.
+const hiddenProjectSlugs = new Set([
+  'task',
+  'park-royal'
 ]);
+
+// Load the complete project catalogue.
+// Do not filter by draft/published status.
 const allProjects = [
-  ...projects.filter((project) => project.slug !== 'amlan' && !hiddenProjectSlugs.has(project.slug)),
+  ...projects.filter(
+    (project) =>
+      project.slug !== 'amlan' &&
+      !hiddenProjectSlugs.has(project.slug)
+  ),
   amlanProject,
 ];
-const categories = ['All','Product Design','Business Solution Design','Projects & Collaborations','Digital Products','Brand & Product Launches','Case Studies'];
-const visibleProjects = import.meta.env.DEV
-  ? allProjects
-  : allProjects
-      .filter((project) => project.status === 'published' || portfolioVisibleSlugs.has(project.slug))
-      .map((project) => portfolioVisibleSlugs.has(project.slug) ? { ...project, status: 'published' } : project);
+
+const categories = [
+  'All',
+  'Product Design',
+  'Business Solution Design',
+  'Projects & Collaborations',
+  'Digital Products',
+  'Brand & Product Launches',
+  'Case Studies'
+];
+
+// Display every project in both development and production.
+const visibleProjects = allProjects;
 ---
-<BaseLayout title="Work — Fardin A Rafi" description="Projects across product design, business solutions, digital products and collaborations." active="work">
-  <section class="page-hero"><div class="container"><div class="eyebrow">Portfolio / Work</div><h1>Projects, products and solutions across different domains.</h1><p>A collection of work in physical product design, business problem-solving, digital products, collaboration and commercialization.</p></div></section>
-  <section class="section-sm"><div class="container">
-    <input class="search-input" data-project-search type="search" placeholder="Search projects by name, category or keyword…" aria-label="Search projects" />
-    <div class="filters" role="group" aria-label="Filter projects">{categories.map((category, index) => <button class="filter-btn" type="button" data-filter={category} aria-pressed={index === 0 ? 'true' : 'false'}>{category}</button>)}</div>
-    <div class="section-heading"><span class="muted" data-result-count>{visibleProjects.length} projects</span><span class="muted" style="font-size:.8rem">Selected projects are highlighted; other entries remain visible when ready for publication.</span></div>
-    <div class="grid project-grid">{visibleProjects.map((project) => <ProjectCard project={project} />)}</div>
-    {visibleProjects.length === 0 && <div class="empty-state"><h3>Project pages are being prepared.</h3><p>New work will appear here once its details and visuals are approved for publication.</p></div>}
-    <div class="empty-state" style="margin-top:24px"><h3>Have a project in mind?</h3><p>New work can be added as the portfolio grows.</p><a class="text-link" href="/contact/">Get in touch ↗</a></div>
-  </div></section>
+
+<BaseLayout
+  title="Work — Fardin A Rafi"
+  description="Projects across product design, business solutions, digital products and collaborations."
+  active="work"
+>
+  <section class="page-hero">
+    <div class="container">
+      <div class="eyebrow">Portfolio / Work</div>
+
+      <h1>Projects, products and solutions across different domains.</h1>
+
+      <p>
+        A collection of work in physical product design, business
+        problem-solving, digital products, collaboration and commercialization.
+      </p>
+    </div>
+  </section>
+
+  <section class="section-sm">
+    <div class="container">
+
+      <input
+        class="search-input"
+        data-project-search
+        type="search"
+        placeholder="Search projects by name, category or keyword…"
+        aria-label="Search projects"
+      />
+
+      <div class="filters" role="group" aria-label="Filter projects">
+        {categories.map((category, index) => (
+          <button
+            class="filter-btn"
+            type="button"
+            data-filter={category}
+            aria-pressed={index === 0 ? 'true' : 'false'}
+          >
+            {category}
+          </button>
+        ))}
+      </div>
+
+      <div class="section-heading">
+        <span class="muted" data-result-count>
+          {visibleProjects.length} projects
+        </span>
+
+        <span class="muted" style="font-size:.8rem">
+          Explore the complete project portfolio across all categories.
+        </span>
+      </div>
+
+      <div class="grid project-grid">
+        {visibleProjects.map((project) => (
+          <ProjectCard project={project} />
+        ))}
+      </div>
+
+      {visibleProjects.length === 0 && (
+        <div class="empty-state">
+          <h3>No projects found.</h3>
+          <p>Try another search or category.</p>
+        </div>
+      )}
+
+      <div class="empty-state" style="margin-top:24px">
+        <h3>Have a project in mind?</h3>
+        <p>New work can be added as the portfolio grows.</p>
+        <a class="text-link" href="/contact/">
+          Get in touch ↗
+        </a>
+      </div>
+
+    </div>
+  </section>
 </BaseLayout>
